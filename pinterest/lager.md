@@ -262,3 +262,23 @@ Nicht gefunden in Drive (deshalb nicht genommen): Bohrerarten 1967074, Rationale
 | So 29.11. 20:41 | antiprop_a_mockup.jpg | Antiproportionale Zuordnungen | 1720910 | Mathe (eduki) | Ordner _1720910 = Sheet, PDF 4 Seiten, 4 Aufgaben, Lösung S. 3-4 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden. Queue reicht bis So 29.11. 20:41. Nächster Lauf füllt ab Mo 30.11. auf.
+
+## Lauf 2026-11-29 (Queue war leer, 10 Pins für Mo 30.11. und Di 1.12., Skript pinterest/2026-11-29-lauf/make.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, Pakete und einige Einzelmaterialien aus ZIP). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht gezählt). Lager war leer. Alles Materialien ohne bisherigen Pin. Texte nach den Regeln vom 28.11. (Suchbegriff vorn, keine Hashtags). Bildvarianten gemischt: 7x A (mockup), 2x C (einblick), 1x B (nutzen).
+Nicht gefunden in Drive (deshalb nicht genommen): Terme mit Plus- und Minusklammer 2010726, Brüche erweitern und kürzen 1736890.
+Klassenstufen belegt: Zuordnungen und Caesar Codewort Klasse 7 (Lehrermaterial bzw. Drive-Paketordner Informatik Klasse 7), Binom Klasse 8 (Lehrermaterial), Diesel Klasse 9 (Drive-Paketordner Technik Klasse 9), micro:bit Klasse 10 (Lehrermaterial). Sonst keine Klasse genannt.
+
+| Zeit | Bild (2026-11-29-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| Mo 30.11. 07:34 | zuordnungen_paket_a_mockup.jpg | Proportionale und antiproportionale Zuordnungen: Materialpaket Mathe Klasse 7 mit Lösungen | 1720912 | Mathe (eduki), Paket | ZIP = Sheet, 3 Material-Ordner (1709208, 1720901, 1720910), Lösungen in allen 3 |
+| Mo 30.11. 09:51 | dieselmotor_a_mockup.jpg | Dieselmotor: Arbeitsblatt Technik Klasse 9 mit Lösung | 1995368 | Technik (eigen) | Ordner _1995368 = Sheet, PDF 3 Seiten, Text + 6 Fragen, Musterlösung S. 3 |
+| Mo 30.11. 12:38 | lichtausbreitung_a_mockup.jpg | Ausbreitung des Lichts: Arbeitsblatt Physik Optik mit Lösung | 1712566 | Naturwissenschaften (eduki) | Ordner _1712566 = Sheet, PDF 2 Seiten, 3 Fragen + Zeichenaufgabe, Lösung S. 2 |
+| Mo 30.11. 15:56 | caesar_codewort_c_einblick.jpg | Caesar-Verschlüsselung mit Codewort: Arbeitsblatt Informatik Klasse 7 mit Lösung | 1957010 | Informatik und Medienbildung (eigen) | Ordner _1957010 = Sheet, PDF 4 Seiten, 2 Aufgaben (je 3 Teile), Lösung S. 3-4 |
+| Mo 30.11. 19:13 | binom_faktorisieren_a_mockup.jpg | Binomische Formeln faktorisieren: Arbeitsblatt Mathe Klasse 8 mit Lösung | 1716524 | Mathematik (eigen) | ZIP-Ordner _1716524 = Sheet, AB 2 Seiten, 3 Aufgaben, Lösung S. 2, dazu Lernziele und Lehrermaterial |
+| Di 01.12. 07:09 | elektro_grundlagen_paket_a_mockup.jpg | Grundlagen Elektrotechnik: Materialpaket Technik mit Lösungen | 2105225 | Naturwissenschaften (eduki), Paket | ZIP = Sheet, 5 Material-Ordner (2105040, 2105045, 2105049, 2105053, 2105056), Lösungen in allen 5 |
+| Di 01.12. 09:37 | mathe_daz_c_einblick.jpg | Mathe DaZ: Lernheft Mathe für VKL und Förderunterricht mit Lösungen | 2332442 | Förder (eduki) | ZIP-Ordner _2332442 = Sheet, Heft 126 Seiten, 8 Kapitel, Lösungsheft 15 Seiten |
+| Di 01.12. 12:14 | brennpunkt_a_mockup.jpg | Sammellinse Brennpunkt: Arbeitsblatt Physik Optik mit Lösung | 1827660 | Physik (eigen) | Ordner _1827660 = Sheet, PDF 3 Seiten, 5 Aufgaben + Zeichnung, Lösung S. 3 |
+| Di 01.12. 15:28 | microbit_paket_a_mockup.jpg | micro:bit programmieren: Materialpaket Technik Klasse 10 mit Lösungen | 2409913 | Technik (eigen), Paket | ZIP = Sheet, 3 Material-Ordner (2210802, 2409871, 2409866), Lösungen im Lernheft und in den Begleitmaterialien |
+| Di 01.12. 18:47 | email_b_nutzen.jpg | E-Mail schreiben: Arbeitsblatt Medienbildung mit Lösung | 1996312 | Digitale Bildung (eduki) | ZIP-Ordner _1996312 = Sheet, PDF 2 Seiten, 5 Fragen + eigene E-Mail, Lösung mit Muster-Mail S. 2 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Di 1.12. 18:47. Nächster Lauf füllt ab Mi 2.12. auf.
