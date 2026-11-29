@@ -1,0 +1,11 @@
+Wie groß ist ein Sprung auf dem Zahlenstrahl? An dieser Frage hängen in Klasse 5 viele 🤔
+
+Im Arbeitsblatt gibt es dafür eine feste Reihenfolge: Erst wird die 10 als Schrittweite probiert, dann die 5, dann die 2 und zum Schluss die 1. Die erste, die zu allen vier Zahlen passt, wird genommen. Bei 14, 18, 26 und 32 sind alle Zahlen gerade, also passt die 2. Gestartet wird bei einer glatten Zehnerzahl unter der kleinsten Zahl, hier bei 10.
+
+Die Aufgaben bauen aufeinander auf: zuerst nur die Schrittweite bestimmen, dann vorgezeichnete Striche beschriften, dann ganze Zahlenstrahlen selbst zeichnen. Aufgabe 6 ist eine kleine Fehleranalyse, Aufgabe 7 ist für alle, die schneller fertig sind. Für Klasse 5 und 6, die Lösungen sind dabei ✏️
+
+Mein Material findest du auf eduki unter der ID 2229152.
+
+Wie führst du den Zahlenstrahl bei dir ein?
+
+#lehrertok #mathelehrer #matheunterricht #zahlenstrahl #klasse5 #unterrichtsmaterial #lehreralltag #lehrertipps #realschule #mrmint
