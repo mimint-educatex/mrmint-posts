@@ -282,3 +282,22 @@ Klassenstufen belegt: Zuordnungen und Caesar Codewort Klasse 7 (Lehrermaterial b
 | Di 01.12. 18:47 | email_b_nutzen.jpg | E-Mail schreiben: Arbeitsblatt Medienbildung mit Lösung | 1996312 | Digitale Bildung (eduki) | ZIP-Ordner _1996312 = Sheet, PDF 2 Seiten, 5 Fragen + eigene E-Mail, Lösung mit Muster-Mail S. 2 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Di 1.12. 18:47. Nächster Lauf füllt ab Mi 2.12. auf.
+
+## Lauf 2026-12-01 (Queue war leer, 10 Pins für Mi 2.12. und Do 3.12., Skript pinterest/2026-12-01-lauf/make.py, Texte in plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, Pakete aus ZIP, ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war aufgebraucht (W1-10 bis W1-14 und L3-01 laut Buffer schon gepinnt). Alles Materialien ohne bisherigen Pin. Texte nach Regeln vom 28.11. Varianten: 4x A, 3x B, 3x C. Hinweis: Sammellinse-Lösungsseite enthält den Namen im Kopf, deshalb nur Ausschnitt der Konstruktionen gezeigt. Klasse nur belegt bei Schrägbild (Lehrermaterial: Klassen 7/8/9).
+Nicht genommen: Paket Technisches Zeichnen 2381716 (Bohrungen bemaßen im Paket ohne Lösung), Paket Informatik Klasse 7 1888746 (ZIP 30 MB).
+
+| Zeit | Bild (2026-12-01-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| 02.12. 07:26 | prozentrechnen_a_mockup.jpg | Prozentrechnen Übungen: Arbeitsblätter Mathe mit Lösungen | 1710473 | Eigen Mathe | Ordner _1710473 = Sheet, PDF 26 Seiten, Lösungen und Tipps enthalten |
+| 02.12. 10:03 | bildentstehung_b_nutzen.jpg | Bildentstehung Sammellinse: Arbeitsblatt Physik Optik mit Lösung | 1842414 | eduki Naturwiss. | Ordner _1842414 = Sheet, PDF 2 Seiten, 3 Konstruktionen, Lösung S. 2 |
+| 02.12. 12:51 | mobilitaet_paket_a_mockup.jpg | Mobilität Antriebe: Materialpaket Technik Ottomotor, Diesel und Elektromotor mit Lösungen | 1995827 | Eigen Technik, Paket | ZIP = Sheet, 3 Material-Ordner (1985023, 1995820, 1995368), Musterlösungen in allen 3, 10 Seiten |
+| 02.12. 16:07 | codierung_c_einblick.jpg | Codierung im Alltag: Arbeitsblatt Informatik mit Lösung | 1761709 | eduki Digitale Bildung | Ordner _1761709 = Sheet, PDF 4 Seiten, 5 Aufgaben, Lösung S. 3-4 |
+| 02.12. 19:38 | prozentsatz_c_einblick.jpg | Prozentsatz berechnen: Arbeitsblatt Mathe Dreisatz und Formel mit Lösung | 1716810 | eduki Mathe | Ordner _1716810 = Sheet, PDF 4 Seiten, 5 Aufgaben, Lösung S. 3-4 |
+| 03.12. 07:43 | trugbilder_a_mockup.jpg | Trugbilder Lichtbrechung: Arbeitsblatt Physik Optik mit Lösung | 1927490 | Eigen Physik | Ordner _1927490 = Sheet, PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| 03.12. 10:21 | internet_b_nutzen.jpg | Verbindungen ins Internet: Arbeitsblatt Informatik mit Lösung | 1885600 | Eigen Informatik | Ordner _1885600 = Sheet, PDF 2 Seiten, 6 Aufgaben + Expertenaufgabe, Lösung S. 2 |
+| 03.12. 13:34 | schraegbild_paket_a_mockup.jpg | Schrägbild zeichnen Kavalierperspektive: Materialpaket Technik Klasse 7 bis 9 mit Lösungen | 2229365 | eduki Naturwiss., Paket | ZIP = Sheet, 2 Material-Ordner (2229355, 2229342), Lösungen in beiden, 15 Aufgaben |
+| 03.12. 16:48 | grundwert_b_nutzen.jpg | Vermehrter und verminderter Grundwert: Arbeitsblatt Mathe mit Lösung | 1718080 | Eigen Mathe | Ordner _1718080 = Sheet, PDF 2 Seiten, 7 Sachaufgaben, Lösung S. 2 |
+| 03.12. 20:04 | schraegbild_c_einblick.jpg | Schrägbild zeichnen: Arbeitsblatt Technik Klasse 7 bis 9 mit Lösung | 2229342 | eduki Naturwiss. | Ordner _2229342 = Sheet, AB 2 Seiten, 7 Übungen, Lösung 1 Seite |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Do 3.12. 20:04. Nächster Lauf füllt ab Fr 4.12. auf.
