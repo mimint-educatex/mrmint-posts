@@ -301,3 +301,22 @@ Nicht genommen: Paket Technisches Zeichnen 2381716 (Bohrungen bemaßen im Paket 
 | 03.12. 20:04 | schraegbild_c_einblick.jpg | Schrägbild zeichnen: Arbeitsblatt Technik Klasse 7 bis 9 mit Lösung | 2229342 | eduki Naturwiss. | Ordner _2229342 = Sheet, AB 2 Seiten, 7 Übungen, Lösung 1 Seite |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Do 3.12. 20:04. Nächster Lauf füllt ab Fr 4.12. auf.
+
+## Lauf 2026-12-03 (Queue war leer, 10 Pins für Fr 4.12. und Sa 5.12., Skript pinterest/2026-12-03-lauf/make.py, Texte in plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern und aus Paket-ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war leer. Varianten: 3x A, 4x B, 3x C (einblick jetzt mit Parameter dy). Neun Materialien ohne bisherigen Pin, Optik-Paket 2. Pin.
+Übersprungen: Datenschutz 1996326 (Lösung zu Aufgabe 3 passt nicht zur Aufgabe auf dem Blatt). Speichermedien 1910715 weiter nicht genutzt.
+
+| Zeit | Bild (2026-12-03-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| 04.12. 07:19 | bohr_paket_a_mockup.jpg | Bohrmaschinenführerschein: Materialpaket Technik Standbohrmaschine mit Lösungen | 1832478 | Eigen Technik, Paket | Drive-Ordner Bohrmaschinenführerschein Theoriepaket = Sheet, 4 Material-Ordner (1832469, 1832473, 1832476, 1823840 Urkunde), Lösung S. 2 in allen 3 ABs |
+| 04.12. 09:42 | terme_addieren_a_mockup.jpg | Terme addieren und subtrahieren: Arbeitsblatt Mathe Klasse 7 bis 9 mit Lösungen | 2010680 | eduki Mathe | ZIP-Ordner _2010680 (Terme-Paket) = Sheet, AB 5 Seiten, 4 Stufen + Experten, Lösungen, Klasse 7/8/9 laut Lehrermaterial |
+| 04.12. 12:26 | lichtquellen_b_nutzen.jpg | Lichtquellen und Lichtempfänger: Arbeitsblatt Physik Optik mit Lösung | 1712558 | Eigen Physik | Ordner _1712558 = Sheet, PDF 2 Seiten, Text + 3 Fragen + Tabelle, Lösung S. 2 |
+| 04.12. 15:21 | speichern_b_nutzen.jpg | Daten speichern: Arbeitsblatt Informatik Speichermedien, Server und Cloud mit Lösung | 1860923 | eduki Digitale Bildung | Ordner _1860923 = Sheet, PDF 2 Seiten, Text + 5 Aufgaben, Lösung S. 2 |
+| 04.12. 19:07 | linfkt2_c_einblick.jpg | Lineare Funktionen wiederholen: Arbeitsblatt Mathe Teil 2 mit Lösungen | 1971824 | Eigen Mathe | ZIP-Ordner _1971824 (Paket Lineare Funktionen) = Sheet, PDF 7 Seiten, 5 Aufgaben, Lösungen S. 5-7 |
+| 05.12. 07:04 | optik_paket_c_einblick.jpg | Optik Unterrichtsreihe: Materialpaket Physik Licht, Schatten und Linsen mit Lösungen | 1728151 | eduki Naturwiss., Paket | Drive-Ordner Optik komplette Einheit = Sheet, 20 Material-Ordner gezählt, Lösungen stichprobenartig und aus früheren Läufen belegt, 2. Pin (1. am 17.11.), neues Bild C |
+| 05.12. 09:28 | binom3_b_nutzen.jpg | Dritte binomische Formel: Arbeitsblatt Mathe Einführung und Übung mit Lösung | 1711439 | eduki Mathe | ZIP-Ordner _1711439 (Binom-Paket) = Sheet, PDF 2 Seiten, 3 Aufgaben, Lösung S. 2 |
+| 05.12. 11:53 | dreitafel_paket_c_einblick.jpg | Dreitafelprojektion: Materialpaket Technik Klasse 7 bis 9 mit Lösungen | 2261259 | Eigen Technik, Paket | ZIP Dreitafelprojektion = Sheet, 2 Material-Ordner (2261254, 2261257), 5 + 4 Seiten mit Lösungen, Klasse 7/8/9 laut Lehrermaterial |
+| 05.12. 15:49 | lan_a_mockup.jpg | Lokale Netzwerke: Arbeitsblatt Informatik Peer-to-Peer und Client-Server mit Lösung | 1860864 | Eigen Informatik | Ordner _1860864 = Sheet, PDF 3 Seiten, 5 Fragen + Abbildungen + Skizze, Lösung S. 3 |
+| 05.12. 18:56 | farbcode_b_nutzen.jpg | Widerstand Farbcode: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105070 | eduki Naturwiss. | Ordner _2105070 = Sheet, PDF 5 Seiten, 5 Aufgaben, Lösungsblatt S. 5 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Sa 5.12. 18:56. Nächster Lauf füllt ab So 6.12. auf.
