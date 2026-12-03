@@ -172,7 +172,7 @@ def nutzen(pdf, fach, frage, antwort, bild, punkte, fuss, out):
     return save(im, out)
 
 
-def einblick(pdf, pages, beschriftung, fach, titel, untertitel, fakten, fuss, out):
+def einblick(pdf, pages, beschriftung, fach, titel, untertitel, fakten, fuss, out, dy=0):
     im = Image.new("RGBA", (W, H), BG)
     d = ImageDraw.Draw(im)
     tf = fit(d, titel, MOCHIY, W - 120, 110)
@@ -188,12 +188,12 @@ def einblick(pdf, pages, beschriftung, fach, titel, untertitel, fakten, fuss, ou
     xs = [36, 356, 676]
     for pno, x, lab, a in zip(pages, xs, beschriftung, [-3, 0, 3]):
         c = card(page_img(pdf, pno, pw), shadow=14).rotate(a, expand=True, resample=Image.BICUBIC)
-        im.alpha_composite(c, (x - 8, 650))
+        im.alpha_composite(c, (x - 8, 650 + dy))
         f = pop("Bold", 36)
         tw = d.textlength(lab, font=f)
         cx = x + 14 + pw // 2
-        d.rounded_rectangle([cx - tw / 2 - 24, 580, cx + tw / 2 + 24, 636], radius=28, fill=DARK)
-        d.text((cx - tw / 2, 585), lab, font=f, fill=WHITE)
+        d.rounded_rectangle([cx - tw / 2 - 24, 580 + dy, cx + tw / 2 + 24, 636 + dy], radius=28, fill=DARK)
+        d.text((cx - tw / 2, 585 + dy), lab, font=f, fill=WHITE)
     chips(d, fakten)
     footer(im, d, fuss)
     return save(im, out)
