@@ -320,3 +320,22 @@ Quellen: Drive (Einzel-PDFs aus Ordnern und aus Paket-ZIPs unter 10 MB). eduki n
 | 05.12. 18:56 | farbcode_b_nutzen.jpg | Widerstand Farbcode: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105070 | eduki Naturwiss. | Ordner _2105070 = Sheet, PDF 5 Seiten, 5 Aufgaben, Lösungsblatt S. 5 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Sa 5.12. 18:56. Nächster Lauf füllt ab So 6.12. auf.
+
+## Lauf 2026-12-05 (Queue war leer, 10 Pins für So 6.12. und Mo 7.12., Skript pinterest/2026-12-05-lauf/make.py, Texte in plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war leer. Varianten: 2x A, 5x B, 3x C.
+Übersprungen: Gleichungen lösen sicher beherrschen 1905009 (PDF enthält keine Lösung). Materialpaket Medienbildung 1995849 nicht genutzt (ZIP über 10 MB, keine entpackten Ordner gefunden).
+
+| Zeit | Bild (2026-12-05-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| So 06.12. 07:11 | transistor_paket_a_mockup.jpg | Transistorschaltung: Materialpaket Technik Dunkelschaltung und Darlington mit Lösungen | 2105262 | Technik (eigen), Paket | ZIP Transistortechnik = all_packages (Ordner 2105127, 2105121, 2433420), Lösungen in allen 3; Paket fehlte in sheet.csv, ergänzt (Preis offen) |
+| So 06.12. 09:34 | binom1_b_nutzen.jpg | Erste binomische Formel: Arbeitsblatt Mathe Einführung und Übung mit Lösung | 1710498 | Mathe (eduki) | ZIP-Ordner _1710498 (Binom-Paket), PDF 2 Seiten, 3 Aufgaben + Zusatz, Lösung S. 2 |
+| So 06.12. 12:07 | linsenkamera_b_nutzen.jpg | Linsenkamera Sammellinse: Arbeitsblatt Physik Optik mit Lösung | 1794801 | Physik (eigen) | Ordner _1794801 = Sheet, PDF 2 Seiten, 4 Fragen, Lösung S. 2 |
+| So 06.12. 15:13 | terme_mult_a_mockup.jpg | Terme multiplizieren und dividieren: Arbeitsblatt Mathe Klasse 7 bis 9 mit Lösungen | 2010700 | Mathematik (eigen) | ZIP-Ordner _2010700 (Terme-Paket) = Sheet, AB 6 Seiten, 4 Stufen + Experten, Lösungen, Klasse 7/8/9 laut Lehrermaterial |
+| So 06.12. 18:38 | binaer_b_nutzen.jpg | Binärsystem umrechnen: Arbeitsblatt Informatik Binärzahlen mit Lösung | 1762384 | Informatik und Medienbildung (eigen) | ZIP-Ordner _1762384 (Codes-Paket) = Sheet, PDF 2 Seiten, 8+8 Umrechnungen, Lösung S. 2 nachgerechnet |
+| Mo 07.12. 07:37 | terme_paket_c_einblick.jpg | Terme vereinfachen: Materialpaket Mathe Klasse 7 bis 9 mit Lösungen | 2011064 | Mathematik (eigen), Paket | ZIP = Sheet, 5 Material-Ordner (2010680, 2011058, 2010726, 2010700, 2011102), Klasse 7/8/9 laut Lehrermaterial, 2. Pin, neues Bild C |
+| Mo 07.12. 09:56 | holz_b_nutzen.jpg | Werkstoff Holz: Arbeitsblatt Technik Klasse 7 mit Lösung | 1894464 | Naturwissenschaften (eduki) | ZIP-Ordner _1894464 = Sheet, PDF 2 Seiten, Text + 6 Fragen, Lösung S. 2, Klasse 7 laut Titel |
+| Mo 07.12. 12:32 | sehen_c_einblick.jpg | Auge und Sehen: Arbeitsblatt Physik Optik Wahrnehmung mit Lösung | 1890965 | Naturwissenschaften (eduki) | Ordner _1890965 = Sheet, PDF 3 Seiten, Fragen + Kippbild + Farbwörter, Lösung S. 3 |
+| Mo 07.12. 15:41 | prozent_paket_c_einblick.jpg | Prozentrechnung mit Prozentstreifen: Materialpaket Mathe mit Lösungen | 1717254 | Mathe (eduki), Paket | ZIP = Sheet, 7 Material-Ordner, Lösungen in den Übungsblättern, 2. Pin, neues Bild C |
+| Mo 07.12. 19:21 | medien_b_nutzen.jpg | Digitale Medien sinnvoll nutzen: Arbeitsblatt Medienbildung Informatik mit Lösung | 1780244 | Digitale Bildung (eduki) | ZIP-Ordner _1780244 = Sheet, PDF 2 Seiten, 5 Fragen + Zuordnen, Lösung S. 2 (S. 2 wegen Namen im Kopf nicht gezeigt) |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Mo 7.12. 19:21. Nächster Lauf füllt ab Di 8.12. auf.
