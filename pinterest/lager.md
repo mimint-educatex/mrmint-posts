@@ -339,3 +339,22 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt,
 | Mo 07.12. 19:21 | medien_b_nutzen.jpg | Digitale Medien sinnvoll nutzen: Arbeitsblatt Medienbildung Informatik mit Lösung | 1780244 | Digitale Bildung (eduki) | ZIP-Ordner _1780244 = Sheet, PDF 2 Seiten, 5 Fragen + Zuordnen, Lösung S. 2 (S. 2 wegen Namen im Kopf nicht gezeigt) |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Mo 7.12. 19:21. Nächster Lauf füllt ab Di 8.12. auf.
+
+## Lauf 2026-12-07 (Queue war leer, 10 Pins für Di 8.12. und Mi 9.12., Skript pinterest/2026-12-07-lauf/make.py, Texte in plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt. Lager war leer. Varianten: 4x A, 4x B, 2x C.
+Übersprungen: Tastaturübungen 1719342 (PDF enthält keine Lösung).
+
+| Zeit | Bild (2026-12-07-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| 08.12. 07:14 | technik9_paket_a_mockup.jpg | Energietechnik und Bautechnik: Materialpaket Technik Klasse 9 mit Lösungen | 1995836 | Technik (eigen), Paket | Drive-Ordner Materialpaket Technik Klasse 9 = Sheet, 15 Material-Ordner gezählt, 12 PDFs mit Lösungsseiten angesehen, 3 Antriebs-Blätter aus früheren Läufen belegt, Klasse 9 laut Pakettitel |
+| 08.12. 09:49 | vierecksarten_a_mockup.jpg | Vierecksarten: Arbeitsblatt Mathe Vierecke erkennen und benennen mit Lösung | 2082290 | Mathe (eduki) | ZIP-Ordner _2082290 = Sheet, PDF 5 Seiten, 5 Aufgaben, Lösung S. 5 |
+| 08.12. 12:21 | streuung_b_nutzen.jpg | Reflexion, Streuung und Absorption: Arbeitsblatt Physik Optik mit Lösung | 1712567 | Physik (eigen) | Ordner _1712567 = Sheet, PDF 2 Seiten, 2 Fragen + Zuordnen, Lösung S. 2 |
+| 08.12. 15:36 | urheberrecht_a_mockup.jpg | Urheberrecht: Arbeitsblatt Medienbildung Informatik Klasse 5 mit Lösung | 1996319 | Digitale Bildung (eduki) | ZIP-Ordner _1996319 = Sheet, PDF 3 Seiten, Lösung S. 3, Klasse 5 laut Titel |
+| 08.12. 18:53 | binom_paket_c_einblick.jpg | Binomische Formeln: Materialpaket Mathe Klasse 8 mit Lösungen | 1714830 | Mathematik (eigen), Paket | ZIP Binomische Formeln = Sheet, 5 Material-Ordner, Lösungen in allen 5, Klasse 8 laut Lehrermaterial, 2. Pin, neues Bild C |
+| 09.12. 07:49 | bruch_paket_b_nutzen.jpg | Bruchrechnung wiederholen: Materialpaket Mathe Klasse 5 und 6 mit Lösungen | 1736914 | Vertretung (eduki), Paket | ZIP Bruchrechnung = Sheet, 4 Material-Ordner, Lösungen in allen 4, Klasse 5/6 laut Lehrermaterial, 2. Pin, neues Bild B |
+| 09.12. 10:17 | bohrerarten_a_mockup.jpg | Bohrerarten: Arbeitsblatt Technik Holzbohrer und Metallbohrer mit Lösung | 1967074 | Naturwissenschaften (eduki) | ZIP-Ordner _1967074 = Sheet, PDF 4 Seiten, 6 Fragen, Musterlösung S. 3-4 |
+| 09.12. 13:03 | kommunikation_b_nutzen.jpg | Mündliche und schriftliche Kommunikation: Arbeitsblatt Informatik mit Lösung | 1939529 | Informatik und Medienbildung (eigen) | ZIP-Ordner _1939529 = Sheet, PDF 2 Seiten, 6 Fragen, Lösung S. 2 |
+| 09.12. 16:27 | finsternis_b_nutzen.jpg | Sonnenfinsternis und Mondfinsternis: Arbeitsblatt Physik Optik mit Lösung | 1764819 | Naturwissenschaften (eduki) | Ordner _1764819 = Sheet, PDF 2 Seiten, 3 Fragen + 2 Bilder, Lösung S. 2, 2. Pin, neues Bild B |
+| 09.12. 20:14 | werkzeuge_c_einblick.jpg | Werkzeuge Metallbearbeitung: Arbeitsblatt Technik Klasse 8 mit Lösung | 2387234 | Technik (eigen) | ZIP-Ordner _2387234 = Sheet, AB 3 Seiten, Lösung S. 3, Klasse 8 laut Lehrermaterial |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Mi 9.12. 20:14. Nächster Lauf füllt ab Do 10.12. auf.

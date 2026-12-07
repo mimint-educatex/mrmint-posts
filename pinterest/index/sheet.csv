@@ -13,7 +13,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1717254,Materialpaket Prozentrechnen - mit Prozentstreifen,"15,99€",https://eduki.com/de/material/1717254,,,2026-12-07,2
 1710473,"Übungen zu Grundwert, Prozentwert und Prozentsatz","7,99€",https://eduki.com/de/material/1710473,,,2026-12-02 (eingeplant),1
 1713704,Innengewindeschneiden Videolehrgang,"4,99€",https://eduki.com/de/material/1713704,,,,
-1714830,Materialpaket binomische Formeln (Einführung/Übung),"7,99€",https://eduki.com/de/material/1714830,,,2026-11-21 (eingeplant),1
+1714830,Materialpaket binomische Formeln (Einführung/Übung),"7,99€",https://eduki.com/de/material/1714830,,,2026-12-08,2
 1745326,Bruchgleichungen - einfache Einführung mit Lösungen,"1,99€",https://eduki.com/de/material/1745326,,,2026-11-18,1
 2261254,Dreitafelprojektion Einführung und Übung,"3,99€",https://eduki.com/de/material/2261254,,,,
 2229152,Zahlenstrahl zeichnen Übung kleinschrittig,"2,99€",https://eduki.com/de/material/2229152,,,,
@@ -29,7 +29,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1985023,Ottomotor Viertaktmotor Zweitaktmotor - einfach erklärt,"2,99€",https://eduki.com/de/material/1985023,,,2026-11-20 (eingeplant),1
 1711439,Dritte binomische Formel Einführung / Wiederholung,"1,99€",https://eduki.com/de/material/1711439,,,2026-12-05,1
 1727736,Reflexion des Lichts - Zeichenübungen,"1,99€",https://eduki.com/de/material/1727736,,,2026-11-20 (eingeplant),1
-2082290,Vierecke erkennen und benennen - Vierecksarten,"2,99€",https://eduki.com/de/material/2082290,,,,
+2082290,Vierecke erkennen und benennen - Vierecksarten,"2,99€",https://eduki.com/de/material/2082290,,,2026-12-08,1
 2229372,Materialpaket - Zahlenstrahl zeichnen Übung,"5,99€",https://eduki.com/de/material/2229372,,,2026-11-27 (eingeplant),1
 1750258,Versorgung und Entsorgung Technik,"1,99€",https://eduki.com/de/material/1750258,,,,
 1995827,Materialpaket - Mobilität Ottomotor Dieselmotor Elektromotor,"5,99€",https://eduki.com/de/material/1995827,,,2026-12-02 (eingeplant),1
@@ -80,7 +80,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2105121,Transistor Dunkelschaltung - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105121,,,2026-11-28 (eingeplant),1
 2263890,Teilbarkeitsregeln Test / Wiederholung mit Lösungen,"2,99€",https://eduki.com/de/material/2263890,,,,
 2082156,Klassengemeinschaft stärken mit Musik,kostenlos,https://eduki.com/de/material/2082156,,,,
-1764819,Entstehung Sonnen- und Mondfinsternis - Optik,"1,99€",https://eduki.com/de/material/1764819,,,2026-11-19,1
+1764819,Entstehung Sonnen- und Mondfinsternis - Optik,"1,99€",https://eduki.com/de/material/1764819,,,2026-12-09,2
 2105114,Das Relais als Schalter - Elektrotechnik,"1,99€",https://eduki.com/de/material/2105114,,,,
 1860898,Materialpaket IT - Netzwerke,"5,99€",https://eduki.com/de/material/1860898,,,2026-11-25 (eingeplant),1
 1745623,"Stadt, Land, Fluss (3er-Set) - Für Vertretungen",kostenlos,https://eduki.com/de/material/1745623,,,,
@@ -93,7 +93,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2031525,Reflexionskarte Schuljahresende – Rückblick & Ausblick,kostenlos,https://eduki.com/de/material/2031525,,,,
 2105070,Festwiderstände Farbcodetabelle - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105070,,,2026-12-05,1
 2031541,Reflexion zum Schuljahresende – Wachstum & Ziele,kostenlos,https://eduki.com/de/material/2031541,,,,
-1736914,Materialpaket Bruchrechnung - Wiederholung / Vertretungsmaterial,"5,99€",https://eduki.com/de/material/1736914,,,2026-11-23 (eingeplant),1
+1736914,Materialpaket Bruchrechnung - Wiederholung / Vertretungsmaterial,"5,99€",https://eduki.com/de/material/1736914,,,2026-12-09,2
 1743497,Klassendienste - Kopiervorlagen für die Tafel,kostenlos,https://eduki.com/de/material/1743497,,,,
 1780240,EVA-Prinzip einfach erklärt - IT,"1,99€",https://eduki.com/de/material/1780240,,,2026-11-24 (eingeplant),1
 1860864,Lokale Netzwerke – Peer-to-Peer und Client-Server,"1,99€",https://eduki.com/de/material/1860864,,,2026-12-05,1
@@ -104,10 +104,10 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1905034,KI im Alltag verstehen – Arbeitsblatt zu Künstlicher Intelligenz Informatik / Medienbildung,"2,99€",https://eduki.com/de/material/1905034,,,2026-11-27 (eingeplant),1
 2045484,Feedback zur Stunde – Schülerrückmeldung einfach und strukturiert,kostenlos,https://eduki.com/de/material/2045484,,,,
 1720901,Proportionale Zuordnungen - Einführung + Festigung Grundvorstellungen,"3,99€",https://eduki.com/de/material/1720901,,,2026-11-18,1
-1996319,Urheberrecht Medienbildung Klasse 5,"1,99€",https://eduki.com/de/material/1996319,,,,
+1996319,Urheberrecht Medienbildung Klasse 5,"1,99€",https://eduki.com/de/material/1996319,,,2026-12-08,1
 1767939,Digitale Medien und ihre Nutzung - Medienbildung,"1,99€",https://eduki.com/de/material/1767939,,,,
 2107070,Vierecke erkennen und benennen Übung,"2,99€",https://eduki.com/de/material/2107070,,,2026-11-22 (eingeplant),2
-1939529,"Kommunikation – Gestik, Mimik, Textnachrichten mit Lösungen","1,99€",https://eduki.com/de/material/1939529,,,,
+1939529,"Kommunikation – Gestik, Mimik, Textnachrichten mit Lösungen","1,99€",https://eduki.com/de/material/1939529,,,2026-12-09,1
 1728878,Leerer Stoffverteilungsplan anpassbar auf jedes Schuljahr,kostenlos,https://eduki.com/de/material/1728878,,,,
 1995368,Dieselmotor - einfach erklärt - Vergleich Ottomotor,"1,99€",https://eduki.com/de/material/1995368,,,2026-11-30,1
 1995849,Materialpaket - Medienbildung Klasse 5 komplette Einheit,"11,99€",https://eduki.com/de/material/1995849,,,,
@@ -118,7 +118,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1860923,Daten Speichern - Speichermedien (Cloud / Server),"1,99€",https://eduki.com/de/material/1860923,,,2026-12-04,1
 1712558,Lichtquellen und Lichtempfänger - Optik,"1,99€",https://eduki.com/de/material/1712558,,,2026-12-04,1
 1835424,Übersicht Operatorentraining Physik,kostenlos,https://eduki.com/de/material/1835424,,,,
-1967074,Bohrerarten im Technikunterricht – mit Lösungen,"2,99€",https://eduki.com/de/material/1967074,,,,
+1967074,Bohrerarten im Technikunterricht – mit Lösungen,"2,99€",https://eduki.com/de/material/1967074,,,2026-12-09,1
 1731900,Selbstkontrolle-Checkliste,kostenlos,https://eduki.com/de/material/1731900,,,,
 1835428,Übersicht Operatorentraining Technik,kostenlos,https://eduki.com/de/material/1835428,,,,
 1729298,Hausaufgabenpartner-Liste,kostenlos,https://eduki.com/de/material/1729298,,,,
@@ -159,14 +159,14 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1761709,Codierung im Alltag – Wie Informationen verständlich werden,"2,99€",https://eduki.com/de/material/1761709,,,2026-12-02 (eingeplant),1
 1798939,Eigenschaften von Metallen Experiment,"3,99€",https://eduki.com/de/material/1798939,,,,
 1710489,Einführung von Termen und Variablen,"1,99€",https://eduki.com/de/material/1710489,,,2026-11-20 (eingeplant),1
-1995836,Materialpaket - Technik Klasse 9,"18,99€",https://eduki.com/de/material/1995836,,,,
+1995836,Materialpaket - Technik Klasse 9,"18,99€",https://eduki.com/de/material/1995836,,,2026-12-08,1
 1716794,Relativer und absoluter Vergleich verdeutlicht am Downloadbalken - Prozentstreifen,"1,99€",https://eduki.com/de/material/1716794,,,2026-11-28 (eingeplant),1
 1905009,Gleichungen lösen sicher beherrschen – Arbeitsblatt mit gestuften Aufgaben,"2,99€",https://eduki.com/de/material/1905009,,,,
 1881032,Smart Grid - intelligentes Stromnetz,"1,99€",https://eduki.com/de/material/1881032,,,,
 1716816,Messschieber Übungen am Legostein,"1,49€",https://eduki.com/de/material/1716816,,,2026-11-23 (eingeplant),2
 1716814,Prozentwert mit Dreisatz und Formel berechnen,"2,99€",https://eduki.com/de/material/1716814,,,,
 1772243,ASCII - Code Einfrührung + Übungsaufgaben,"2,99€",https://eduki.com/de/material/1772243,,,2026-11-26 (eingeplant),1
-1712567,Beleuchtete Objekte - Physik Optik,"1,99€",https://eduki.com/de/material/1712567,,,,
+1712567,Beleuchtete Objekte - Physik Optik,"1,99€",https://eduki.com/de/material/1712567,,,2026-12-08,1
 1758651,Bautechnik - Mauerwerksverbände verstehen: Läufer vs. Binder,"1,99€",https://eduki.com/de/material/1758651,,,,
 1766351,Umfang und Flächeninhalt Rechteck & Quadrat Zusammenfassung,"1,99€",https://eduki.com/de/material/1766351,,,,
 1768034,Binomische Formeln faktorisieren - Übung mit Merkkasten,"1,99€",https://eduki.com/de/material/1768034,,,,
@@ -195,7 +195,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2105079,Das ohmsche Gesetz URI - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105079,,,2026-11-25 (eingeplant),1
 2406298,Metall sägen Arbeitsblatt mit Lösungen,"2,99€",https://eduki.com/de/material/2406298,,,2026-11-20 (eingeplant),1
 2409866,Übersicht Spannungsteiler MicroBit Anwendung Elektrotechnik,"1,99€",https://eduki.com/de/material/2409866,,,,
-2387234,Werkzeuge Metallbearbeitung Arbeitsblatt mit Übersicht,"2,99€",https://eduki.com/de/material/2387234,,,,
+2387234,Werkzeuge Metallbearbeitung Arbeitsblatt mit Übersicht,"2,99€",https://eduki.com/de/material/2387234,,,2026-12-09,1
 1914443,Warmwasserversorgung im Haus - Energietechnik,"1,99€",https://eduki.com/de/material/1914443,,,,
 2105127,Darlington Schaltung und bistabile Kippstufe,"1,99€",https://eduki.com/de/material/2105127,,,,
 2105040,Einstieg Elektrontechnik - Was ist Strom?,"2,99€",https://eduki.com/de/material/2105040,,,,
