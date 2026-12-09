@@ -358,3 +358,20 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt,
 | 09.12. 20:14 | werkzeuge_c_einblick.jpg | Werkzeuge Metallbearbeitung: Arbeitsblatt Technik Klasse 8 mit Lösung | 2387234 | Technik (eigen) | ZIP-Ordner _2387234 = Sheet, AB 3 Seiten, Lösung S. 3, Klasse 8 laut Lehrermaterial |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Mi 9.12. 20:14. Nächster Lauf füllt ab Do 10.12. auf.
+
+## Lauf 2026-12-09 (10 Pins, Queue war leer, Start Do 10.12.)
+
+Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt. Lager war leer. Varianten: 4x A, 3x B, 3x C. Nur Materialien mit Lösung im PDF gebaut (Reflexion, Tastaturübungen, Gleichungen lösen sicher übersprungen: keine Lösung im PDF). Hinweis: Speichermedien (1910715): Ordner heißt Vergleich von Speichermedien, PDF heißt Daten Speichern Speichermedien II, Inhalt ist der Vergleichstabelle-Vergleich, daher akzeptiert. Klasse nur bei Datenschutz belegt (Titel Klasse 5). Davon 1 Paket (Teilbarkeit, 7 Ordner im ZIP gezählt).
+
+| Zeit | Bild | Titel | ID | Board |
+|---|---|---|---|---|
+| 2026-12-10 07:23 | 2026-12-09-lauf/out/schaltzeichen_a_mockup.jpg | Schaltzeichen: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105053 | Naturwissenschaften (eduki) |
+| 2026-12-10 09:52 | 2026-12-09-lauf/out/teilbarkeit_ab5_b_nutzen.jpg | Teilbarkeitsregeln: Arbeitsblatt Mathe kombinierte Regeln mit Lösung | 2263852 | Mathematik (eduki) |
+| 2026-12-10 12:34 | 2026-12-09-lauf/out/smartgrid_b_nutzen.jpg | Smart Grid: Arbeitsblatt Technik Stromnetz mit Lösung | 1881032 | Technik (eigen) |
+| 2026-12-10 15:47 | 2026-12-09-lauf/out/datenschutz_a_mockup.jpg | Datenschutz: Arbeitsblatt Medienbildung Klasse 5 mit Lösung | 1996326 | Informatik und Medienbildung (eigen) |
+| 2026-12-10 19:08 | 2026-12-09-lauf/out/sammellinse_bild_a_mockup.jpg | Sammellinse Bildentstehung: Arbeitsblatt Physik Optik mit Lösung | 1842405 | Physik (eigen) |
+| 2026-12-11 07:38 | 2026-12-09-lauf/out/bruchgleichungen_b_nutzen.jpg | Bruchgleichungen: Arbeitsblatt Mathe Einführung mit Lösung | 1745326 | Mathematik (eduki) |
+| 2026-12-11 10:11 | 2026-12-09-lauf/out/waermedaemmung_c_einblick.jpg | Wärmedämmung: Arbeitsblatt Technik Energietechnik mit Lösung | 1985072 | Naturwissenschaften (eduki) |
+| 2026-12-11 13:29 | 2026-12-09-lauf/out/speichermedien_c_einblick.jpg | Speichermedien: Arbeitsblatt Informatik Vergleich mit Lösung | 1910715 | Digitale Bildung (eduki) |
+| 2026-12-11 16:42 | 2026-12-09-lauf/out/teilbarkeit_paket_c_einblick.jpg | Teilbarkeitsregeln: Materialpaket Mathe mit Test und Lösungen | 2263901 | Mathematik (eigen) |
+| 2026-12-11 20:03 | 2026-12-09-lauf/out/einheiten_a_mockup.jpg | Einheiten umrechnen: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105049 | Technik (eigen) |
