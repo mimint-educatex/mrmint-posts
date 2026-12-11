@@ -375,3 +375,22 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, ZIPs unter 10 MB). eduki nicht genutzt,
 | 2026-12-11 13:29 | 2026-12-09-lauf/out/speichermedien_c_einblick.jpg | Speichermedien: Arbeitsblatt Informatik Vergleich mit Lösung | 1910715 | Digitale Bildung (eduki) |
 | 2026-12-11 16:42 | 2026-12-09-lauf/out/teilbarkeit_paket_c_einblick.jpg | Teilbarkeitsregeln: Materialpaket Mathe mit Test und Lösungen | 2263901 | Mathematik (eigen) |
 | 2026-12-11 20:03 | 2026-12-09-lauf/out/einheiten_a_mockup.jpg | Einheiten umrechnen: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105049 | Technik (eigen) |
+
+## Lauf 2026-12-11 (Queue war leer, 10 Pins für Sa 12.12. und So 13.12., Skript pinterest/2026-12-11-lauf/make.py, Texte in plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, Pakete als entpackte Drive-Ordner). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war leer. Varianten: 4x A, 3x B, 3x C. Kaum noch Materialien ohne Pin im Drive auffindbar: Mathe und Physik fehlen diesmal fast ganz (2 Mathe, 0 Physik), viele Katalog-IDs ohne Drive-Ordner (z. B. 1967053, 1736890, 1710492, 1798939, 2381716).
+Hinweis Pakete: Elektrotechnik 2105265 und Informatik Klasse 7 1888746 liegen als Ordner ohne ID im Namen (Titel = Katalog), 14 bzw. mindestens 15 Material-Ordner gesehen. Im Informatik-Paket haben Caesar Übungen und Verbindungen ins Internet keine Lösungsseite im PDF, Titel sagt trotzdem "mit Lösungen" (Davide: alle Materialien haben Lösungen), bitte bei Gelegenheit prüfen.
+
+| Zeit | Bild (2026-12-11-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| Sa 12.12. 07:31 | prozentsatz_a_mockup.jpg | Prozentsatz berechnen: Arbeitsblatt Mathe Prozentstreifen und Dreisatz mit Lösung | 1716801 | Mathematik (eigen) | Ordner _1716801 = Sheet, PDF 4 Seiten, Lösung S. 3-4 |
+| Sa 12.12. 10:06 | relais_c_einblick.jpg | Relais: Arbeitsblatt Technik Elektrotechnik Steuerstromkreis mit Lösung | 2105114 | Naturwissenschaften (eduki) | Ordner _2105114 = Sheet, PDF 3 Seiten, 5 Aufgaben, Lösung S. 3 |
+| Sa 12.12. 12:49 | info7_paket_a_mockup.jpg | Informatik: Materialpaket Klasse 7 komplette Einheit mit Lösungen | 1888746 | Informatik und Medienbildung (eigen), Paket | Ordner Materialpaket Informatik Klasse 7 = Sheet, 14 Material-Ordner gezählt, Klasse 7 laut Pakettitel |
+| Sa 12.12. 16:02 | stromkreis_a_mockup.jpg | Stromkreis: Arbeitsblatt Technik Elektrotechnik Kurzschluss mit Lösung | 2105056 | Technik (eigen) | Ordner _2105056 = Sheet, PDF 3 Seiten, Lösung S. 3 |
+| Sa 12.12. 19:44 | prozentwert_b_nutzen.jpg | Prozentwert berechnen: Arbeitsblatt Mathe mit Dreisatz und Formel mit Lösung | 1716814 | Mathematik (eduki) | Ordner _1716814 = Sheet, PDF 5 Seiten, Lösung S. 3-5 |
+| So 13.12. 07:52 | codierung_b_nutzen.jpg | Codes im Alltag: Arbeitsblatt Informatik Codierung Eiercode Morsecode mit Lösung | 1761341 | Digitale Bildung (eduki) | Ordner _1761341 = Sheet, PDF 4 Seiten, Lösung S. 4 (S. 3 mit Namen im Kopf nicht gezeigt) |
+| So 13.12. 10:29 | energiesparhaeuser_a_mockup.jpg | Energiesparhäuser: Arbeitsblatt Technik Energietechnik Passivhaus mit Lösung | 1985082 | Technik (eigen) | Ordner _1985082 = Sheet, PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| So 13.12. 13:08 | elektro_paket_c_einblick.jpg | Elektrotechnik: Materialpaket Technik Klasse 9 und 10 mit Lösungen | 2105265 | Naturwissenschaften (eduki), Paket | Ordner Materialpaket Elektrotechnik komplett = Sheet, mindestens 15 Material-Ordner, Klasse 9/10 laut Katalogtitel, Lösungen in allen gesichteten PDFs |
+| So 13.12. 15:51 | fehlersuche_b_nutzen.jpg | Fehlersuche in Schaltungen: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105220 | Naturwissenschaften (eduki) | Ordner _2105220 = Sheet, PDF 3 Seiten, Lösung S. 3 |
+| So 13.12. 18:22 | lasten_c_einblick.jpg | Lasten und Kräfte an Gebäuden: Arbeitsblatt Technik Bautechnik mit Lösung | 1761730 | Technik (eigen) | Ordner _1761730 = Sheet, PDF 4 Seiten, 8 Fragen, Lösung S. 3-4 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 2 von 10. Queue reicht bis So 13.12. 18:22. Nächster Lauf füllt ab Mo 14.12. auf.
