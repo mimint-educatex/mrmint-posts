@@ -394,3 +394,22 @@ Hinweis Pakete: Elektrotechnik 2105265 und Informatik Klasse 7 1888746 liegen al
 | So 13.12. 18:22 | lasten_c_einblick.jpg | Lasten und Kräfte an Gebäuden: Arbeitsblatt Technik Bautechnik mit Lösung | 1761730 | Technik (eigen) | Ordner _1761730 = Sheet, PDF 4 Seiten, 8 Fragen, Lösung S. 3-4 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 2 von 10. Queue reicht bis So 13.12. 18:22. Nächster Lauf füllt ab Mo 14.12. auf.
+
+## Lauf 2026-12-13 (Queue war leer, 10 Pins für Mo 14.12. und Di 15.12., Skripte pinterest/2026-12-13-lauf/make.py und plan.py)
+Quellen: Drive. eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog bzw. "MrMint Materialliste (eduki-Links)" und PDF-Inhalt. Varianten: 4x A, 3x B, 3x C. 3 neue Technik-Materialien (2557474, 2557463, 2489093) in sheet.csv ergänzt. Übersprungen: 1715537 (nur 1 von 4 Lehrgängen mit Lösung im PDF), 1773644 (ohne Lösungsblatt).
+Hinweis: Lösungsseite in 1842414 (Sammellinse Bildentstehung II) hat "Herr Leone" in der Kopfzeile (nicht auf dem Pin). Reserve ohne Pin in Drive: 2557448, 2489121, 2452155, 2433773, 2432970, 1758651, 2569716, 2590384, 2590133.
+
+| Zeit | Bild (2026-12-13-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| Mo 14.12. 07:21 | anreissen_a_mockup.jpg | Anreißen und Körnen: Arbeitsblatt Technik Metallbearbeitung mit Lösung | 2557474 | Technik (eigen) | Ordner _2557474 + Materialliste (2,99€), PDF 2 Seiten, Lösung S. 2 |
+| Mo 14.12. 09:43 | binom2_a_mockup.jpg | Zweite binomische Formel: Arbeitsblatt Mathe Einführung und Übung mit Lösung | 1710492 | Mathematik (eduki) | ZIP-Ordner _1710492 = Sheet, 2 Seiten, 3 Aufgaben + Zusatz, Lösung S. 2 |
+| Mo 14.12. 12:17 | sammellinse_paket_c_einblick.jpg | Sammellinse: Materialpaket Physik Optik mit Lösungen | 2381737 | Physik (eigen) | ZIP Sammellinse, 4 Material-Ordner gezählt, Lösungen in allen 4, 2. Pin, neues Bild C |
+| Mo 14.12. 15:26 | medien_a_mockup.jpg | Digitale Medien: Arbeitsblatt Medienbildung Informatik mit Lösung | 1767939 | Digitale Bildung (eduki) | ZIP-Ordner _1767939 = Sheet, 2 Seiten, Lösung S. 2 |
+| Mo 14.12. 18:49 | bohren_c_einblick.jpg | Bohren und Senken: Arbeitsblatt Technik Metallbearbeitung mit Lösung | 2557463 | Naturwissenschaften (eduki) | Ordner _2557463 + Materialliste, PDF 3 Seiten, Lösung S. 3 |
+| Di 15.12. 07:36 | zuordnungen_paket_a_mockup.jpg | Zuordnungen und Prozentrechnung: Materialpaket Mathe mit Lösungen | 1720926 | Mathematik (eigen) | Drive-Ordner Materialpaket, 11 Material-Ordner gezählt, Lösungen in gesichteten PDFs |
+| Di 15.12. 10:02 | schatten_b_nutzen.jpg | Kernschatten und Halbschatten: Arbeitsblatt Physik Optik mit Lösung | 1745625 | Naturwissenschaften (eduki) | Ordner _1745625 = Sheet, Bild-PDF 2 Seiten, Lösung S. 2, 2. Pin, neues Bild B |
+| Di 15.12. 12:54 | feilen_b_nutzen.jpg | Feilen in der Metallbearbeitung: Arbeitsblatt Technik mit Lösung | 2489093 | Technik (eigen) | Ordner _2489093 + Materialliste, PDF 3 Seiten, Lösung S. 3 |
+| Di 15.12. 16:13 | codes_paket_b_nutzen.jpg | Codes und Codierung: Materialpaket Informatik mit Lösungen | 1781196 | Informatik und Medienbildung (eigen) | ZIP Codes, 4 Material-Ordner, Lösungen sichtbar, 2. Pin, neues Bild B |
+| Di 15.12. 19:57 | faktorisieren_c_einblick.jpg | Binomische Formeln faktorisieren: Arbeitsblatt Mathe Klasse 7 und 8 mit Lösung | 1768034 | Mathematik (eduki) | ZIP-Ordner _1768034 = Sheet, AB 2 Seiten (18 Terme) + Lösungs-PDF, Klasse 7/8 laut Lehrermaterial |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Di 15.12. 19:57. Nächster Lauf füllt ab Mi 16.12. auf.
