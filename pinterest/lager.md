@@ -397,7 +397,7 @@ Board-Verteilung: 5 eigene, 5 eduki. Pakete: 2 von 10. Queue reicht bis So 13.12
 
 ## Lauf 2026-12-13 (Queue war leer, 10 Pins für Mo 14.12. und Di 15.12., Skripte pinterest/2026-12-13-lauf/make.py und plan.py)
 Quellen: Drive. eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog bzw. "MrMint Materialliste (eduki-Links)" und PDF-Inhalt. Varianten: 4x A, 3x B, 3x C. 3 neue Technik-Materialien (2557474, 2557463, 2489093) in sheet.csv ergänzt. Übersprungen: 1715537 (nur 1 von 4 Lehrgängen mit Lösung im PDF), 1773644 (ohne Lösungsblatt).
-Hinweis: Lösungsseite in 1842414 (Sammellinse Bildentstehung II) hat "Herr Leone" in der Kopfzeile (nicht auf dem Pin). Reserve ohne Pin in Drive: 2557448, 2489121, 2452155, 2433773, 2432970, 1758651, 2569716, 2590384, 2590133.
+Hinweis: Lösungsseite in 1842414 (Sammellinse Bildentstehung II) hat "Herr Leone" in der Kopfzeile (nicht auf dem Pin). Reserve ohne Pin in Drive: 2557448, 2489121, 2452155, 2432970, 1758651, 2569716, 2590384, 2590133.
 
 | Zeit | Bild (2026-12-13-lauf/out/) | Titel | URL-ID | Board | Prüfung |
 |---|---|---|---|---|---|
