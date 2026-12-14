@@ -66,12 +66,12 @@ def s1(L):
     p = 1.0; cv2.rectangle(L, (80, 478), (80 + int(76 * p), 484), MINT, -1, AA)
     pc = 1.0
     if pc > 0:
-        oy = 0
+        oy = int(7 * math.sin(TA * 2.6))
         TXT.append((100, 640 + oy, "ZIEL IM ENTWURF", BODY(24, "SemiBold"), fade(MINT, bg, pc), "la"))
         rrect(L, 100, 690 + oy, 980, 950 + oy, 34, fill=fade(WHITE, bg, pc))
         f = HEAD(62); a, b, c = "Die Schüler ", "können", " …"
         wa, wb, wc = f.getlength(a), f.getlength(b), f.getlength(c); x0 = 540 - (wa + wb + wc) / 2; yc = 820 + oy
-        hot = TA >= 6.0; dx = 6 * math.sin(TA * 38) * max(0, 1 - (TA - 6.0) / 1.0) if hot else 0
+        hot = TA >= 6.0; dx = 6 * math.sin(TA * 38) * max(0, 1 - (TA - 6.0) / 1.0) if hot else 3 * math.sin(TA * 16)
         col = fade(INK, WHITE, pc)
         TXT.append((x0, yc, a, f, col, "lm")); TXT.append((x0 + wa + dx, yc, b, f, RED if hot else col, "lm")); TXT.append((x0 + wa + wb, yc, c, f, col, "lm"))
         if hot:
