@@ -62,11 +62,11 @@ def stamp(L, label, cx, cy, ang, col, p):
 # ---- Folie 1
 def s1(L):
     bg = DG
-    headline(bg, WHITE, ["Dieses Wort im Ziel", "schadet dir in der", "Lehrprobe."], 190, 74, [0.1, 1.0, 1.9], lh=90)
-    p = ease((TA - 2.0) / 0.5); cv2.rectangle(L, (80, 478), (80 + int(76 * p), 484), MINT, -1, AA)
-    pc = ease((TA - 1.0) / 0.6)
+    headline(bg, WHITE, ["Dieses Wort im Ziel", "schadet dir in der", "Lehrprobe."], 190, 74, [-5, -5, -5], lh=90)
+    p = 1.0; cv2.rectangle(L, (80, 478), (80 + int(76 * p), 484), MINT, -1, AA)
+    pc = 1.0
     if pc > 0:
-        oy = int((1 - pc) * 40)
+        oy = 0
         TXT.append((100, 640 + oy, "ZIEL IM ENTWURF", BODY(24, "SemiBold"), fade(MINT, bg, pc), "la"))
         rrect(L, 100, 690 + oy, 980, 950 + oy, 34, fill=fade(WHITE, bg, pc))
         f = HEAD(62); a, b, c = "Die Schüler ", "können", " …"
