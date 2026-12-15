@@ -85,11 +85,12 @@ def note(L, x0, y0, w, h, lines, col=INK, bg=PAPER, alpha=1.0, chk=None):
     for k in range(lines): cv2.line(L, (x0 + 28, y0 + 40 + k * 34), (x0 + w - 28 - (k % 2) * 50, y0 + 40 + k * 34), GREYL if bg == PAPER else col, 6, AA)
 
 PARENT = (70, 130, 160)
-def heart(L, cx, cy, s, col):
-    t = np.linspace(0, 2 * math.pi, 60)
-    x = 16 * np.sin(t) ** 3; y = -(13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t))
-    pts = np.stack([cx + x * s / 16, cy + y * s / 16], 1).astype(np.int32)
-    cv2.fillPoly(L, [pts], col, AA)
+def heart(L, cx, cy, s, col=None):
+    r = max(int(s * 0.55), 4)
+    cv2.circle(L, (cx, cy), r, (252, 208, 70), -1, AA); cv2.circle(L, (cx, cy), r, (196, 140, 30), max(r // 12, 2), AA)
+    for sg in (-1, 1): cv2.circle(L, (cx + sg * int(r * 0.36), cy - int(r * 0.2)), max(int(r * 0.11), 2), (90, 55, 20), -1, AA)
+    cv2.ellipse(L, (cx, cy + int(r * 0.05)), (int(r * 0.55), int(r * 0.5)), 0, 20, 160, (90, 55, 20), max(r // 10, 2), AA)
+    for sg in (-1, 1): cv2.circle(L, (cx + sg * int(r * 0.62), cy + int(r * 0.2)), max(int(r * 0.13), 2), (245, 150, 130), -1, AA)
 def cup(L, cx, by, steam=True):
     rrect(L, cx - 60, by - 100, cx + 60, by, 14, fill=PAPER, line=INK, th=5)
     cv2.ellipse(L, (cx + 66, by - 55), (30, 32), 0, -90, 90, INK, 6, AA)
@@ -118,19 +119,17 @@ def s2(L):
     pc = ease((TA - 2.7) / 0.5)
     if pc > 0:
         oy = int((1 - pc) * 80)
-        cup(L, 300, 1000 - oy, pc > 0.9); cup(L, 480, 1000 - oy, pc > 0.9)
+        cup(L, 200, 1000 - oy, pc > 0.9); cup(L, 380, 1000 - oy, pc > 0.9)
     pp = ease((TA - 3.9) / 0.5)
     if pp > 0:
-        oy = int((1 - pp) * 80); cx, cy = 780, 990 - oy
+        oy = int((1 - pp) * 80); cx, cy = 830, 990 - oy
         cv2.ellipse(L, (cx, cy), (150, 28), 0, 0, 360, INK, 5, AA); cv2.ellipse(L, (cx, cy - 4), (144, 24), 0, 0, 360, PAPER, -1, AA)
         for k, (dx, dy) in enumerate([(-70, -26), (0, -40), (70, -26)]):
             cv2.circle(L, (cx + dx, cy + dy), 38, (214, 168, 98), -1, AA); cv2.circle(L, (cx + dx, cy + dy), 38, (160, 110, 50), 4, AA)
             for q in range(3): cv2.circle(L, (cx + dx - 14 + q * 14, cy + dy - 8 + (q % 2) * 16), 5, (110, 70, 30), -1, AA)
-    ps = ease((TA - 6.3) / 0.6)
-    if ps > 0:
-        for k, x in enumerate([260, 540, 820]):
-            rise = (TA - 6.3) * 40 + k * 15
-            heart(L, x, 760 - int(min(rise, 120)), int(60 * ps), MINT)
+    person(L, 560, 960, 95, PARENT)
+    ps = ease((TA - 6.4) / 0.35)
+    if ps > 0: heart(L, 560, 770 - int(6 * math.sin(TA * 5)), int(120 * ps))
     return L
 def s3(L):
     bg = WHITE
@@ -202,7 +201,7 @@ def s7(L):
             cv2.circle(L, (440 + k * 100, 830 + oy), 20, fade(MINT, bg, a * p), -1, AA)
     return L
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7}
-PATH = {}
+PATH = {2: [(4.9, 1.0, 540, 675), (5.8, 2.2, 560, 840), (6.8, 2.2, 560, 840), (7.5, 1.0, 540, 675)]}
 
 def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
 def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
@@ -266,7 +265,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5, 3.0], 2: [1.0, 3.6, 5.0, 6.8], 3: [1.0, 4.4, 5.0], 4: [3.5, 5.2, 6.4], 5: [2.0, 4.5, 6.8], 6: [1.0, 4.0, 5.5], 7: [0.5, 3.8]}
+        pts = {1: [0.0, 1.5, 3.0], 2: [3.6, 5.5, 6.0, 6.6, 7.2], 3: [1.0, 4.4, 5.0], 4: [3.5, 5.2, 6.4], 5: [2.0, 4.5, 6.8], 6: [1.0, 4.0, 5.5], 7: [0.5, 3.8]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
