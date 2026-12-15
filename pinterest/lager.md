@@ -413,3 +413,23 @@ Hinweis: Lösungsseite in 1842414 (Sammellinse Bildentstehung II) hat "Herr Leon
 | Di 15.12. 19:57 | faktorisieren_c_einblick.jpg | Binomische Formeln faktorisieren: Arbeitsblatt Mathe Klasse 7 und 8 mit Lösung | 1768034 | Mathematik (eduki) | ZIP-Ordner _1768034 = Sheet, AB 2 Seiten (18 Terme) + Lösungs-PDF, Klasse 7/8 laut Lehrermaterial |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 3 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Di 15.12. 19:57. Nächster Lauf füllt ab Mi 16.12. auf.
+
+## Lauf 2026-12-15 (Queue war leer, 10 Pins für Mi 16.12. und Do 17.12., Skripte pinterest/2026-12-15-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs, ZIPs unter 10 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog bzw. Materialliste (Preis) und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war leer. Varianten: 3x A, 4x B, 3x C. Pakete: 1 von 10 (Lineare Funktionen, 2 Material-Ordner gezählt).
+Übersprungen: Goodnotes 1780714 (keine Lösung im PDF), Paket Schrägbild 2229365 (am 03.12. gepinnt, nur 14 Tage Abstand, im Buffer wieder gelöscht und durch 2010726 ersetzt), Paket Technisches Zeichnen 2381716 (Bohrungen bemaßen ohne Lösungsseite), 2557448 (Preis nicht in der Materialliste belegt). Physik: nur noch 2. Pins möglich (alle anderen Optik-Pins jünger als 14 Tage). Reserve in Drive: 2557448, 2489121, 2452155, 2432970, 2569716, 2590384, 2590133, 1718021, 2011102.
+Hinweis: Mauerverbände 1758651 hat "Herr Leone" in der Kopfzeile von Seite 1, deshalb auf dem Pin nur Seiten 3 bis 5. Klasse 7 bis 9 bei 2011058 und 2010726 aus dem Lehrermaterial (BW Bildungsplan Klassen 7/8/9).
+
+| Zeit | Bild (2026-12-15-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| Mi 16.12. 07:34 | zuordnungen_a_mockup.jpg | Proportionale und antiproportionale Zuordnungen: Arbeitsblätter Mathe mit Lösungen | 1709208 | Mathematik (eigen) | Ordner _1709208 = Sheet (5,99€), PDF 18 Seiten, Lösungen und Tipps ab S. 7 |
+| Mi 16.12. 10:08 | ausmultiplizieren_c_einblick.jpg | Terme ausmultiplizieren: Arbeitsblatt Mathe Klasse 7 bis 9 mit Lösung | 2011058 | Mathematik (eduki) | Paket-ZIP Terme, Ordner _2011058 = Sheet, PDF 4 Seiten, Lösung S. 2 und 4 |
+| Mi 16.12. 12:41 | linfkt1_b_nutzen.jpg | Lineare Funktionen wiederholen: Arbeitsblatt Mathe mit Lösung | 1967053 | Mathematik (eigen) | Paket-ZIP, Ordner _1967053 = Sheet, Bild-PDF 7 Seiten, 6 Aufgaben, Lösung ab S. 5 |
+| Mi 16.12. 15:19 | spiegelbild_a_mockup.jpg | Spiegelbild: Arbeitsblatt Physik Optik mit Lösung | 1927498 | Physik (eigen) | Ordner _1927498 = Sheet, Bild-PDF 4 Seiten, 6 Fragen, Lösung S. 3 und 4, 2. Pin, neues Bild A |
+| Mi 16.12. 18:03 | ki_alltag_b_nutzen.jpg | KI im Alltag verstehen: Arbeitsblatt Informatik Medienbildung mit Lösung | 1905034 | Digitale Bildung (eduki) | Ordner _1905034 = Sheet, Bild-PDF 5 Seiten, 8 Situationen, Lösung S. 4 und 5, 2. Pin, neues Bild B |
+| Do 17.12. 07:57 | linfkt_paket_c_einblick.jpg | Lineare Funktionen: Materialpaket Mathe Wiederholung mit Lösungen | 1971836 | Mathematik (eduki), Paket | ZIP = 2 Material-Ordner (Teil I _1967053, Teil II _1971824), je 7 Seiten, Lösung ab S. 5, 2. Pin, neues Bild C |
+| Do 17.12. 10:44 | weisses_licht_b_nutzen.jpg | Zerlegung des weißen Lichts: Arbeitsblatt Physik Optik mit Lösung | 2082193 | Naturwissenschaften (eduki) | Ordner _2082193 = Sheet, Bild-PDF 3 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, neues Bild B |
+| Do 17.12. 13:16 | gewinde_b_nutzen.jpg | Kernlochdurchmesser berechnen: Arbeitsblatt Technik Gewindeschneiden mit Lösung | 1732322 | Technik (eigen) | ZIP-Ordner _1732322 = Sheet, PDF 4 Seiten (2 Texte, 2 Lösungsseiten) |
+| Do 17.12. 16:31 | klammern_a_mockup.jpg | Terme mit Plus- und Minusklammer: Arbeitsblatt Mathe Klasse 7 bis 9 mit Lösung | 2010726 | Mathematik (eduki) | Paket-ZIP Terme, Ordner _2010726 = Sheet (2,99€), PDF 4 Seiten, Lösung S. 2 und 4 |
+| Do 17.12. 19:12 | mauerverbaende_c_einblick.jpg | Mauerverbände: Arbeitsblatt Technik Bautechnik mit Lösung | 1758651 | Technik (eigen) | Ordner _1758651 = Sheet (1,99€), PDF 6 Seiten, Lösung S. 5 und 6 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 1 von 10. Queue reicht bis Do 17.12. 19:12. Nächster Lauf füllt ab Fr 18.12. auf.
