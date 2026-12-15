@@ -1,6 +1,6 @@
 W_ = {
  1: "Das 0.0 0.24|kann 0.32 0.48|im 0.52 0.56|Referendariat 0.64 1.6|ein 1.76 1.92|echter 2.04 2.32|Zeitfresser 2.48 3.12|sein. 3.28 3.76",
- 2: "Oh, 0.72 1.12|das 1.44 1.6|muss 1.64 1.76|noch 1.84 1.92|ein 2.0 2.16|bisschen 2.24 2.56|weiter 2.64 2.88|nach 2.92 3.12|links. 3.2 3.88|Und 4.88 4.96|das 5.04 5.12|vielleicht 5.16 5.52|doch 5.6 5.76|nochmal 5.84 6.16|weiter 6.2 6.4|nach 6.44 6.64|oben. 6.72 7.24|Und 8.2 8.32|das 8.4 8.56|sitzt 8.6 8.96|auch 9.0 9.12|noch 9.2 9.28|nicht 9.36 9.52|optimal. 9.64 10.4",
+ 2: "Oh, 0.14 0.54|das 0.86 1.02|muss 1.06 1.18|noch 1.26 1.34|ein 1.42 1.58|bisschen 1.66 1.98|weiter 2.06 2.3|nach 2.34 2.54|links. 2.62 3.3|Und 3.86 3.94|das 4.02 4.1|vielleicht 4.14 4.5|doch 4.58 4.74|nochmal 4.82 5.14|weiter 5.18 5.38|nach 5.42 5.62|oben. 5.7 6.22|Und 6.72 6.84|das 6.92 7.08|sitzt 7.12 7.48|auch 7.52 7.64|noch 7.72 7.8|nicht 7.88 8.04|optimal. 8.16 8.92",
  3: "Hast 0.0 0.24|du 0.28 0.32|dich 0.373 0.48|gerade 0.6 0.88|selbst 0.96 1.28|erkannt? 1.36 2.08",
  4: "Perfektionismus 0.0 0.96|bei 1.04 1.2|Arbeitsblättern 1.28 2.0|und 2.04 2.08|PowerPoints 2.16 2.96|kann 3.04 3.2|dich 3.24 3.52|unnötig 3.64 4.08|viel 4.12 4.32|Zeit 4.4 4.56|kosten. 4.64 5.28",
  5: "Dabei 0.0 0.32|ist 0.4 0.48|den 0.52 0.56|Prüfern 0.64 1.12|der 1.2 1.28|Millimeter 1.36 1.92|egal. 2.2 2.64|Und 2.8 2.88|den 2.96 3.04|Schülern 3.12 3.52|auch. 3.56 4.08",

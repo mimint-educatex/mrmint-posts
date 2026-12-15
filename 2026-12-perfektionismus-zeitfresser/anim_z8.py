@@ -7,7 +7,7 @@ W, H = 1080, 1350; FPS = 30
 DG = (16, 72, 57); WHITE = (255, 255, 255); MINT = (44, 168, 158); INK = (18, 26, 24)
 GREY = (150, 160, 157); GREYL = (226, 231, 229); RED = (200, 70, 60); PAPER = (246, 248, 247)
 AA = cv2.LINE_AA
-AUD = [3.448, 9.587, 1.907, 4.937, 3.736, 3.605, 4.415, 3.683]
+AUD = [3.448, 8.229, 1.907, 4.937, 3.736, 3.605, 4.415, 3.683]
 A0 = 0.4; TAIL = 0.9; K = 1.08
 DUR = [A0 + a / K + TAIL for a in AUD]
 SLIDE_Y = 170; CAPY = 1345; SH = 1090
@@ -144,14 +144,14 @@ def s2(L):
     bg = WHITE
     headline(bg, INK, ["Noch ein kleines", "bisschen..."], 190, 70, [0.0, 0.5], lh=88)
     p = ease((TA + 0.2) / 0.5)
-    ax = int(30 * (1 - ease((TA - 3.0) / 0.5)))
-    by = int(26 * (1 - ease((TA - 6.6) / 0.5)))
-    cd = max(TA - 9.4, 0.0)
-    cx = int(10 * math.sin(cd * 16) * math.exp(-cd * 1.6)) if TA > 9.4 else 0
-    cy = -int(12 * ease(cd / 0.3)) if TA > 9.4 else 0
+    ax = int(30 * (1 - ease((TA - 2.5) / 0.5)))
+    by = int(26 * (1 - ease((TA - 5.6) / 0.5)))
+    cd = max(TA - 7.9, 0.0)
+    cx = int(10 * math.sin(cd * 16) * math.exp(-cd * 1.6)) if TA > 7.9 else 0
+    cy = -int(12 * ease(cd / 0.3)) if TA > 7.9 else 0
     abscene(L, ax, 0, 0, by, cx, cy)
     cv2.line(L, (180, 500), (180, 1090), (232, 90, 80) if False else (200, 200, 200), 3, AA)
-    for t0, (x, y, d) in [(3.0, (140, 555, "l")), (6.6, (370, 615, "u"))]:
+    for t0, (x, y, d) in [(2.5, (140, 555, "l")), (5.6, (370, 615, "u"))]:
         pk = ease((TA - t0) / 0.2) * (1 - ease((TA - t0 - 0.9) / 0.3))
         if pk > 0.02:
             if d == "l": cv2.arrowedLine(L, (x + 30, y), (x - 10, y), MINT, 8, AA, tipLength=0.5)
@@ -268,7 +268,7 @@ def calendar(L, x0, y0, w, h, mark=0.0, ok=0.0):
     cx, cy = x0 + 50 + 2 * (w - 100) // 4, y0 + 105
     if mark > 0: cv2.circle(L, (cx, cy), int(26 * mark), MINT, 6, AA)
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8}
-PATH = {2: [(0.3, 1.0, 540, 675), (1.2, 1.35, 540, 790), (9.6, 1.35, 540, 790), (10.6, 1.0, 540, 675)]}
+PATH = {2: [(0.3, 1.0, 540, 675), (1.2, 1.35, 540, 790), (8.4, 1.35, 540, 790), (9.4, 1.0, 540, 675)]}
 
 def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
 def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
