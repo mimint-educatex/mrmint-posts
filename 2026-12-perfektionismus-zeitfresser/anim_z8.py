@@ -195,16 +195,24 @@ def hourglass(L, cx, cy, h, w, level):
     top, bot = cy - h // 2, cy + h // 2
     glass = np.array([(cx - w, top), (cx + w, top), (cx + 8, cy), (cx + w, bot), (cx - w, bot), (cx - 8, cy)], np.int32)
     cv2.fillPoly(L, [glass], (232, 244, 248), AA)
-    sy = int((h // 2 - 14) * (1 - level))
-    ytop = top + 14 + sy
-    wt = int(w * (cy - ytop) / (cy - top))
-    if level < 0.98: cv2.fillPoly(L, [np.array([(cx - wt, ytop), (cx + wt, ytop), (cx + 6, cy - 4), (cx - 6, cy - 4)], np.int32)], GOLD, AA)
-    hb = int((h // 2 - 14) * level)
-    wb = int(w * hb / (h // 2 - 14 + 1))
-    cv2.fillPoly(L, [np.array([(cx - w + 8, bot - 6), (cx + w - 8, bot - 6), (cx + max(wb, 6), bot - 6 - hb), (cx - max(wb, 6), bot - 6 - hb)], np.int32)], GOLD, AA)
+    gm = np.zeros(L.shape[:2], np.uint8)
+    cv2.fillPoly(gm, [glass], 255)
+    sm = np.zeros(L.shape[:2], np.uint8)
+    half = h // 2
+    # Sand oben: sinkt von voll nach leer
+    ytop = int(top + 10 + (half - 20) * (1 - (1 - level)) * 0 + (half - 10) * level)
+    cv2.rectangle(sm, (cx - w, ytop), (cx + w, cy - 2), 255, -1)
+    # Sand unten: Haufen waechst, oben spitz
+    hb = int((half - 12) * level)
+    if hb > 2:
+        cv2.fillPoly(sm, [np.array([(cx - w, bot), (cx + w, bot), (cx + 22, bot - hb), (cx - 22, bot - hb)], np.int32)], 255)
+    # Strahl
+    if 0.02 < level < 0.98:
+        cv2.rectangle(sm, (cx - 3, cy - 2), (cx + 3, bot - hb), 255, -1)
+    sand = (sm > 0) & (gm > 0)
+    L[sand] = GOLD
     cv2.polylines(L, [glass], True, INK, 6, AA)
     cv2.line(L, (cx - w - 14, top - 8), (cx + w + 14, top - 8), INK, 12, AA); cv2.line(L, (cx - w - 14, bot + 8), (cx + w + 14, bot + 8), INK, 12, AA)
-    if level > 0.02 and level < 0.98: cv2.line(L, (cx, cy), (cx, bot - 6 - hb), GOLD, 4, AA)
 def s4(L):
     bg = WHITE
     d = ease((TA - 0.05) / 0.35)
@@ -214,7 +222,7 @@ def s4(L):
     pa = ease((TA - 1.0) / 0.4)
     TXT.append((540, 440, "bei Arbeitsblättern und PowerPoints", BODY(40, "SemiBold"), fade(INK, WHITE, pa), "mm"))
     if pa > 0:
-        hourglass(L, 280, 820, 380, 110, min(max((TA - 1.2) / 4.0, 0.0), 1.0))
+        hourglass(L, 280, 820, 380, 110, min(max((TA - 1.0) / 3.8, 0.0), 1.0))
         bx, byy = 560, 660
         fbox(L, bx, byy, 340, 220, "pic")
         cv2.arrowedLine(L, (bx, byy + 260), (bx + 340, byy + 260), RED, 6, AA, tipLength=0.04)
@@ -410,7 +418,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 3.0, 6.0, 8.5], 3: [0.5, 1.5], 4: [0.1, 1.5, 4.8], 5: [1.5, 2.6, 3.8], 6: [1.0, 2.5, 3.8], 7: [1.7, 2.1, 2.5, 2.9, 3.4], 8: [3.0]}
+        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 3.0, 6.0, 8.5], 3: [0.5, 1.5], 4: [0.1, 1.2, 2.4, 3.6, 4.8], 5: [1.5, 2.6, 3.8], 6: [1.0, 2.5, 3.8], 7: [1.7, 2.1, 2.5, 2.9, 3.4], 8: [3.0]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
