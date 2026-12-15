@@ -291,21 +291,30 @@ def s7(L):
     hand = (360, 1000)
     person(L, 330, 1090, 100, DG)
     t0 = T(7, "Planungsdetails")
-    f = ease((TA - t0) / 3.0)
-    for k, (bx, by, col, lab, sz) in enumerate([(230, 690, (232, 90, 80), "mm", 44), (360, 640, GOLD, "bündig", 30), (470, 700, PARENT, "Schrift", 32)]):
-        x = bx + int(f * (120 + 160 * k)); y = by - int(f * (450 + 60 * k))
-        wob = int(10 * math.sin(TA * 2 + k))
-        if y > 330 and f < 1.0:
-            balloon(L, x + wob, y, 66, 82, col, lab, sz, hand if f < 0.02 else (x + wob, y + 100) if False else (hand[0] + int((x - hand[0]) * 0.3), hand[1] - int(80 * (1 - f * 0.3))))
+    f = min(max((TA - t0) / 2.4, 0.0), 1.0) ** 1.7
+    for k, (bx, by, col, lab, sz) in enumerate([(220, 700, (232, 90, 80), "mm", 44), (350, 640, GOLD, "bündig", 30), (470, 720, PARENT, "Schrift", 32)]):
+        wob = int(8 * math.sin(TA * 2 + k))
+        if f <= 0.0:
+            x, y = bx + wob, by
+            balloon(L, x, y, 66, 82, col, lab, sz, (hand[0] + (k - 1) * 8, hand[1]))
+        else:
+            x = bx + int(f * (760 + 90 * k)); y = by - int(f * (520 + 60 * k)) + int(10 * math.sin(TA * 3 + k) * f)
+            if x < 1220 and y > -150:
+                bot = (x, y + 82)
+                end = (x - int(40 * f) - 10 + int(14 * math.sin(TA * 5 + k)), y + 82 + 150)
+                mid = (x - int(30 * f), y + 82 + 80)
+                pts = np.array([bot, mid, end], np.int32)
+                cv2.polylines(L, [pts], False, GREY, 3, AA)
+                balloon(L, x, y, 66, 82, col, lab, sz, bot)
     pb = ease((TA - 0.3) / 0.5)
     if pb > 0:
-        by = 620 + int(8 * math.sin(TA * 1.6)) + int((1 - pb) * 80)
-        cv2.line(L, (700, by + 150), (380, hand[1]), GREY, 3, AA)
+        by = 800 + int(8 * math.sin(TA * 1.6)) + int((1 - pb) * 80)
+        cv2.line(L, (700, by + 140), (380, hand[1]), GREY, 3, AA)
         cv2.ellipse(L, (700, by), (115, 140), 0, 0, 360, MINT, -1, AA)
         cv2.ellipse(L, (655, by - 50), (20, 38), -30, 0, 360, (130, 220, 212), -1, AA)
         TXT.append((700, by + 6, "Inhalt", BODY(44, "SemiBold"), WHITE, "mm"))
     pc = ease((TA - T(7, "ausschlaggebend")) / 0.4)
-    if pc > 0: check(L, 880, 560, 46, MINT, 14, pc)
+    if pc > 0: check(L, 880, 700, 46, MINT, 14, pc)
     return L
 def s8(L):
     bg = DG
@@ -401,7 +410,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 3.0, 6.0, 8.5], 3: [0.5, 1.5], 4: [0.1, 1.5, 4.8], 5: [1.5, 2.6, 3.8], 6: [1.0, 2.5, 3.8], 7: [0.5, 2.0, 4.5], 8: [3.0]}
+        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 3.0, 6.0, 8.5], 3: [0.5, 1.5], 4: [0.1, 1.5, 4.8], 5: [1.5, 2.6, 3.8], 6: [1.0, 2.5, 3.8], 7: [1.7, 2.1, 2.5, 2.9, 3.4], 8: [3.0]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
