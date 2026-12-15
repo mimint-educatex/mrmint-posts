@@ -28,9 +28,9 @@ nutzen(S+"farben.pdf", "PHYSIK · OPTIK", "Weißes Licht", "zerlegen", (1, (30, 
 nutzen(S+"gewinde.pdf", "TECHNIK · METALL", "Kernloch\nberechnen", "für Gewinde", (3, (20, 30, 575, 400)),
        ["Formel für den Kernloch-Durchmesser", "Nenndurchmesser und Steigung", "Rechenbeispiele M10 und M5", "Mit Lösung"],
        "Gewinde schneiden vorbereiten", "out/gewinde_b_nutzen.jpg")
-mockup(None, [(S+"schraeg_ab.pdf", 1), (S+"schraeg_loes.pdf", 1), (S+"schraeg2.pdf", 1)], "TECHNIK · MATERIALPAKET", "Schrägbild\nzeichnen",
-       "Kavalierperspektive Schritt für Schritt", ["2 Materialien", "Zeichenübungen", "mit Lösungen"],
-       "Räumlich zeichnen lernen", "out/schraegbild_paket_a_mockup.jpg")
+mockup(S+"klammer.pdf", [1, 3], "MATHE · KLASSE 7 BIS 9", "Plus- und\nMinusklammer",
+       "Klammern auflösen, Vorzeichen drehen", ["4 Seiten", "Expertenaufgaben", "mit Lösung"],
+       "Vorzeichen sicher beherrschen", "out/klammern_a_mockup.jpg")
 einblick(S+"mauer.pdf", [3, 4, 5], ["Fehler finden", "Grundriss", "Lösung"], "TECHNIK · BAUTECHNIK", "Mauerverbände",
          "Läufer und Binder unterscheiden", ["6 Seiten", "Ausschneiden", "mit Lösung"],
          "Mauern verstehen", "out/mauerverbaende_c_einblick.jpg", dy=70)
