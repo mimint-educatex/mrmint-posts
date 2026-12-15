@@ -140,32 +140,71 @@ def s1(L):
     col = WHITE if TA < 2.4 else fade(RED, DG, ease((TA - 2.4) / 0.4)) if False else WHITE
     clock(L, 800, 880, 120, -90 + fast, -60 + fast / 12, WHITE if TA < 2.4 else (240, 120, 105), 9)
     return L
+def keycap(L, cx, cy, d, press):
+    oy = int(8 * press)
+    rrect(L, cx - 60, cy - 50 + oy + (8 - 8 * press if False else 0), cx + 60, cy + 50 + oy, 16, fill=fade(MINT, PAPER, press * 0.8) if press > 0.05 else PAPER, line=INK, th=5)
+    dx, dy = {"l": (-1, 0), "u": (0, -1), "r": (1, 0), "d": (0, 1)}[d]
+    col = WHITE if press > 0.5 else INK
+    cv2.arrowedLine(L, (cx - dx * 24, cy + oy - dy * 24), (cx + dx * 24, cy + oy + dy * 24), col, 8, AA, tipLength=0.5)
+def pulse(t0, dur=0.25):
+    return ease((TA - t0) / 0.08) * (1 - ease((TA - t0 - dur) / 0.1))
 def s2(L):
     bg = WHITE
     headline(bg, INK, ["Noch ein kleines", "bisschen..."], 190, 70, [0.0, 0.5], lh=88)
-    p = ease((TA + 0.2) / 0.5)
-    ax = int(30 * (1 - ease((TA - 2.5) / 0.5)))
-    by = int(26 * (1 - ease((TA - 5.6) / 0.5)))
+    rrect(L, 110, 470, 970, 930, 22, fill=(60, 66, 70), line=INK, th=5)
+    rrect(L, 140, 500, 940, 900, 10, fill=WHITE)
+    cv2.rectangle(L, (500, 930), (580, 980), (60, 66, 70), -1, AA); cv2.rectangle(L, (400, 975), (680, 995), (60, 66, 70), -1, AA)
+    steps = lambda t0, n: sum(ease((TA - t0 - 0.28 * k) / 0.12) for k in range(n))
+    ax = -int(9 * steps(2.5, 3)) + 27
+    by = -int(8 * steps(5.5, 3)) + 24
     cd = max(TA - 7.9, 0.0)
-    cx = int(10 * math.sin(cd * 16) * math.exp(-cd * 1.6)) if TA > 7.9 else 0
-    cy = -int(12 * ease(cd / 0.3)) if TA > 7.9 else 0
-    abscene(L, ax, 0, 0, by, cx, cy)
-    cv2.line(L, (180, 500), (180, 1090), (232, 90, 80) if False else (200, 200, 200), 3, AA)
-    for t0, (x, y, d) in [(2.5, (140, 555, "l")), (5.6, (370, 615, "u"))]:
-        pk = ease((TA - t0) / 0.2) * (1 - ease((TA - t0 - 0.9) / 0.3))
-        if pk > 0.02:
-            if d == "l": cv2.arrowedLine(L, (x + 30, y), (x - 10, y), MINT, 8, AA, tipLength=0.5)
-            else: cv2.arrowedLine(L, (x, y + 30), (x, y - 10), MINT, 8, AA, tipLength=0.5)
+    cx = int(14 * math.sin(cd * 18) * math.exp(-cd * 1.2)) if TA > 7.9 else 0
+    cy = int(10 * math.sin(cd * 13 + 1) * math.exp(-cd * 1.2)) if TA > 7.9 else 0
+    fbox(L, 190 + ax, 560, 420, 70, "head")
+    fbox(L, 190, 670 + by, 300, 200, "pic")
+    fbox(L, 560 + cx, 670 + cy, 320, 200, "table")
+    cv2.line(L, (190, 520), (190, 890), (200, 200, 200), 3, AA)
+    mx = 640 - int(120 * ease((TA - 2.4) / 0.9)) + int(80 * ease((TA - 5.4) / 0.9)) - int(0 * TA)
+    my = 600 + int(20 * math.sin(TA * 1.5))
+    cv2.fillPoly(L, [np.array([(mx, my), (mx, my + 52), (mx + 15, my + 40), (mx + 38, my + 40)], np.int32)], INK, AA)
+    keycap(L, 330, 1110, "l", pulse(2.5) + pulse(2.78) + pulse(3.06))
+    keycap(L, 540, 1110, "u", pulse(5.5) + pulse(5.78) + pulse(6.06))
+    kd = pulse(7.9, 0.2) + pulse(8.2, 0.2)
+    keycap(L, 750, 1110, "r", min(kd, 1))
     return L
 def s3(L):
     bg = WHITE
     headline(bg, INK, ["Kommt dir das", "bekannt vor?"], 190, 70, [0.0, 0.5], lh=88)
-    abscene(L, 0, 0, 0, 0, 0, -12)
-    p = ease((TA - 1.0) / 0.4)
+    person(L, 290, 1000, 110, MINT)
+    p = ease((TA - 0.9) / 0.4)
     if p > 0:
-        TXT.append((780, 560 - int(8 * math.sin(TA * 3)), "?", HEAD(170), fade(MINT, PAPER, p), "mm"))
-        heart(L, 320, 560, int(70 * p))
+        bubble(L, 120, 520, 460, 720, 270, PAPER, INK, p)
+        TXT.append((290, 620 - int(6 * math.sin(TA * 3)), "?", HEAD(120), fade(MINT, PAPER, p), "mm"))
+    rrect(L, 560, 480, 960, 1100, 150, fill=(222, 238, 244), line=INK, th=6)
+    for k in range(3): cv2.line(L, (600 + k * 70, 560 + k * 20), (700 + k * 70, 500 + k * 20), (250, 252, 253), 10, AA)
+    pm = ease((TA - 0.2) / 0.5)
+    person(L, 760, 1040, int(90 * pm), fade(MINT, (222, 238, 244), 0.7))
+    fb = ease((TA - 0.5) / 0.4)
+    if fb > 0:
+        sw = int(18 * math.sin(TA * 4))
+        fbox(L, 690 + sw, 780, 140, 90, "table", GREY)
+    pe = ease((TA - 1.36) / 0.4)
+    if pe > 0: heart(L, 420, 840, int(80 * pe))
     return L
+def hourglass(L, cx, cy, h, w, level):
+    top, bot = cy - h // 2, cy + h // 2
+    glass = np.array([(cx - w, top), (cx + w, top), (cx + 8, cy), (cx + w, bot), (cx - w, bot), (cx - 8, cy)], np.int32)
+    cv2.fillPoly(L, [glass], (232, 244, 248), AA)
+    sy = int((h // 2 - 14) * (1 - level))
+    ytop = top + 14 + sy
+    wt = int(w * (cy - ytop) / (cy - top))
+    if level < 0.98: cv2.fillPoly(L, [np.array([(cx - wt, ytop), (cx + wt, ytop), (cx + 6, cy - 4), (cx - 6, cy - 4)], np.int32)], GOLD, AA)
+    hb = int((h // 2 - 14) * level)
+    wb = int(w * hb / (h // 2 - 14 + 1))
+    cv2.fillPoly(L, [np.array([(cx - w + 8, bot - 6), (cx + w - 8, bot - 6), (cx + max(wb, 6), bot - 6 - hb), (cx - max(wb, 6), bot - 6 - hb)], np.int32)], GOLD, AA)
+    cv2.polylines(L, [glass], True, INK, 6, AA)
+    cv2.line(L, (cx - w - 14, top - 8), (cx + w + 14, top - 8), INK, 12, AA); cv2.line(L, (cx - w - 14, bot + 8), (cx + w + 14, bot + 8), INK, 12, AA)
+    if level > 0.02 and level < 0.98: cv2.line(L, (cx, cy), (cx, bot - 6 - hb), GOLD, 4, AA)
 def s4(L):
     bg = WHITE
     d = ease((TA - 0.05) / 0.35)
@@ -175,66 +214,96 @@ def s4(L):
     pa = ease((TA - 1.0) / 0.4)
     TXT.append((540, 440, "bei Arbeitsblättern und PowerPoints", BODY(40, "SemiBold"), fade(INK, WHITE, pa), "mm"))
     if pa > 0:
-        abscene(L, 0, 0, 0, 0, 0, -12)
-    pc = ease((TA - T(4, "Zeit")) / 0.4)
-    if pc > 0:
-        clock(L, 880, 560, 80 + int(10 * pc), -90 + TA * 400, -60 + TA * 33, fade((232, 90, 80), PAPER, pc), 8)
+        hourglass(L, 280, 820, 380, 110, min(max((TA - 1.2) / 4.0, 0.0), 1.0))
+        bx, byy = 560, 660
+        fbox(L, bx, byy, 340, 220, "pic")
+        cv2.arrowedLine(L, (bx, byy + 260), (bx + 340, byy + 260), RED, 6, AA, tipLength=0.04)
+        cv2.arrowedLine(L, (bx + 340, byy + 260), (bx, byy + 260), RED, 6, AA, tipLength=0.04)
+        for k in range(0, 340, 20): cv2.line(L, (bx + k, byy + 290), (bx + k, byy + 290 + (22 if k % 100 == 0 else 12)), GREY, 3, AA)
+        cv2.line(L, (bx, byy + 290), (bx + 340, byy + 290), GREY, 3, AA)
+        TXT.append((bx + 170, byy + 340, "genau 3,2 mm?", BODY(34, "SemiBold"), fade(RED, WHITE, ease((TA - 2.0) / 0.4)), "mm"))
     return L
+def magnifier(L, cx, cy, r, p):
+    cv2.circle(L, (cx, cy), r, WHITE, -1, AA)
+    cv2.circle(L, (cx, cy), r, INK, 8, AA)
+    cv2.line(L, (cx + int(r * 0.7), cy + int(r * 0.7)), (cx + int(r * 1.5), cy + int(r * 1.5)), INK, 18, AA)
 def s5(L):
     bg = WHITE
     headline(bg, INK, ["Der Millimeter", "ist egal"], 190, 70, [0.0, 0.5], lh=88)
-    paper(L, 270, 480, 810, 800)
-    fbox(L, 310, 520, 300, 60, "head"); fbox(L, 310, 610, 220, 150, "table"); fbox(L, 560, 610, 210, 150, "pic")
-    pm = ease((TA - 1.0) / 0.4)
+    cv2.rectangle(L, (150, 480), (500, 600), (240, 245, 244), -1, AA); cv2.rectangle(L, (150, 480), (500, 600), INK, 4, AA)
+    cv2.rectangle(L, (514, 480), (900, 600), (240, 245, 244), -1, AA); cv2.rectangle(L, (514, 480), (900, 600), INK, 4, AA)
+    pm = ease((TA - 0.8) / 0.5)
     if pm > 0:
-        cv2.line(L, (310, 600), (312 + 0, 600), RED, 4, AA)
-        TXT.append((540, 850, "1 mm", BODY(40, "SemiBold"), fade(GREY, WHITE, pm), "mm"))
-    px = ease((TA - 2.0) / 0.35)
+        cx, cy, r = 507, 610 + int((1 - pm) * 30), 190
+        cv2.circle(L, (cx, cy), r, WHITE, -1, AA)
+        cv2.rectangle(L, (cx - 150, cy - 90), (cx - 30, cy + 90), (240, 245, 244), -1, AA); cv2.rectangle(L, (cx - 150, cy - 90), (cx - 30, cy + 90), INK, 5, AA)
+        cv2.rectangle(L, (cx + 30, cy - 90), (cx + 150, cy + 90), (240, 245, 244), -1, AA); cv2.rectangle(L, (cx + 30, cy - 90), (cx + 150, cy + 90), INK, 5, AA)
+        cv2.arrowedLine(L, (cx - 28, cy), (cx + 28, cy), RED, 5, AA, tipLength=0.3); cv2.arrowedLine(L, (cx + 28, cy), (cx - 28, cy), RED, 5, AA, tipLength=0.3)
+        TXT.append((cx, cy + 135, "1 mm", BODY(34, "SemiBold"), RED, "mm"))
+        cv2.circle(L, (cx, cy), r, INK, 8, AA)
+        cv2.line(L, (cx + 134, cy + 134), (cx + 220, cy + 220), INK, 18, AA)
+    px = ease((TA - 2.2) / 0.3)
     if px > 0:
-        cv2.line(L, (470, 825), (470 + int(140 * px), 875), (232, 90, 80), 10, AA)
-        cv2.line(L, (470 + int(140 * px), 825), (470, 875), (232, 90, 80), 10, AA) if px > 0.99 else None
-    for cx, col, lab, t0 in [(300, DG, "Prüfer", 0.6), (780, MINT, "Schüler", 3.0)]:
+        cx, cy = 507, 610
+        cv2.line(L, (cx - 170, cy - 170), (cx - 170 + int(340 * px), cy - 170 + int(340 * px)), (232, 90, 80), 14, AA)
+        if px > 0.99: cv2.line(L, (cx + 170, cy - 170), (cx - 170, cy + 170), (232, 90, 80), 14, AA)
+    for cx, col, lab, t0, ts in [(280, DG, "Prüfer", 0.6, 2.3), (800, MINT, "Schüler", 3.0, 3.5)]:
         pp = ease((TA - t0) / 0.4)
         if pp > 0:
-            person(L, cx, 1060 + int(3 * math.sin(TA * 2)), 90, col)
-            TXT.append((cx, 1190, lab, BODY(30, "SemiBold"), GREY, "mm"))
-    ps = ease((TA - 3.5) / 0.4)
-    if ps > 0: heart(L, 780, 930, int(70 * ps))
-    pe = ease((TA - 2.3) / 0.4)
-    if pe > 0: heart(L, 300, 930, int(70 * pe))
+            sh = int(10 * math.sin(max(TA - ts, 0) * 8) * math.exp(-max(TA - ts, 0) * 2)) if TA > ts else 0
+            person(L, cx, 1050 + sh, 90, col)
+            TXT.append((cx, 1180, lab, BODY(30, "SemiBold"), GREY, "mm"))
+            ps = ease((TA - ts) / 0.4)
+            if ps > 0: heart(L, cx, 920, int(70 * ps))
     return L
 def s6(L):
     bg = WHITE
     headline(bg, INK, ["Aufbau und", "Inhalte zählen"], 190, 70, [0.0, 0.5], lh=88)
-    paper(L)
     t0 = T(6, "strukturelle")
-    for k, nm in enumerate(["Aufgabe 1", "Aufgabe 2", "Aufgabe 3"]):
-        p = ease((TA - t0 - 0.35 * k) / 0.4)
+    cols = [DG, MINT, DG, MINT]
+    for k in range(4):
+        p = (TA - t0 - 0.3 * k) / 0.35
         if p <= 0: continue
-        y = 520 + k * 170; ox = int((1 - p) * 50)
-        rrect(L, 170 + ox, y, 910 + ox, y + 130, 14, fill=WHITE, line=INK, th=4)
-        cv2.circle(L, (230 + ox, y + 65), 36, DG, -1, AA)
-        TXT.append((230 + ox, y + 65, str(k + 1), BODY(36, "SemiBold"), WHITE, "mm"))
-        lines(L, 300 + ox, y + 45, 2, 540)
-    pi = ease((TA - T(6, "Inhalte")) / 0.4)
+        dy = int((1 - ease(p)) * -300)
+        y = 960 - k * 120 + dy
+        rrect(L, 130, y, 530, y + 105, 14, fill=cols[k])
+        cv2.line(L, (170, y + 52), (400, y + 52), WHITE, 6, AA)
+    TXT.append((330, 1140, "Aufbau", BODY(34, "SemiBold"), GREY, "mm"))
+    ti = T(6, "Inhalte")
+    pi = ease((TA - ti + 0.3) / 0.4)
     if pi > 0:
-        for k in range(3): check(L, 860, 585 + k * 170, 30, MINT, 10, ease((TA - T(6, "Inhalte") - 0.25 * k) / 0.3))
+        rrect(L, 610, 540 + int((1 - pi) * 40), 940, 1060 + int((1 - pi) * 40), 18, fill=PAPER, line=INK, th=5)
+        for k in range(7):
+            pk = ease((TA - ti - 0.15 * k) / 0.3)
+            if pk > 0: cv2.line(L, (650, 600 + k * 64), (650 + int((250 - (k % 3) * 50) * pk), 600 + k * 64), MINT if k % 3 == 0 else GREYL, 8, AA)
+        TXT.append((775, 1140, "Inhalt", BODY(34, "SemiBold"), GREY, "mm"))
+        check(L, 880, 1020, 40, MINT, 12, ease((TA - ti - 1.0) / 0.4))
     return L
+def balloon(L, cx, cy, rx, ry, col, lab, size, hand):
+    cv2.line(L, (cx, cy + ry), hand, GREY, 3, AA)
+    cv2.ellipse(L, (cx, cy), (rx, ry), 0, 0, 360, col, -1, AA)
+    cv2.fillPoly(L, [np.array([(cx - 10, cy + ry + 10), (cx + 10, cy + ry + 10), (cx, cy + ry - 4)], np.int32)], col, AA)
+    cv2.ellipse(L, (cx - rx // 3, cy - ry // 3), (rx // 6, ry // 4), -30, 0, 360, tuple(min(255, c + 70) for c in col), -1, AA)
+    TXT.append((cx, cy + 6, lab, BODY(size, "SemiBold"), WHITE, "mm"))
 def s7(L):
     bg = WHITE
     headline(bg, INK, ["Nicht in Details", "verlieren"], 190, 70, [0.0, 0.5], lh=88)
-    paper(L)
-    fade_p = 1 - ease((TA - T(7, "Planungsdetails")) / 1.2)
-    fbox(L, 180, 520, 520, 70, "head"); fbox(L, 180, 640, 360, 250, "table"); fbox(L, 600, 640, 300, 250, "pic")
-    lines(L, 180, 950, 4, 700)
-    col = fade(GREY, PAPER, max(fade_p, 0))
-    for k in range(0, 700, 20):
-        h = 18 if k % 100 == 0 else 10
-        cv2.line(L, (180 + k, 1060), (180 + k, 1060 + h), col, 3, AA)
-    cv2.line(L, (180, 1060), (880, 1060), col, 3, AA)
-    for k in range(0, 560, 20):
-        h = 18 if k % 100 == 0 else 10
-        cv2.line(L, (150, 520 + k), (150 + h, 520 + k), col, 3, AA)
+    hand = (360, 1000)
+    person(L, 330, 1090, 100, DG)
+    t0 = T(7, "Planungsdetails")
+    f = ease((TA - t0) / 3.0)
+    for k, (bx, by, col, lab, sz) in enumerate([(230, 690, (232, 90, 80), "mm", 44), (360, 640, GOLD, "bündig", 30), (470, 700, PARENT, "Schrift", 32)]):
+        x = bx + int(f * (120 + 160 * k)); y = by - int(f * (450 + 60 * k))
+        wob = int(10 * math.sin(TA * 2 + k))
+        if y > 330 and f < 1.0:
+            balloon(L, x + wob, y, 66, 82, col, lab, sz, hand if f < 0.02 else (x + wob, y + 100) if False else (hand[0] + int((x - hand[0]) * 0.3), hand[1] - int(80 * (1 - f * 0.3))))
+    pb = ease((TA - 0.3) / 0.5)
+    if pb > 0:
+        by = 620 + int(8 * math.sin(TA * 1.6)) + int((1 - pb) * 80)
+        cv2.line(L, (700, by + 150), (380, hand[1]), GREY, 3, AA)
+        cv2.ellipse(L, (700, by), (115, 140), 0, 0, 360, MINT, -1, AA)
+        cv2.ellipse(L, (655, by - 50), (20, 38), -30, 0, 360, (130, 220, 212), -1, AA)
+        TXT.append((700, by + 6, "Inhalt", BODY(44, "SemiBold"), WHITE, "mm"))
     pc = ease((TA - T(7, "ausschlaggebend")) / 0.4)
     if pc > 0: check(L, 880, 560, 46, MINT, 14, pc)
     return L
@@ -268,7 +337,7 @@ def calendar(L, x0, y0, w, h, mark=0.0, ok=0.0):
     cx, cy = x0 + 50 + 2 * (w - 100) // 4, y0 + 105
     if mark > 0: cv2.circle(L, (cx, cy), int(26 * mark), MINT, 6, AA)
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8}
-PATH = {2: [(0.3, 1.0, 540, 675), (1.2, 1.35, 540, 790), (8.4, 1.35, 540, 790), (9.4, 1.0, 540, 675)]}
+PATH = {2: [(0.3, 1.0, 540, 675), (1.2, 1.3, 540, 830), (8.6, 1.3, 540, 830), (9.6, 1.0, 540, 675)]}
 
 def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
 def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
@@ -332,7 +401,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 2.5, 4.0, 7.0, 10.0], 3: [0.5, 1.5], 4: [0.1, 0.5, 2.0, 4.8], 5: [0.7, 2.5, 3.8], 6: [1.0, 2.5, 3.5], 7: [0.5, 2.0, 4.5], 8: [3.0]}
+        pts = {1: [0.0, 1.5, 3.0], 2: [0.5, 3.0, 6.0, 8.5], 3: [0.5, 1.5], 4: [0.1, 1.5, 4.8], 5: [1.5, 2.6, 3.8], 6: [1.0, 2.5, 3.8], 7: [0.5, 2.0, 4.5], 8: [3.0]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
