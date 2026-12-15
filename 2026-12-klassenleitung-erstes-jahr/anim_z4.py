@@ -100,7 +100,7 @@ def s2(L):
         p = ease((TA - t0) / 0.35)
         if p <= 0: continue
         y = 470 + k * 120; ox = int((1 - p) * 60)
-        rrect(L, 80 + ox, y - 40, 560 + ox, y + 40, 16, fill=PAPER, line=INK, th=4)
+        rrect(L, 80 + ox, y - 40, 480 + ox, y + 40, 16, fill=PAPER, line=INK, th=4)
         rrect(L, 104 + ox, y - 18, 140 + ox, y + 18, 6, fill=WHITE, line=INK, th=4)
         TXT.append((168 + ox, y, lab, BODY(34, "SemiBold"), fade(INK, PAPER, p), "lm"))
     pc = ease((TA - 3.0) / 0.5)
@@ -260,23 +260,32 @@ def clock(L, cx, cy, r, ang_min, ang_hour, col, th=8):
         a = math.radians(ang); cv2.line(L, (cx, cy), (int(cx + ln * math.cos(a)), int(cy + ln * math.sin(a))), col, t, AA)
     cv2.circle(L, (cx, cy), 9, col, -1, AA)
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8}
-PATH = {2: [(0.7, 1.0, 540, 765), (1.2, 2.15, 320, 455), (1.6, 2.15, 320, 455), (1.95, 2.15, 320, 575), (2.45, 2.15, 320, 695), (2.95, 2.15, 320, 815), (3.4, 2.15, 320, 815), (4.3, 1.0, 540, 765)]}
+PATH = {2: [(0.35, 1.0, 540, 675), (1.25, 2.4, 280, 470), (1.65, 2.4, 280, 470), (2.0, 2.4, 280, 590), (2.5, 2.4, 280, 710), (3.0, 2.4, 280, 830), (3.4, 2.4, 280, 830), (4.4, 1.0, 540, 675)]}
+def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
+def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
 def cam(i, ta):
     kf = PATH[i]
     if ta <= kf[0][0]: return kf[0][1:]
-    for a, b in zip(kf, kf[1:]):
+    for n, (a, b) in enumerate(zip(kf, kf[1:])):
         if a[0] <= ta < b[0]:
-            e = ease((ta - a[0]) / (b[0] - a[0]))
-            return tuple(lerp(a[k], b[k], e) for k in (1, 2, 3))
+            e = (eio5 if n == 0 else eio3)((ta - a[0]) / (b[0] - a[0]))
+            sc = math.exp(lerp(math.log(a[1]), math.log(b[1]), e))
+            return (sc, lerp(a[2], b[2], e), lerp(a[3], b[3], e))
     return kf[-1][1:]
+def warp(L, s, fx, fy):
+    if s <= 1.001: return L
+    w, h = W / s, H / s; x0 = min(max(fx - w / 2, 0), W - w); y0 = min(max(fy - h / 2, 0), H - h)
+    M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
+    return cv2.warpAffine(L, M, (W, H), flags=cv2.INTER_CUBIC)
 def zoom(L, i, ta):
     if i not in PATH: return L
-    s, fx, fy = cam(i, ta)
-    if s <= 1.001: return L
-    R0, R1 = 375, 1130; R = L[R0:R1]; h0 = R1 - R0
-    w, h = W / s, h0 / s; x0 = min(max(fx - w / 2, 0), W - w); y0 = min(max(fy - R0 - h / 2, 0), h0 - h)
-    M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
-    out = L.copy(); out[R0:R1] = cv2.warpAffine(R, M, (W, h0), flags=cv2.INTER_LINEAR); return out
+    c0 = cam(i, ta); c1 = cam(i, ta - 0.04); c2 = cam(i, ta + 0.04)
+    speed = abs(math.log(c2[0]) - math.log(c1[0])) / 0.08
+    if speed < 1.2: return warp(L, *c0)
+    acc = np.zeros(L.shape, np.float32); n = 11
+    for k in range(n):
+        t = ta - 0.022 + 0.044 * k / (n - 1); acc += warp(L, *cam(i, t)).astype(np.float32)
+    return (acc / n).astype(np.uint8)
 def caption(canvas, i, ta):
     cur = None
     for s, e, ws in SUBS[i]:
@@ -314,7 +323,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5], 2: [1.3, 2.2, 3.0, 3.5, 5.0, 6.5], 3: [1.5, 4.5, 6.5], 4: [3.0, 8.5], 5: [2.5, 6.0, 9.5], 6: [2.8, 6.5, 10.5], 7: [1.5, 5.5], 8: [3.5]}
+        pts = {1: [0.0, 1.5], 2: [0.6, 0.95, 1.2, 2.2, 3.0, 3.8, 5.0], 3: [1.5, 4.5, 6.5], 4: [3.0, 8.5], 5: [2.5, 6.0, 9.5], 6: [2.8, 6.5, 10.5], 7: [1.5, 5.5], 8: [3.5]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
