@@ -260,13 +260,20 @@ def clock(L, cx, cy, r, ang_min, ang_hour, col, th=8):
         a = math.radians(ang); cv2.line(L, (cx, cy), (int(cx + ln * math.cos(a)), int(cy + ln * math.sin(a))), col, t, AA)
     cv2.circle(L, (cx, cy), 9, col, -1, AA)
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8}
-ZOOM = {}
+PATH = {2: [(0.8, 1.0, 540, 765), (1.15, 1.55, 330, 470), (1.6, 1.55, 330, 470), (1.9, 1.55, 330, 590), (2.4, 1.55, 330, 710), (2.9, 1.55, 330, 830), (3.3, 1.55, 330, 830), (4.1, 1.0, 540, 765)]}
+def cam(i, ta):
+    kf = PATH[i]
+    if ta <= kf[0][0]: return kf[0][1:]
+    for a, b in zip(kf, kf[1:]):
+        if a[0] <= ta < b[0]:
+            e = ease((ta - a[0]) / (b[0] - a[0]))
+            return tuple(lerp(a[k], b[k], e) for k in (1, 2, 3))
+    return kf[-1][1:]
 def zoom(L, i, ta):
-    if i not in ZOOM: return L
-    a, b, c, mx, (fx, fy) = ZOOM[i]
-    s = 1 + (mx - 1) * (ease((ta - a) / (b - a)) - ease((ta - b) / (c - b)))
+    if i not in PATH: return L
+    s, fx, fy = cam(i, ta)
     if s <= 1.001: return L
-    R0, R1 = 500, 1130; R = L[R0:R1]; h0 = R1 - R0
+    R0, R1 = 375, 1130; R = L[R0:R1]; h0 = R1 - R0
     w, h = W / s, h0 / s; x0 = min(max(fx - w / 2, 0), W - w); y0 = min(max(fy - R0 - h / 2, 0), h0 - h)
     M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
     out = L.copy(); out[R0:R1] = cv2.warpAffine(R, M, (W, h0), flags=cv2.INTER_LINEAR); return out
@@ -307,7 +314,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [0.0, 1.5], 2: [1.5, 4.0, 6.5], 3: [1.5, 4.5, 6.5], 4: [3.0, 8.5], 5: [2.5, 6.0, 9.5], 6: [2.8, 6.5, 10.5], 7: [1.5, 5.5], 8: [3.5]}
+        pts = {1: [0.0, 1.5], 2: [1.3, 2.2, 3.0, 3.5, 5.0, 6.5], 3: [1.5, 4.5, 6.5], 4: [3.0, 8.5], 5: [2.5, 6.0, 9.5], 6: [2.8, 6.5, 10.5], 7: [1.5, 5.5], 8: [3.5]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
