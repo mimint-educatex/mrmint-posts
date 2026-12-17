@@ -433,3 +433,22 @@ Hinweis: Mauerverbände 1758651 hat "Herr Leone" in der Kopfzeile von Seite 1, d
 | Do 17.12. 19:12 | mauerverbaende_c_einblick.jpg | Mauerverbände: Arbeitsblatt Technik Bautechnik mit Lösung | 1758651 | Technik (eigen) | Ordner _1758651 = Sheet (1,99€), PDF 6 Seiten, Lösung S. 5 und 6 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 1 von 10. Queue reicht bis Do 17.12. 19:12. Nächster Lauf füllt ab Fr 18.12. auf.
+
+## Lauf 2026-12-17 (Queue war leer, 10 Pins für Fr 18.12. und Sa 19.12., Skripte pinterest/2026-12-17-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs, Teilbarkeit aus Paket-ZIP 2 MB). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Preis aus MrMint Materialliste (eduki-Links) und PDF-Inhalt (Bild-PDFs per Seitenansicht). Lager war leer (W1-Reste und L3-01 längst verbraucht). Varianten: 3x A, 4x B, 3x C. Klassenstufe nirgends belegt, deshalb in keinem Titel. Pakete: 0 von 10 (Netzwerke-ZIP 14 MB und Bauteile-ZIP 11 MB über 10 MB, Einzel-PDFs-Weg zu aufwendig).
+Hinweis: Fast alle Materialien ohne Pin sind verbraucht. Noch ohne Pin in Drive: 2489121 (Oberflächenbearbeitung), 2263875, 2263852, 2263780, 2263833, 2263809 (Teilbarkeit, im Paket-ZIP), 2105063, 2105107, 2433755, 2433420. Interaktive iPad-Materialien 2569716, 2590384, 2590133 ohne Lösungsblatt, nicht bepinnt. Ab 1.1. gehen nur noch 2. Pins mit neuen Bildvarianten.
+
+| Zeit | Bild (2026-12-17-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| 18.12. 07:26 | teilbarkeit_test_a_mockup.jpg | Teilbarkeit Test: Arbeitsblatt Mathe Abschlusstest mit Lösung | 2263890 | Mathematik (eduki) | Ordner _2263890 im Paket-ZIP = Katalog (2,99€), PDF 3 Seiten, 30 Punkte, Lösung S. 3 |
+| 18.12. 10:19 | metalle_b_nutzen.jpg | Eisen- und Nichteisenmetalle unterscheiden: Arbeitsblatt Technik mit Lösung | 2557448 | Technik (eigen) | Ordner _2557448 = Materialliste (2,99€), PDF 3 Seiten, Lösung S. 3 |
+| 18.12. 12:52 | lichtbrechung_b_nutzen.jpg | Lichtbrechung: Arbeitsblatt Physik Optik mit Lösung | 1927483 | Physik (eigen) | Ordner _1927483 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, neues Bild B |
+| 18.12. 15:44 | reihen_parallel_c_einblick.jpg | Reihenschaltung und Parallelschaltung: Arbeitsblatt Technik mit Lösung | 2105088 | Naturwissenschaften (eduki) | Ordner _2105088 = Katalog (2,99€), PDF 4 Seiten, 5 Aufgaben, Lösungsblatt S. 4 |
+| 18.12. 18:37 | fuegetechniken_a_mockup.jpg | Fügetechniken Metall: Arbeitsblatt Technik Schrauben, Nieten, Löten mit Lösung | 2452155 | Technik (eigen) | Ordner _2452155 = Materialliste (2,99€), PDF 3 Seiten, Lösung S. 3 |
+| 19.12. 07:41 | quersumme_c_einblick.jpg | Quersummenregeln: Arbeitsblatt Mathe Teilbarkeit durch 3 und 9 mit Lösung | 2263842 | Mathematik (eigen) | Ordner _2263842 im Paket-ZIP = Katalog (2,99€), PDF 3 Seiten, 3 Niveaus, Lösung S. 3 |
+| 19.12. 10:23 | messschieber_ablesen_b_nutzen.jpg | Messschieber ablesen: Arbeitsblatt Technik Messen Nonius mit Lösung | 2432970 | Naturwissenschaften (eduki) | Ordner _2432970 = Materialliste (2,99€), PDF 3 Seiten, Lösung S. 3 |
+| 19.12. 13:06 | eva_c_einblick.jpg | EVA-Prinzip: Arbeitsblatt Informatik Eingabe Verarbeitung Ausgabe mit Lösung | 1780240 | Digitale Bildung (eduki) | Ordner _1780240 = Katalog (1,99€), PDF 3 Seiten, 5 Fragen, Lösung S. 3, 2. Pin, neues Bild C |
+| 19.12. 16:17 | lochkamera_b_nutzen.jpg | Lochkamera: Arbeitsblatt Physik Optik Bildentstehung mit Lösung | 1794805 | Physik (eigen) | Ordner _1794805 = Katalog (1,99€), PDF 2 Seiten, 6 Fragen, Lösung S. 2, 2. Pin, neues Bild B |
+| 19.12. 19:28 | kondensator_a_mockup.jpg | Kondensator und RC-Glied: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105209 | Naturwissenschaften (eduki) | Ordner _2105209 = Katalog (1,99€), PDF 3 Seiten, 5 Aufgaben, Lösung S. 3 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Pakete: 0 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Sa 19.12. 19:28. Nächster Lauf füllt ab So 20.12. auf.
