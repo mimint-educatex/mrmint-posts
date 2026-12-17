@@ -79,8 +79,13 @@ def balance(L, cx, cy, tilt, col):
         cv2.circle(L, (x, y + 112), 26, c, -1, AA)
     cv2.circle(L, (cx, cy), 16, col, -1, AA)
 def bubble(L, x0, y0, x1, y1, tail_x, col, line, p=1.0):
-    rrect(L, x0, y0, x1, y1, 36, fill=col, line=line, th=5)
-    cv2.fillPoly(L, [np.array([(tail_x, y1 - 4), (tail_x + 40, y1 - 4), (tail_x + (20 if tail_x < 540 else 20), y1 + 44)], np.int32)], col, AA)
+    fillc = (222, 242, 238) if col == WHITE else col
+    ol = DG if line == INK else line
+    rrect(L, x0, y0, x1, y1, 36, fill=fillc, line=ol, th=8)
+    tri = np.array([(tail_x, y1 - 6), (tail_x + 44, y1 - 6), (tail_x + 20, y1 + 50)], np.int32)
+    cv2.fillPoly(L, [tri], fillc, AA)
+    cv2.line(L, tuple(tri[0]), tuple(tri[2]), ol, 8, AA); cv2.line(L, tuple(tri[1]), tuple(tri[2]), ol, 8, AA)
+    cv2.line(L, (tail_x + 4, y1), (tail_x + 40, y1), fillc, 11, AA)
 def note(L, x0, y0, w, h, lines, col=INK, bg=PAPER, alpha=1.0, chk=None):
     rrect(L, x0, y0, x0 + w, y0 + h, 14, fill=bg, line=col, th=4)
     for k in range(lines): cv2.line(L, (x0 + 28, y0 + 40 + k * 34), (x0 + w - 28 - (k % 2) * 50, y0 + 40 + k * 34), GREYL if bg == PAPER else col, 6, AA)
@@ -550,10 +555,10 @@ def s10(L):
             cv2.circle(L, (440 + k * 100, 1055 + oy), 20, fade(MINT, bg, a * p), -1, AA)
     return L
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10}
-PATH = {2: [(5.8, 1.0, 540, 675), (6.6, 1.5, 540, 540), (7.6, 1.5, 540, 540), (8.4, 1.0, 540, 675)],
-        5: [(2.2, 1.0, 540, 675), (3.0, 1.35, 520, 760), (4.6, 1.35, 520, 760), (5.5, 1.0, 540, 675)],
-        7: [(4.4, 1.0, 540, 675), (5.4, 1.45, 500, 470), (7.4, 1.45, 500, 470), (8.4, 1.0, 540, 675)],
-        8: [(6.4, 1.0, 540, 675), (7.4, 1.25, 540, 800), (9.6, 1.25, 540, 800), (10.6, 1.0, 540, 675)]}
+PATH = {2: [(5.4, 1.0, 540, 675), (6.8, 1.45, 540, 520), (8.0, 1.55, 540, 540), (8.7, 1.0, 540, 675)],
+        5: [(2.4, 1.0, 540, 675), (3.7, 1.4, 700, 820), (5.0, 1.5, 700, 830), (5.7, 1.0, 540, 675)],
+        7: [(4.8, 1.0, 540, 675), (6.4, 1.45, 640, 480), (7.6, 1.55, 640, 500), (8.2, 1.0, 540, 675)],
+        8: [(9.4, 1.0, 540, 675), (11.4, 1.5, 540, 770), (13.2, 1.6, 540, 760), (14.1, 1.0, 540, 675)]}
 
 def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
 def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
