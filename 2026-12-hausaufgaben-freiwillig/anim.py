@@ -399,7 +399,7 @@ def s4(L):
     pe = pop(T(4, "entfällt"), 0.4)
     if pe > 0:
         cv2.line(L, (120, 700), (960, 700), fade(GREYL, WHITE, pe), 6, AA)
-        lab(540, 765, "entfällt: die Kontrolle", 48, RED, pe, h=True)
+        lab(540, 765, "entfällt: die Bestrafung", 48, RED, pe, h=True)
     items = [(220, "Eintrag", "Einträge,"), (540, "Elternbrief", "Elternbriefe,"), (860, "Gespräch", "Gespräche")]
     for k, (x, name, w) in enumerate(items):
         tt = T(4, w); p = pop(tt - 0.2, 0.3)
@@ -448,47 +448,68 @@ def s6(L):
         TXT.append((900, 960 + int(10 * math.sin(TA * 4)), "?", HEAD(160), fade(GOLD, WHITE, pop(tg - 0.4, 0.4)), "mm"))
     return L
 def s7(L):
-    tn = T(7, "nächsten")
-    pc = pop(tn - 0.2, 0.4)
-    if pc > 0:
-        calendar(L, 120, 230, 250, 230, pc, 0) if False else None
-        clock(L, 230, 360, 100, 0, 300, fade(DG, WHITE, pc))
-        lab(230, 505, "nächste Stunde", 34, GREY, pc)
-    tl = T(7, "Lösungen"); pl = pop(tl - 0.2, 0.5)
-    person(L, 800, 760, 90, MINT)
+    tm = T(7, "machen."); tr_ = T(7, "regelmäßig"); te = T(7, "Engagement."); tmi = T(7, "Mitarbeit")
+    heft(L, 200, 410, 210, 260, -3, PAPER, nl=4)
+    check(L, 215, 430, 100, MINT, 14, min(max((TA - tm + 0.3) / 0.5, 0), 1))
+    for k in range(5):
+        p = pop(tr_ + 0.18 * k, 0.25)
+        if p > 0: check(L, 400 + k * 85, 330 + int((1 - p) * 20), 50, MINT, 10, p)
+    pm = pop(tmi - 0.1, 0.4)
+    if pm > 0:
+        sc = 0.8 + 0.2 * pm
+        rrect(L, int(540 - 190 * sc), int(520 - 55 * sc), int(540 + 190 * sc) + 160, int(520 + 55 * sc), 40, fill=fade(MINT, WHITE, pm))
+        TXT.append((int(540 + 40 * sc) + 80, 520, "Mitarbeit  +", HEAD(int(46 * sc)), fade(WHITE, WHITE, pm), "mm"))
+    person(L, 260, 860, 75, MINT)
+    if TA > te: heart(L, 410, 770, 90)
+    person(L, 820, 860, 85, DG)
+    tl = T(7, "Lösungen"); pl = pop(tl - 0.3, 0.6)
     if pl > 0:
-        sheet(L, int(lerp(700, 480, pl)), 430, 190, 170, 2)
-        check(L, int(lerp(700, 480, pl)) + 95, 540, 60, MINT, 10, 1)
-    person(L, 280, 800, 70, MINT)
-    tf = T(7, "Fragen."); pf = pop(tf - 0.3, 0.4)
+        x = int(lerp(700, 520, pl)); sheet(L, x, 690, 190, 170, 2)
+        check(L, x + 95, 800, 55, MINT, 10, 1)
+    tn = T(7, "nächsten"); pc = pop(tn - 0.2, 0.4)
+    if pc > 0:
+        clock(L, 300, 1040, 70, 0, 300, fade(DG, WHITE, pc))
+        lab(580, 1040, "nächste Stunde", 36, GREY, pc)
+    tf = T(7, "Fragen."); pf = pop(tf - 0.4, 0.4)
     if pf > 0:
-        bubble(L, 190, 560, 370, 660, 250, WHITE, INK)
-        TXT.append((280, 610, "?", HEAD(80), fade(GOLD, WHITE, pf), "mm"))
-    te = T(7, "Eltern"); pe = pop(te - 0.1, 0.4)
+        bubble(L, 70, 590, 250, 680, 150, WHITE, INK)
+        TXT.append((160, 635, "?", HEAD(70), fade(GOLD, WHITE, pf), "mm"))
+    tp = T(7, "Eltern"); pe = pop(tp - 0.1, 0.4)
     if pe > 0:
-        person(L, 540, 1040, 70, fade(PARENT, WHITE, pe))
-        tb = T(7, "besprochen.")
-        check(L, 700, 1020, 90, MINT, 16, min(max((TA - tb + 0.1) / 0.5, 0), 1))
+        person(L, 900, 1070, 62, fade(PARENT, WHITE, pe))
+        check(L, 790, 1040, 70, MINT, 14, min(max((TA - T(7, "besprochen.") + 0.1) / 0.5, 0), 1))
     return L
 def s8(L):
-    tm = T(8, "Manche"); ti = T(8, "Ich"); tal = T(8, "Alter"); tv = T(8, "Verantwortung,"); tw = T(8, "wissen"); te = T(8, "einfordern.")
+    tm = T(8, "Manche"); td = T(8, "Doch:"); tw = T(8, "wissen"); tdu = T(8, "dürfen"); tv = T(8, "verlangen,"); tal = T(8, "älteren"); te = T(8, "Eigenverantwortung")
     pp = pop(tm, 0.4)
     person(L, 180, 900, 85, fade(PARENT, WHITE, max(pp, 0.0001)))
     person(L, 900, 900, 85, fade(PARENT, WHITE, max(pp, 0.0001)))
-    pq = pop(tm + 0.8, 0.3) * (1 - pop(ti - 0.1, 0.3))
+    pq = pop(tm + 0.9, 0.3) * (1 - pop(td - 0.1, 0.3))
     if pq > 0.02:
-        bubble(L, 70, 540, 330, 700, 150, WHITE, INK)
-        TXT.append((200, 620, "?", HEAD(100), fade(GOLD, WHITE, pq), "mm"))
-    g = ease((TA - tal) / 0.9)
-    person(L, 540, 900, int(lerp(48, 105, g)), MINT)
-    if TA > tv: heart(L, 540, int(lerp(820, 600, 1)) , 80)
+        bubble(L, 110, 540, 340, 700, 170, WHITE, INK)
+        TXT.append((225, 620, "?", HEAD(100), fade(GOLD, WHITE, pq), "mm"))
     pw = pop(tw, 0.4)
     if pw > 0:
         sheet(L, 440, 270, 200, 170, 2)
         cv2.line(L, (440, 400), (260, 800), fade(GREY, WHITE, pw), 5, AA); cv2.line(L, (640, 400), (820, 800), fade(GREY, WHITE, pw), 5, AA)
-    pe = ease((TA - te + 0.4) / 0.5)
-    if pe > 0:
-        arrow(L, (260, 920), (260 + 130 * pe, 920), PARENT, 12, 30); arrow(L, (820, 920), (820 - 130 * pe, 920), PARENT, 12, 30)
+    g = ease((TA - tal) / 1.0)
+    cs = int(lerp(48, 105, g))
+    person(L, 540, 900, cs, MINT)
+    pd = pop(tdu, 0.3) * (1 - pop(tal - 0.1, 0.3))
+    if pd > 0.02:
+        bubble(L, 110, 540, 340, 700, 170, WHITE, INK)
+        sheet(L, 130, 570, 110, 100, 1)
+        TXT.append((290, 620, "!", HEAD(100), fade(RED, WHITE, pd), "mm"))
+    pe = ease((TA - tv + 0.3) / 0.5)
+    if pe > 0 and TA < tal + 0.6:
+        arrow(L, (270, 920), (270 + 150 * pe, 920), PARENT, 12, 30); arrow(L, (810, 920), (810 - 150 * pe, 920), PARENT, 12, 30)
+    if TA > te: heart(L, 540, 640, 90)
+    pf = pop(T(8, "sich,"), 0.4)
+    if pf > 0: cv2.circle(L, (540, 880), int(165 * pf), GOLD, 8, AA)
+    pt = pop(T(8, "Lehrer.") - 0.9, 0.4)
+    if pt > 0:
+        person(L, 940, 470, 55, fade(DG, WHITE, pt))
+        cross(L, 940, 470, 80, (TA - T(8, "Lehrer.") + 0.1) / 0.35, 14)
     return L
 def s9(L):
     tl = T(9, "Leistung"); tn = T(9, "nach,")
@@ -501,13 +522,13 @@ def s9(L):
         if f > 0: cv2.line(L, pts[k], (int(pts[k][0] + (pts[k + 1][0] - pts[k][0]) * f), int(pts[k][1] + (pts[k + 1][1] - pts[k][1]) * f)), RED, 12, AA)
     tv = T(9, "verpflichtend.")
     pk = pop(T(9, "Kind") - 0.2, 0.4)
-    heft(L, 540, 860, 240, 270, -2, PAPER, nl=4)
-    if pk > 0: cv2.circle(L, (540, 860), int(170 * pk), GOLD, 7, AA)
-    L = stamp(L, "PFLICHT", 540, 880, -8, DG, pop(tv - 0.3, 0.3))
+    heft(L, 540, 800, 280, 330, -2, PAPER, nl=5)
+    if pk > 0: cv2.circle(L, (540, 800), int(215 * pk), GOLD, 8, AA)
+    L = stamp(L, "PFLICHT", 540, 820, -8, DG, pop(tv - 0.3, 0.3))
     pa = pop(T(9, "Absprache") - 0.2, 0.4)
     if pa > 0:
-        person(L, 170, 1090, 62, fade(MINT, WHITE, pa)); person(L, 910, 1090, 62, fade(PARENT, WHITE, pa))
-        arrow(L, (270, 1060), (410, 1060), fade(GREY, WHITE, pa), 8, 22); arrow(L, (810, 1060), (670, 1060), fade(GREY, WHITE, pa), 8, 22)
+        person(L, 170, 1075, 85, fade(MINT, WHITE, pa)); person(L, 910, 1075, 85, fade(PARENT, WHITE, pa))
+        arrow(L, (290, 1040), (430, 1040), fade(GREY, WHITE, pa), 8, 22); arrow(L, (790, 1040), (650, 1040), fade(GREY, WHITE, pa), 8, 22)
     return L
 def s10(L):
     bg = DG
@@ -529,8 +550,10 @@ def s10(L):
             cv2.circle(L, (440 + k * 100, 1055 + oy), 20, fade(MINT, bg, a * p), -1, AA)
     return L
 SCENES = {1: s1, 2: s2, 3: s3, 4: s4, 5: s5, 6: s6, 7: s7, 8: s8, 9: s9, 10: s10}
-PATH = {5: [(2.2, 1.0, 540, 675), (3.0, 1.2, 520, 760), (4.6, 1.2, 520, 760), (5.5, 1.0, 540, 675)],
-        8: [(4.2, 1.0, 540, 675), (5.2, 1.25, 540, 860), (8.2, 1.25, 540, 860), (9.4, 1.0, 540, 675)]}
+PATH = {2: [(5.8, 1.0, 540, 675), (6.6, 1.5, 540, 540), (7.6, 1.5, 540, 540), (8.4, 1.0, 540, 675)],
+        5: [(2.2, 1.0, 540, 675), (3.0, 1.35, 520, 760), (4.6, 1.35, 520, 760), (5.5, 1.0, 540, 675)],
+        7: [(4.4, 1.0, 540, 675), (5.4, 1.45, 500, 470), (7.4, 1.45, 500, 470), (8.4, 1.0, 540, 675)],
+        8: [(6.4, 1.0, 540, 675), (7.4, 1.25, 540, 800), (9.6, 1.25, 540, 800), (10.6, 1.0, 540, 675)]}
 
 def eio3(t): t = min(max(t, 0), 1); return 4 * t ** 3 if t < 0.5 else 1 - (-2 * t + 2) ** 3 / 2
 def eio5(t): t = min(max(t, 0), 1); return 16 * t ** 5 if t < 0.5 else 1 - (-2 * t + 2) ** 5 / 2
@@ -594,7 +617,7 @@ def frame(i, ta):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "stills":
         os.makedirs("stills", exist_ok=True)
-        pts = {1: [-0.4, 1.0, 2.8], 2: [0.8, 3.0, 7.0, 9.8], 3: [1.0, 3.5, 6.0, 8.8], 4: [1.0, 4.0, 9.0, 11.0, 13.5], 5: [1.0, 3.5, 5.0], 6: [1.5, 4.0, 5.5, 8.0], 7: [1.0, 3.5, 6.0, 7.5], 8: [1.5, 4.5, 8.0, 10.5], 9: [1.0, 3.0, 5.0], 10: [0.8, 1.5, 3.0]}
+        pts = {1: [1.0], 2: [4.0, 7.0], 3: [3.0], 4: [8.8, 13.5], 5: [3.5], 6: [3.0], 7: [1.5, 3.8, 6.5, 9.0, 12.0, 14.0], 8: [1.5, 3.5, 5.5, 8.5, 12.0, 14.0, 15.6], 9: [4.0], 10: [1.5]}
         for i, tl in pts.items():
             for t in tl: cv2.imwrite(f"stills/s{i}_{t}.png", cv2.cvtColor(frame(i, t), cv2.COLOR_RGB2BGR))
     else:
