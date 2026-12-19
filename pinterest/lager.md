@@ -452,3 +452,21 @@ Hinweis: Fast alle Materialien ohne Pin sind verbraucht. Noch ohne Pin in Drive:
 | 19.12. 19:28 | kondensator_a_mockup.jpg | Kondensator und RC-Glied: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105209 | Naturwissenschaften (eduki) | Ordner _2105209 = Katalog (1,99€), PDF 3 Seiten, 5 Aufgaben, Lösung S. 3 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Pakete: 0 von 10. Kontrolle nach Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen. Queue reicht bis Sa 19.12. 19:28. Nächster Lauf füllt ab So 20.12. auf.
+
+## Lauf 2026-12-19 (Queue war leer, 10 Pins für So 20.12. und Mo 21.12., Skripte pinterest/2026-12-19-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Klassenstufe nirgends belegt, deshalb in keinem Titel. 5 neue Materialien (A, B, B, C, A) und 5 Wiederholungs-Pins mit neuem Layout (2x D, 2x E, 1x F) und anderem Suchbegriff. Teilbarkeit 2263875, 2263833, 2263809 nicht in Drive gefunden (nur im Paket-ZIP), 1895429, 1881024, 1870641, 1870657, 1710485 nicht in Drive gefunden: übersprungen. Pakete: 0 von 10 (ZIPs groß, Einzel-PDFs-Weg zu aufwendig).
+
+| Zeit | Bild (2026-12-19-lauf/out/) | Titel | URL-ID | Board | Prüfung |
+|---|---|---|---|---|---|
+| 20.12. 07:51 | endkontrolle_a_mockup.jpg | Endkontrolle Metall: Arbeitsblatt Technik Oberflächenbearbeitung mit Lösung | 2489121 | Technik (eigen) | Ordner _2489121 = Materialliste (2,99€), PDF 3 Seiten, Lösung S. 3 |
+| 20.12. 10:53 | mondphasen_d_aufgabe.jpg | Neumond und Vollmond: Arbeitsblatt Physik Mondphasen mit Lösung | 1755597 | Physik (eigen) | Ordner _1755597 = Sheet, PDF 2 Seiten, Lösung S. 2, 2. Pin, Layout D, neuer Begriff |
+| 20.12. 13:42 | gepolte_bauteile_b_nutzen.jpg | Gepolte und ungepolte Bauteile: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2105063 | Naturwissenschaften (eduki) | Ordner _2105063 = Sheet, PDF 5 Seiten, Lösung S. 4-5 |
+| 20.12. 16:29 | binaercode_f_checkliste.jpg | Binärcode und ASCII: Arbeitsblatt Informatik Text in Zahlen umwandeln mit Lösung | 1772243 | Informatik (eigen) | Ordner _1772243 = Sheet, PDF 4 Seiten, Lösung S. 3, 2. Pin, Layout F |
+| 20.12. 19:53 | transistor_sensor_b_nutzen.jpg | Transistorschaltung mit Sensor: Arbeitsblatt Technik Dunkelschaltung mit Lösung | 2433420 | Naturwissenschaften (eduki) | Ordner _2433420 (im Paket Transistortechnik), PDF 10 Seiten (5 AB, 5 Lösung) |
+| 21.12. 07:18 | rgb_farben_e_vergleich.jpg | RGB-Farben: Arbeitsblatt Physik Optik additive Farbmischung mit Lösung | 2082199 | Naturwissenschaften (eduki) | Ordner _2082199 = Sheet, PDF 3 Seiten, 6 Fragen, Lösung S. 3, 2. Pin, Layout E |
+| 21.12. 10:37 | elko_c_einblick.jpg | Elko Ein- und Ausschaltverzögerung: Arbeitsblatt Technik Elektrotechnik mit Lösung | 2433755 | Technik (eigen) | Ordner _2433755 = Sheet, PDF 10 Seiten (5 AB, 5 Lösung) |
+| 21.12. 13:21 | prozentstreifen_e_vergleich.jpg | Prozentstreifen: Arbeitsblatt Mathe Prozentwert berechnen mit Lösung | 1716808 | Mathematik (eigen) | Ordner _1716808 = Sheet, PDF 4 Seiten, Lösung S. 3-4, 2. Pin, Layout E |
+| 21.12. 16:46 | schalter_taster_a_mockup.jpg | Schalter und Taster: Arbeitsblatt Technik Öffner und Schließer mit Lösung | 2105107 | Naturwissenschaften (eduki) | Ordner _2105107 = Sheet, PDF 3 Seiten, 5 Aufgaben, Lösung S. 3 |
+| 21.12. 20:04 | formeldreieck_d_aufgabe.jpg | Formeldreieck URI: Arbeitsblatt Technik Elektrotechnik Widerstand berechnen mit Lösung | 2105079 | Naturwissenschaften (eduki) | Ordner _2105079 = Sheet, PDF 4 Seiten, 5 Aufgaben, Lösungsblatt S. 4, 2. Pin, Layout D |
+
+Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Mo 21.12. 20:04. Nächster Lauf füllt ab Di 22.12. auf.
