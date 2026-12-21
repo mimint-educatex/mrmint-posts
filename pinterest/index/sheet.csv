@@ -33,7 +33,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2229372,Materialpaket - Zahlenstrahl zeichnen Übung,"5,99€",https://eduki.com/de/material/2229372,,,2026-11-27 (eingeplant),1
 1750258,Versorgung und Entsorgung Technik,"1,99€",https://eduki.com/de/material/1750258,,,,
 1995827,Materialpaket - Mobilität Ottomotor Dieselmotor Elektromotor,"5,99€",https://eduki.com/de/material/1995827,,,2026-12-02 (eingeplant),1
-2105084,Vorwiderstand berechnen LED - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105084,,,2026-11-26 (eingeplant),1
+2105084,Vorwiderstand berechnen LED - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105084,,,2026-12-23 (eingeplant),2
 2234309,Stellenwerttafel bis Milliarde - Kopiervorlage,kostenlos,https://eduki.com/de/material/2234309,,,,
 1720936,Kopiervorlage Tabellen - Dreisatz und umgekehrter Dreisatz,kostenlos,https://eduki.com/de/material/1720936,,,,
 1761688,Bohrungen bemaßen - Übungen,"1,49€",https://eduki.com/de/material/1761688,,,,
@@ -75,7 +75,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1728994,Diensteinteilung bei Gruppenarbeiten - Kopiervorlage,kostenlos,https://eduki.com/de/material/1728994,,,,
 1798921,Strukturskizze / Unterrichtsskizze Vorlage anpassbar,kostenlos,https://eduki.com/de/material/1798921,,,,
 1720910,Antiproportionale Zuordnungen - Einführung und Festigung von Grundvorstellungen,"2,99€",https://eduki.com/de/material/1720910,,,2026-11-29 (eingeplant),1
-1842414,Sammellinse – Bildentstehung bei unterschiedlichen Gegenstandsabständen - Optik,"1,99€",https://eduki.com/de/material/1842414,,,2026-12-02 (eingeplant),1
+1842414,Sammellinse – Bildentstehung bei unterschiedlichen Gegenstandsabständen - Optik,"1,99€",https://eduki.com/de/material/1842414,,,2026-12-23 (eingeplant),2
 1827660,Sammellinse - Brennpunkt und Brennweite Optik,"1,99€",https://eduki.com/de/material/1827660,,,2026-12-01,1
 2105121,Transistor Dunkelschaltung - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105121,,,2026-11-28 (eingeplant),1
 2263890,Teilbarkeitsregeln Test / Wiederholung mit Lösungen,"2,99€",https://eduki.com/de/material/2263890,,,2026-12-18 (eingeplant),1
@@ -84,7 +84,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2105114,Das Relais als Schalter - Elektrotechnik,"1,99€",https://eduki.com/de/material/2105114,,,2026-12-12 (eingeplant),1
 1860898,Materialpaket IT - Netzwerke,"5,99€",https://eduki.com/de/material/1860898,,,2026-11-25 (eingeplant),1
 1745623,"Stadt, Land, Fluss (3er-Set) - Für Vertretungen",kostenlos,https://eduki.com/de/material/1745623,,,,
-1888736,Caesar-Verschlüsselung Übungen IT,"1,99€",https://eduki.com/de/material/1888736,,,2026-11-21 (eingeplant),1
+1888736,Caesar-Verschlüsselung Übungen IT,"1,99€",https://eduki.com/de/material/1888736,,,2026-12-22 (eingeplant),2
 2229342,Schrägbild zeichnen (Kavalierperspektive) Einführung/Übung,"3,99€",https://eduki.com/de/material/2229342,,,2026-12-03 (eingeplant),1
 2105053,Schaltzeichen im Stromkreis - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105053,,,2026-12-10 (eingeplant),1
 1728874,Stoffverteilungsplan Schuljahr 25/26 anpassbar (BW),kostenlos,https://eduki.com/de/material/1728874,,,,
@@ -129,7 +129,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1732309,"Holzverbindungen – Dübeln, Schrauben, Nageln, Leimen","2,99€",https://eduki.com/de/material/1732309,,,2026-11-22 (eingeplant),2
 1985072,Wärmedämmung - Energietechnik Bautechnik,"1,99€",https://eduki.com/de/material/1985072,,,2026-12-11 (eingeplant),1
 1711256,Videolehrgang Biegen von Kunststoffen,"3,99€",https://eduki.com/de/material/1711256,,,,
-1883826,Stromversorgung im Haus - Energietechnik,"1,99€",https://eduki.com/de/material/1883826,,,,
+1883826,Stromversorgung im Haus - Energietechnik,"1,99€",https://eduki.com/de/material/1883826,,,2026-12-22 (eingeplant),1
 1716808,Prozentwert Übungen mit dem Dreisatz und dem Prozentstreifen als Visualisierungshilfe,"2,99€",https://eduki.com/de/material/1716808,,,2026-12-21 (eingeplant),2
 1718021,Volumen Zylinder Einführung der Formel,"2,99€",https://eduki.com/de/material/1718021,,,Lager 2026-11-14,1
 1971836,Materialpaket Lineare Funktionen,"4,99€",https://eduki.com/de/material/1971836,,,2026-12-17 (eingeplant),2
@@ -138,8 +138,8 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 1773644,Dreieck Flächeninhalt und Umfang Zusammenfassung/Übersicht,"1,99€",https://eduki.com/de/material/1773644,,,,
 1725779,Lehrgang Sägen und Ritzbrechen von Kunststoffen - Vergleich,"2,99€",https://eduki.com/de/material/1725779,,,,
 1730754,Herstellung von Kunststoff Arbeitsblatt mit Lösungen,"1,99€",https://eduki.com/de/material/1730754,,,2026-11-23 (eingeplant),2
-1849729,Kurz- und Weitsichtigkeit (Sehschwächen) - Optik,"1,99€",https://eduki.com/de/material/1849729,,,2026-11-27 (eingeplant),1
-1716810,Prozentsatz (p%) mit Dreisatz und Formel berechnen (Prozentstreifen als Visualisierungshilfe,"2,99€",https://eduki.com/de/material/1716810,,,2026-12-02 (eingeplant),1
+1849729,Kurz- und Weitsichtigkeit (Sehschwächen) - Optik,"1,99€",https://eduki.com/de/material/1849729,,,2026-12-22 (eingeplant),2
+1716810,Prozentsatz (p%) mit Dreisatz und Formel berechnen (Prozentstreifen als Visualisierungshilfe,"2,99€",https://eduki.com/de/material/1716810,,,2026-12-23 (eingeplant),2
 1718080,Vermehrter & verminderter Grundwert Textverstehen,"1,99€",https://eduki.com/de/material/1718080,,,2026-12-03 (eingeplant),1
 1957010,Caesar-Verschlüsselung mit Codewort Übungen mit Lösungen,"2,99€",https://eduki.com/de/material/1957010,,,2026-11-30,1
 1996326,Datenschutz Medienbildung Klasse 5,"1,99€",https://eduki.com/de/material/1996326,,,2026-12-10 (eingeplant),1
@@ -197,9 +197,9 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2409866,Übersicht Spannungsteiler MicroBit Anwendung Elektrotechnik,"1,99€",https://eduki.com/de/material/2409866,,,,
 2387234,Werkzeuge Metallbearbeitung Arbeitsblatt mit Übersicht,"2,99€",https://eduki.com/de/material/2387234,,,2026-12-09,1
 1914443,Warmwasserversorgung im Haus - Energietechnik,"1,99€",https://eduki.com/de/material/1914443,,,,
-2105127,Darlington Schaltung und bistabile Kippstufe,"1,99€",https://eduki.com/de/material/2105127,,,,
-2105040,Einstieg Elektrontechnik - Was ist Strom?,"2,99€",https://eduki.com/de/material/2105040,,,,
-2105045,Elektrotechnik - Einheiten umrechnen,"1,99€",https://eduki.com/de/material/2105045,,,,
+2105127,Darlington Schaltung und bistabile Kippstufe,"1,99€",https://eduki.com/de/material/2105127,,,2026-12-22 (eingeplant),1
+2105040,Einstieg Elektrontechnik - Was ist Strom?,"2,99€",https://eduki.com/de/material/2105040,,,2026-12-22 (eingeplant),1
+2105045,Elektrotechnik - Einheiten umrechnen,"1,99€",https://eduki.com/de/material/2105045,,,2026-12-23 (eingeplant),1
 2224758,Zahlenstrahl zeichnen Übung und Erklärung,"3,99€",https://eduki.com/de/material/2224758,,,,
 2105220,Fehlersuche Fehlerquellen in Stromkreisen - Elektrotechnik,"1,99€",https://eduki.com/de/material/2105220,,,2026-12-13 (eingeplant),1
 1718047,Rationale Zahlen multiplizieren -- negativ oder positiv,"1,99€",https://eduki.com/de/material/1718047,,,,
@@ -212,7 +212,7 @@ id,titel,preis,link,pdf_dateiname,bewerben (leer = ja / nein),gepinnt_am,anzahl_
 2263809,"Teilbarkeit Endstellenregeln (2, 5, 10) Übungen & Lösung","2,99€",https://eduki.com/de/material/2263809,,,,
 1710485,Gleichungen durch Probieren und Umkehraufgabe lösen,"1,99€",https://eduki.com/de/material/1710485,,,,
 2105209,Kondensator und Ausschaltverzögerung - Elektrotechnik,"1,99€",https://eduki.com/de/material/2105209,,,2026-12-19 (eingeplant),1
-2105075,Veränderbare Widerstände Sensoren - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105075,,,,
+2105075,Veränderbare Widerstände Sensoren - Elektrotechnik,"2,99€",https://eduki.com/de/material/2105075,,,2026-12-23 (eingeplant),1
 2409913,Materialpaket - Microbit programmieren und Schaltung realisieren,"12,99€",https://eduki.com/de/material/2409913,,,2026-12-01,1
 2105262,Materialpaket - Transistortechnik,,https://eduki.com/de/material/2105262,,,2026-12-06,1
 2557474,Anreißen und Körnen Theorie und Praxisübung mit Lösung,"2,99€",https://eduki.com/de/material/2557474/anreissen-und-koernen-theorie-und-praxisuebung-mit-loesung,Anreissen_und_Koernen_mit_Loesung.pdf,,2026-12-14 (eingeplant),1

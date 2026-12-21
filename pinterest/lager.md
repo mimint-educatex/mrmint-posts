@@ -470,3 +470,21 @@ Quellen: Drive (Einzel-PDFs aus Ordnern). eduki nicht genutzt, Prüfung über Dr
 | 21.12. 20:04 | formeldreieck_d_aufgabe.jpg | Formeldreieck URI: Arbeitsblatt Technik Elektrotechnik Widerstand berechnen mit Lösung | 2105079 | Naturwissenschaften (eduki) | Ordner _2105079 = Sheet, PDF 4 Seiten, 5 Aufgaben, Lösungsblatt S. 4, 2. Pin, Layout D |
 
 Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Mo 21.12. 20:04. Nächster Lauf füllt ab Di 22.12. auf.
+
+## Lauf 2026-12-21 (Queue war leer, 10 Pins für Di 22.12. und Mi 23.12., Skripte pinterest/2026-12-21-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt (Bild-PDFs per Seitenansicht). Klassenstufe nirgends belegt, deshalb in keinem Titel. 5 neue Materialien (A, A, B, B, C) und 5 Wiederholungs-Pins mit neuem Layout (2x D, 2x E, 1x F) und anderem Suchbegriff. Pakete: 0 von 10 (ZIPs groß, Einzel-PDFs-Weg zu aufwendig), Mathe nur 1 Pin. 1842414: nur Seite 1 genutzt (Seite 2 hat Herr Leone in der Kopfzeile).
+
+| Zeit | Bild (2026-12-21-lauf/out/) | Titel | URL-ID | Board | Layout | Prüfung |
+|---|---|---|---|---|---|---|
+| 22.12. 07:44 | stromversorgung_a_mockup.jpg | Stromversorgung im Haus: Arbeitsblatt Technik Energietechnik mit Lösung | 1883826 | Naturwissenschaften eduki | A | Ordner _1883826 = Katalog, PDF 2 Seiten, 8 Aufgaben, Antworten S. 2 |
+| 22.12. 10:31 | sehschwaechen_f_checkliste.jpg | Sehschwächen: Arbeitsblatt Physik Optik Kurzsichtigkeit und Weitsichtigkeit mit Lösung | 1849729 | Physik eigen | F | Ordner _1849729 = Katalog, PDF 3 Seiten, 6 Fragen, Lösung S. 3, 2. Pin |
+| 22.12. 13:12 | elektrischer_strom_b_nutzen.jpg | Elektrischer Strom: Arbeitsblatt Technik Elektrotechnik Grundlagen mit Lösung | 2105040 | Technik eigen | B | Ordner _2105040 = Katalog, PDF 3 Seiten, 8 Aufgaben, Lösung S. 3 |
+| 22.12. 16:08 | geheimtext_e_vergleich.jpg | Geheimtext entschlüsseln: Arbeitsblatt Informatik Caesar-Verschlüsselung mit Lösung | 1888736 | Digitale Bildung eduki | E | Ordner _1888736 = Katalog, PDF 2 Seiten, Lösung S. 2, 2. Pin |
+| 22.12. 19:36 | darlington_c_einblick.jpg | Darlington Schaltung: Arbeitsblatt Technik Transistor und Kippstufe mit Lösung | 2105127 | Naturwissenschaften eduki | C | Ordner _2105127 = Katalog, PDF 3 Seiten, Lösung S. 3 |
+| 23.12. 07:27 | einheiten_umrechnen_a_mockup.jpg | Einheiten umrechnen: Arbeitsblatt Technik Elektrotechnik Volt, Ampere, Ohm mit Lösung | 2105045 | Technik eigen | A | Ordner _2105045 = Katalog, PDF 3 Seiten, Lösung S. 3 |
+| 23.12. 10:14 | dreisatz_formel_d_aufgabe.jpg | Prozentsatz mit Dreisatz und Formel: Arbeitsblatt Mathe Prozentstreifen mit Lösung | 1716810 | Mathematik eduki | D | Ordner _1716810 = Katalog, PDF 4 Seiten, 5 Aufgaben, Lösung S. 3-4, 2. Pin |
+| 23.12. 12:58 | leds_in_reihe_e_vergleich.jpg | LEDs in Reihe: Arbeitsblatt Technik Elektrotechnik Vorwiderstand berechnen mit Lösung | 2105084 | Naturwissenschaften eduki | E | Ordner _2105084 = Katalog, PDF 4 Seiten, Lösung S. 4, 2. Pin |
+| 23.12. 15:33 | bildkonstruktion_d_aufgabe.jpg | Bildkonstruktion Sammellinse: Arbeitsblatt Physik Optik Strahlengang mit Lösung | 1842414 | Physik eigen | D | Ordner _1842414 = Katalog, PDF 2 Seiten, 3 Konstruktionen, Lösung S. 2, 2. Pin |
+| 23.12. 18:41 | veraenderbare_widerstaende_b_nutzen.jpg | Veränderbare Widerstände: Arbeitsblatt Technik Poti, LDR, NTC, PTC mit Lösung | 2105075 | Technik eigen | B | Ordner _2105075 = Katalog, PDF 4 Seiten, 5 Aufgaben, Lösungsblatt S. 4 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Mi 23.12. 18:41. Nächster Lauf füllt ab Do 24.12. auf.
