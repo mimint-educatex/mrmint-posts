@@ -488,3 +488,21 @@ Quellen: Drive (Einzel-PDFs aus Ordnern). eduki nicht genutzt, Prüfung über Dr
 | 23.12. 18:41 | veraenderbare_widerstaende_b_nutzen.jpg | Veränderbare Widerstände: Arbeitsblatt Technik Poti, LDR, NTC, PTC mit Lösung | 2105075 | Technik eigen | B | Ordner _2105075 = Katalog, PDF 4 Seiten, 5 Aufgaben, Lösungsblatt S. 4 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Mi 23.12. 18:41. Nächster Lauf füllt ab Do 24.12. auf.
+
+## Lauf 2026-12-23 (Queue war leer, 10 Pins für Do 24.12. und Fr 25.12., Skripte pinterest/2026-12-23-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, Bild-PDFs per Seitenansicht geprüft). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt. Klassenstufe nirgends belegt, deshalb in keinem Titel. 6 neue Materialien (A, A, B, B, C, C) und 4 Wiederholungs-Pins mit neuem Layout (D, E, E, F) und anderem Suchbegriff. Pakete: 0 von 10 (ZIPs groß), Mathe 0 Pins (Binomische 1710498 nicht in Drive). Übersprungen: 1863727 Vom Kraftwerk zur Steckdose (PDF hat kein Lösungsblatt, nur 2 Seiten Text und Aufgaben).
+
+| Zeit | Bild (2026-12-23-lauf/out/) | Titel | URL-ID | Board | Layout | Prüfung |
+|---|---|---|---|---|---|---|
+| 24.12. 07:33 | heizsysteme_c_einblick.jpg | Heizsysteme im Haus: Arbeitsblatt Technik Energietechnik mit Lösung | 1985077 | Technik eigen | C | Ordner _1985077 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| 24.12. 10:41 | brennweite_e_vergleich.jpg | Brennweite: Arbeitsblatt Physik Optik Sammellinse Brennpunkt mit Lösung | 1827660 | Naturwissenschaften eduki | E | Ordner _1827660 = Katalog (1,99€), PDF 3 Seiten, 5 Aufgaben + Zeichnung, Lösung S. 3, 2. Pin, Layout E |
+| 24.12. 13:47 | warmwasser_b_nutzen.jpg | Warmwasser im Haus: Arbeitsblatt Technik Solarkollektor und Wärmepumpe mit Lösung | 1914443 | Naturwissenschaften eduki | B | Ordner _1914443 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| 24.12. 16:21 | codewort_e_vergleich.jpg | Codewort Verschlüsselung: Arbeitsblatt Informatik Geheimtexte dekodieren mit Lösung | 1957010 | Informatik eigen | E | Ordner _1957010 = Katalog (2,99€), PDF 4 Seiten, 6 Texte, Lösung S. 3-4, 2. Pin, Layout E |
+| 24.12. 19:06 | energiespartipps_a_mockup.jpg | Energiespartipps: Arbeitsblatt Technik Energietechnik Strom sparen mit Lösung | 1985067 | Naturwissenschaften eduki | A | Ordner _1985067 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| 25.12. 07:12 | bohrmaschine_sicherheit_a_mockup.jpg | Standbohrmaschine Sicherheit: Arbeitsblatt Technik Bohrmaschine mit Lösung | 1832473 | Technik eigen | A | Ordner _1832473 = Katalog (1,99€), PDF 2 Seiten, 5 Bilder, Lösung S. 2 |
+| 25.12. 10:13 | alternative_antriebe_c_einblick.jpg | Alternative Antriebe: Arbeitsblatt Technik Elektromotor, Hybrid, Brennstoffzelle mit Lösung | 1995820 | Naturwissenschaften eduki | C | Ordner _1995820 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3 |
+| 25.12. 12:39 | lichtstrahlen_f_checkliste.jpg | Lichtstrahlen: Arbeitsblatt Physik Optik Strahlenmodell mit Lösung | 1712566 | Physik eigen | F | Ordner _1712566 = Katalog (1,99€), PDF 2 Seiten, 3 Fragen + Zeichenaufgabe, Lösung S. 2, 2. Pin, Layout F |
+| 25.12. 15:09 | widerstandswert_d_aufgabe.jpg | Widerstandswert berechnen: Arbeitsblatt Technik Farbcode Festwiderstand mit Lösung | 2105070 | Technik eigen | D | Ordner _2105070 = Katalog (2,99€), PDF 5 Seiten, 5 Aufgaben, Lösungsblatt S. 5, 2. Pin, Layout D |
+| 25.12. 17:52 | primaerenergie_b_nutzen.jpg | Primärenergie: Arbeitsblatt Technik Energieformen bis Nutzenergie mit Lösung | 1849714 | Naturwissenschaften eduki | B | Ordner _1849714 = Katalog (1,99€), PDF 3 Seiten, 4 Aufgaben + Tabelle, Lösung S. 3 |
+
+Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Fr 25.12. 17:52. Nächster Lauf füllt ab Sa 26.12. auf. Kontrolle nach dem Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen.
