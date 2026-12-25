@@ -1,0 +1,6 @@
+# Build-Notes elternabend-kurz
+Dauer reel.mp4: 54,6 s (sum(DUR) = 54,7 s), 1080x1920, 30 fps, h264 + AAC. Nichts committet/gepostet, keine ElevenLabs-Aufrufe.
+Geprueft: Kontaktbogen aller 10 Folien (3 bis 8 Zeitpunkte je Folie), Zoom-Frames 3, 6, 8 (Anfang, Mitte, Ende), Randscan (4 px Streifen am Folienrand, Zoomframes: 0 Treffer), 4 Frames aus reel.mp4 plus je ein Frame mitten im Zoom, cover.png = Frame bei 0,4 s.
+Zoom-Fixes: Kicker, Logo und Handle werden nach dem Zoom unzoomed ueber die Szene gelegt (keine Footer-Randfragmente); BORDER_REPLICATE; Zoomziele und Beschriftungen liegen im Zoomfenster (nichts am Rand abgeschnitten); Tuer und Eltern in Folie 3 blenden vor dem Zoom aus (sonst Randsliver). Keine duennen hellen Bodenlinien in Zoomfolien.
+Zusatz: Folie 1 hat zusaetzlich die Ueberschrift "Elternabend" (Titelbild lesbar); Folie 10 Beschriftung "Und bei dir?".
+Schwaechen: BW-Umriss ist grob (Polygon, kein exakter Verlauf); Folie 3 Lehrerfigur mit Gesicht (Smiley) statt reiner Kreis-Figur; Folie 7 Sprechblasen-Verschmelzung vereinfacht (Vereinigung mit gemeinsamem Schwanz); Zoom-Ausblenden bei Folie 3 laesst Tuer/Eltern im Zoom kurz verschwinden; Audio ist ca. 0,6 s kuerzer als das Video (Tail wie im Template).
