@@ -506,3 +506,21 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, Bild-PDFs per Seitenansicht geprüft). 
 | 25.12. 17:52 | primaerenergie_b_nutzen.jpg | Primärenergie: Arbeitsblatt Technik Energieformen bis Nutzenergie mit Lösung | 1849714 | Naturwissenschaften eduki | B | Ordner _1849714 = Katalog (1,99€), PDF 3 Seiten, 4 Aufgaben + Tabelle, Lösung S. 3 |
 
 Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Fr 25.12. 17:52. Nächster Lauf füllt ab Sa 26.12. auf. Kontrolle nach dem Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen.
+
+## Lauf 2026-12-25 (Queue war leer, 10 Pins für Sa 26.12. und So 27.12., Skripte pinterest/2026-12-25-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, Bild-PDFs per Seitenansicht geprüft). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt. Klassenstufe nirgends belegt, deshalb in keinem Titel. 2 neue Materialien (A, C) und 8 Wiederholungs-Pins mit neuem Layout (4x D, 3x E, 1x F) und anderem Suchbegriff. Pakete: 0 von 10 (ZIPs groß). Mathe und Informatik 0 Pins (Drive-Ordner für die ungepinnten Mathe-, Info- und viele Technik-Materialien fehlen). Übersprungen: 1725779 Sägen und Ritzbrechen (kein Lösungsblatt im PDF), 2409871 Schaltungsheft (Anleitungsheft ohne Lösungen), 1727736 Reflexion des Lichts (keine Lösung im PDF), 1761688/1881024/1798939/2261254/1719342/2263875/1895429 (kein Drive-Ordner gefunden).
+
+| Zeit | Bild (2026-12-25-lauf/out/) | Titel | URL-ID | Board | Layout | Prüfung |
+|---|---|---|---|---|---|---|
+| 26.12. 07:47 | bohrfuehrerschein_a_mockup.jpg | Bohrmaschinenführerschein: Arbeitsblatt Technik Standbohrmaschine Bestandteile mit Lösung | 1832476 | Technik eigen | A | Ordner _1832476 = Katalog (1,99€), PDF 2 Seiten, 9 Begriffe, Lösung S. 2 |
+| 26.12. 10:34 | taeuschung_d_aufgabe.jpg | Optische Täuschung: Arbeitsblatt Physik Sehen und Gehirn Wahrnehmung mit Lösung | 1890965 | Naturwissenschaften eduki | D | Ordner _1890965 = Katalog (1,99€), PDF 3 Seiten, 5 Fragen + Kippbild + Farbwörter, Lösung S. 3, 2. Pin, Layout D |
+| 26.12. 13:23 | schwellenspannung_d_aufgabe.jpg | Schwellenspannung: Arbeitsblatt Technik Transistor und Dunkelschaltung mit Lösung | 2105121 | Technik eigen | D | Ordner _2105121 = Katalog (2,99€), PDF 4 Seiten, 7 Aufgaben, Lösung S. 4, 2. Pin, Layout D |
+| 26.12. 16:37 | versorgung_c_einblick.jpg | Versorgung und Entsorgung: Arbeitsblatt Technik Haustechnik Stoffe, Energie, Signale mit Lösung | 1750258 | Naturwissenschaften eduki | C | Ordner _1750258 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen + Tabelle, Lösung S. 3 |
+| 26.12. 19:18 | optische_hebung_e_vergleich.jpg | Optische Hebung: Arbeitsblatt Physik Optik Lichtbrechung Münzexperiment mit Lösung | 1927490 | Physik eigen | E | Ordner _1927490 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, Layout E |
+| 27.12. 07:23 | viertaktmotor_d_aufgabe.jpg | Viertaktmotor: Arbeitsblatt Technik Ottomotor und Zweitaktmotor mit Lösung | 1985023 | Naturwissenschaften eduki | D | Ordner _1985023 = Katalog (2,99€), PDF 4 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, Layout D |
+| 27.12. 10:48 | bildpunkt_e_vergleich.jpg | Bildpunkt: Arbeitsblatt Physik Optik Sammellinse und Linsenkamera mit Lösung | 1794801 | Physik eigen | E | Ordner _1794801 = Katalog (1,99€), PDF 2 Seiten, 4 Fragen, Lösung S. 2, 2. Pin, Layout E |
+| 27.12. 13:39 | uwert_d_aufgabe.jpg | U-Wert: Arbeitsblatt Technik Wärmedämmung Energietechnik mit Lösung | 1985072 | Naturwissenschaften eduki | D | Ordner _1985072 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, Layout D |
+| 27.12. 16:54 | pumpspeicher_f_checkliste.jpg | Pumpspeicherkraftwerk: Arbeitsblatt Technik Smart Grid Stromspeicher mit Lösung | 1881032 | Technik eigen | F | Ordner _1881032 = Katalog (1,99€), PDF 3 Seiten, 8 Aufgaben, Lösung S. 3, 2. Pin, Layout F |
+| 27.12. 19:41 | elektrobauteile_e_vergleich.jpg | Elektrobauteile: Arbeitsblatt Technik Schaltzeichen und Funktion mit Lösung | 2105053 | Naturwissenschaften eduki | E | Ordner _2105053 = Katalog (2,99€), PDF 5 Seiten, Tabelle + 6 Fragen, Lösung S. 4-5, 2. Pin, Layout E |
+
+Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis So 27.12. 19:41. Nächster Lauf füllt ab Mo 28.12. auf.
