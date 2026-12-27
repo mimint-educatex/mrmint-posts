@@ -1,0 +1,9 @@
+Warum braucht eine LED einen Vorwiderstand? 💡 Dieses Arbeitsblatt erklärt es und lässt die Schüler selbst rechnen.
+
+Oben steht eine kurze Erklärung mit der Formel, daneben eine Tabelle mit den Schwellenspannungen der LED Farben. Ein Beispiel zeigt die vier Rechenschritte: Schwellenspannung ablesen, Spannung am Widerstand berechnen, Strom von mA in A umrechnen und dann den Vorwiderstand bestimmen. In Aufgabe 1 berechnen die Schüler fünf Vorwiderstände, in Aufgabe 2 schalten sie mehrere LEDs in Reihe und addieren die Schwellenspannungen. Der Rechenweg ist vorgegeben, dazu gibt es ein Lösungsblatt.
+
+Mein Material gibt es auf eduki unter der ID 2105084 📎
+
+Rechnet ihr in Technik auch mit Formeln oder bleibt es bei der Praxis?
+
+#lehrertok #technikunterricht #elektrotechnik #led #vorwiderstand #lehrerleben #unterrichtsmaterial #realschule

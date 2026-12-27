@@ -1,0 +1,17 @@
+Warum geht eine LED ohne Vorwiderstand kaputt? 💡 Genau das rechnen die Schüler hier selbst aus.
+
+Darum geht es: Mit einer Formel und einer Tabelle der Schwellenspannungen berechnen die Schüler den passenden Vorwiderstand, auch wenn mehrere LEDs in Reihe geschaltet sind.
+
+Lernziele ✏️
+Schwellenspannung aus der Tabelle ablesen
+Spannung am Widerstand bestimmen
+Strom von mA in A umrechnen
+Den Vorwiderstand in vier Schritten berechnen
+
+Mit Beispiel, vorgegebenem Rechenweg und Lösungen, direkt einsetzbar.
+
+Mein Material findest du bei @eduki_de unter der ID 2105084 📎
+
+Rechnet ihr in Technik auch mit Formeln oder bleibt es bei der Praxis?
+
+#technikunterricht #elektrotechnik #led #vorwiderstand #lehrerleben #unterrichtsmaterial #realschule #arbeitsblatt #mrmint18
