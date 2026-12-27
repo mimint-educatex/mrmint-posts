@@ -524,3 +524,21 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, Bild-PDFs per Seitenansicht geprüft). 
 | 27.12. 19:41 | elektrobauteile_e_vergleich.jpg | Elektrobauteile: Arbeitsblatt Technik Schaltzeichen und Funktion mit Lösung | 2105053 | Naturwissenschaften eduki | E | Ordner _2105053 = Katalog (2,99€), PDF 5 Seiten, Tabelle + 6 Fragen, Lösung S. 4-5, 2. Pin, Layout E |
 
 Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis So 27.12. 19:41. Nächster Lauf füllt ab Mo 28.12. auf.
+
+## Lauf 2026-12-27 (Queue war leer, 10 Pins für Mo 28.12. und Di 29.12., Skripte pinterest/2026-12-27-lauf/make.py und plan.py)
+Quellen: Drive (Einzel-PDFs aus Ordnern, per Seitenansicht geprüft). eduki nicht genutzt, Prüfung über Drive-Ordnername mit ID, Katalog und PDF-Inhalt. Klassenstufe nirgends belegt, deshalb in keinem Titel. Alle 10 sind Wiederholungs-Pins (2. Pin) mit neuem Layout (4x D, 4x E, 2x F) und anderem Suchbegriff, weil kein weiteres ungepinntes Material in Drive liegt (Rest: kostenlos, ohne Lösung, interaktiv oder kein Drive-Ordner). Pakete: 0 von 10 (ZIPs groß). Mathe 0 Pins (kein Mathe-Einzelmaterial in Drive mit freiem Zeitfenster). 14-Tage-Regel eingehalten: letzter Pin der Materialien lag am 13.12. oder früher.
+
+| Zeit | Bild (2026-12-27-lauf/out/) | Titel | URL-ID | Board | Layout | Prüfung |
+|---|---|---|---|---|---|---|
+| 28.12. 07:09 | natuerliche_lichtquellen_f_checkliste.jpg | Natürliche Lichtquellen: Arbeitsblatt Physik Optik Lichtquelle und Lichtempfänger mit Lösung | 1712558 | Physik eigen | F | Ordner _1712558 = Katalog (1,99€), PDF 2 Seiten, 3 Fragen + Tabelle, Lösung S. 2, 2. Pin, Layout F |
+| 28.12. 10:17 | selbstzuendung_d_aufgabe.jpg | Selbstzündung: Arbeitsblatt Technik Dieselmotor Funktion und Vergleich mit Ottomotor mit Lösung | 1995368 | Naturwissenschaften eduki | D | Ordner _1995368 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Musterlösung S. 3, 2. Pin, Layout D |
+| 28.12. 13:03 | innengewinde_d_aufgabe.jpg | Innengewinde schneiden: Arbeitsblatt Technik Metall Gewindebohrer Reihenfolge mit Lösung | 2433773 | Technik eigen | D | Ordner _2433773 = Katalog (2,99€), PDF 3 Seiten, 5 Aufgaben, Lösung S. 3, 2. Pin, Layout D |
+| 28.12. 16:09 | anfrage_antwort_e_vergleich.jpg | Anfrage und Antwort: Arbeitsblatt Informatik Client-Server-Prinzip Netzwerk mit Lösung | 1860879 | Digitale Bildung eduki | E | Ordner _1860879 = Katalog (1,99€), PDF 2 Seiten, 4 Aufgaben, Lösung S. 2, 2. Pin, Layout E |
+| 28.12. 19:14 | infrarot_uv_f_checkliste.jpg | Infrarot und UV: Arbeitsblatt Physik Optik Unsichtbares Licht Wärmebildkamera mit Lösung | 2082211 | Naturwissenschaften eduki | F | Ordner _2082211 = Katalog (1,99€), PDF 3 Seiten, 6 Fragen, Lösungsblatt S. 3, 2. Pin, Layout F |
+| 29.12. 07:16 | zugkraft_druckkraft_e_vergleich.jpg | Zugkraft und Druckkraft: Arbeitsblatt Technik Bautechnik Biegebelastung mit Lösung | 1761730 | Technik eigen | E | Ordner _1761730 = Katalog (2,99€), PDF 4 Seiten, 8 Fragen + Zeichenaufgabe, Lösung S. 3-4, 2. Pin, Layout E |
+| 29.12. 10:26 | beleuchtete_objekte_d_aufgabe.jpg | Beleuchtete Objekte: Arbeitsblatt Physik Optik Streuung, Reflexion, Absorption mit Lösung | 1712567 | Naturwissenschaften eduki | D | Ordner _1712567 = Katalog (1,99€), PDF 2 Seiten, 2 Fragen + Zuordnen, Lösung S. 2, 2. Pin, Layout D |
+| 29.12. 12:57 | relais_aufbau_e_vergleich.jpg | Relais Aufbau: Arbeitsblatt Technik Elektrotechnik Bauteile beschriften mit Lösung | 2105114 | Naturwissenschaften eduki | E | Ordner _2105114 = Katalog (1,99€), PDF 3 Seiten, 5 Aufgaben, Lösung S. 3, 2. Pin, Layout E |
+| 29.12. 15:37 | saegeblatt_e_vergleich.jpg | Sägeblatt wählen: Arbeitsblatt Technik Metall sägen Handbügelsäge mit Lösung | 2406298 | Technik eigen | E | Ordner _2406298 = Katalog (2,99€), PDF 3 Seiten, 6 Aufgaben, Lösung S. 3, 2. Pin, Layout E |
+| 29.12. 19:22 | fehlerquellen_d_aufgabe.jpg | Fehlerquellen: Arbeitsblatt Technik Elektrotechnik Fehlersuche in Schaltungen mit Lösung | 2105220 | Technik eigen | D | Ordner _2105220 = Katalog (1,99€), PDF 3 Seiten, Fragen + Checkliste, Lösung S. 3, 2. Pin, Layout D |
+
+Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Di 29.12. 19:22. Nächster Lauf füllt ab Mi 30.12. auf. Kontrolle nach dem Einplanen: 10 geplant, alle Uhrzeiten verschieden.
