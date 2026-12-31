@@ -117,6 +117,6 @@ def gruppen(i, ns):  # Untertitel aus Wortzahlen je Zeile
 F = umbau.Film(A, [1, 11, 12, 13, 8, 10], ["ELTERNABEND", "TIPP 1", "TIPP 2", "TIPP 3", "TIPP 4", "UND BEI DIR?"], dark={1, 10},
     scenes={1: o1, 11: o11, 12: o12, 13: o13, 8: o8b, 10: o10},
     path={},
-    subs={1: gruppen(1, [3, 3, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [6, 1, 4, 6]), 12: gruppen(12, [3, 2, 3]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])}, audio=AUDIO,
+    subs={1: gruppen(1, [3, 3, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [6, 1, 4, 6]), 12: gruppen(12, [3, 2, 3]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])}, audio=AUDIO, sanft=ST == "natur",
     sfx=[(1, T(1, "keine"), "whip", 0.4), (12, T(12, "kurz"), "whoosh", 0.3), (13, T(13, "Elternbrief"), "page-turn", 0.3), (8, T(8, "vereinbaren"), "mouse-click", 0.3)])
 if __name__ == "__main__": umbau.main(F)

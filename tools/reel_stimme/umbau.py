@@ -6,9 +6,9 @@ TOOL = os.path.dirname(os.path.abspath(__file__))
 FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1165
 
 class Film:
-    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f"):
+    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f", sanft=False):
         """order: alte Foliennummern; cuts: {folie: (start, ende)} in Rohzeit; sfx: (folie, rohzeit, name, lautstaerke)"""
-        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
+        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.sanft = sanft; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
         self.scenes = dict(anim.SCENES); self.scenes.update(scenes or {})
         if hasattr(anim, "pop"):  # was bei 0 einblenden wuerde, ist im ersten Bild schon da
             alt = anim.pop; anim.pop = lambda t0, d=0.35: 1.0 if t0 <= 0.1 else alt(t0, d)
@@ -88,13 +88,14 @@ class Film:
         for n, g in enumerate(self.seg):
             for f in range(round(g["d"] * FPS)): p.stdin.write(self.frame(n, self.ta(g, f / FPS)).tobytes())
         p.stdin.close(); assert p.wait() == 0
-    def ton(self, video="stumm.mp4", out="reel.mp4", ziel=-14.5):
+    def ton(self, video="stumm.mp4", out="reel.mp4", ziel=None):
+        ziel = ziel or (-16.5 if self.sanft else -14.5)
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", os.path.join(TOOL, "musik.wav")]; f = []; n = 1
         for g in self.seg:
-            cmd += ["-i", f"{self.audio}/s{g['i']}.mp3"]; a0 = g["s"] / K; a1 = min(g["e"] / K + 0.12, 1e9); dl = int((g["t0"] + g["lead"]) * 1000)
+            cmd += ["-i", next(p for p in (f"{self.audio}/s{g['i']}.wav", f"{self.audio}/s{g['i']}.mp3") if os.path.exists(p))]; a0 = g["s"] / K; a1 = min(g["e"] / K + 0.12, 1e9); dl = int((g["t0"] + g["lead"]) * 1000)
             f.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,atrim={a0:.3f}:{a1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={a1 - a0 - 0.05:.3f}:d=0.05,adelay={dl}:all=1[v{n}]"); n += 1
         nv = n - 1
-        f.append("".join(f"[v{k}]" for k in range(1, n)) + f"amix=inputs={nv}:normalize=0:dropout_transition=0,acompressor=threshold=0.08:ratio=3:attack=5:release=90[vo]")
+        f.append("".join(f"[v{k}]" for k in range(1, n)) + f"amix=inputs={nv}:normalize=0:dropout_transition=0," + ("acompressor=threshold=0.1:ratio=1.8:attack=15:release=180" if self.sanft else "acompressor=threshold=0.08:ratio=3:attack=5:release=90") + "[vo]")
         fx = ""
         for i, tr, name, vol in self.sfx:
             g = [q for q in self.seg if q["i"] == i][0]; t = g["t0"] + g["lead"] + (tr - g["s"]) / K
@@ -102,12 +103,13 @@ class Film:
         f.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={self.musik},atrim=0:{self.total},afade=t=out:st={self.total - 0.7}:d=0.7[m]")
         f.append(f"[m][vo]{fx}amix=inputs={2 + len(self.sfx)}:normalize=0:duration=first[a]")
         subprocess.run(cmd + ["-filter_complex", ";".join(f), "-map", "[a]", "-t", f"{self.total:.3f}", "/tmp/_mix.wav"], check=True)
+        LA, LR = (12, 200) if self.sanft else (5, 50)
         def lufs(af):
             r = subprocess.run(["ffmpeg", "-nostats", "-i", "/tmp/_mix.wav", "-af", af + ",ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
             return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
         db = 0.0
-        for _ in range(6): db += ziel - lufs(f"volume={db}dB,alimiter=limit=0.72:level=false")
-        af = f"volume={db}dB,alimiter=limit=0.72:level=false"
+        for _ in range(6): db += ziel - lufs(f"volume={db}dB,alimiter=limit=0.72:attack={LA}:release={LR}:level=false")
+        af = f"volume={db}dB,alimiter=limit=0.72:attack={LA}:release={LR}:level=false"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", "/tmp/_mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{self.total:.3f}", "-movflags", "+faststart", out], check=True)
         print(out, round(self.total, 1), "s, Lautheit", lufs(af), "LUFS, Verstaerkung", round(db, 1), "dB")
 def kopf(A, alt, neu, size, y, col, bg=(255, 255, 255)):
