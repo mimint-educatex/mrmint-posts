@@ -160,9 +160,100 @@ def e11(L):
     return L
 def e13(L): return o13(L)
 MUSIK = os.environ.get("MUSIK", "beat")
+# ===== Fassung 5: eine durchgehende Geschichte mit denselben Figuren =====
+WAND = (222, 240, 235); BODENH = (193, 224, 215); BODEND = (30, 94, 77); ELT = (PARENT, (230, 190, 90), (120, 175, 165), (205, 130, 95), (150, 140, 190))
+def tafel(L, s, size):
+    rrect(L, 50, 160, 1030, 312, 18, fill=(150, 110, 70), line=INK, th=5); rrect(L, 68, 178, 1012, 294, 8, fill=DG); lab(540, 238, s, size, WHITE, 1, DG)
+def gesicht(L, cx, cy, s, col, art, blick=0):  # froh, neutral, muede
+    person(L, cx, cy, s, col); r = int(s * 0.45); hy = cy - int(s * 0.9)
+    if art != "neutral": face(L, cx, hy, r, art == "muede"); return
+    for sg in (-1, 1): cv2.circle(L, (cx + sg * int(r * 0.38) + int(blick * r * 0.2), hy - int(r * 0.08)), max(int(r * 0.11), 2), INK, -1, AA)
+    cv2.line(L, (cx - int(r * 0.3), hy + int(r * 0.42)), (cx + int(r * 0.3), hy + int(r * 0.42)), INK, max(int(r * 0.08), 3), AA)
+def f1(L):
+    ta = A.TA; bg = DG; t3, t4 = T(21, "noch"), T(21, "eine")
+    lab(540, 200, "Elternabend vorbei.", 100, WHITE, 1, bg); lab(540, 303, "Und dann noch bis zu", 88, WHITE, 1, bg); lab(540, 418, "1 Stunde Gespräche.", 96, GOLD, 1, bg)
+    clock(L, 935, 610, 95, -90 + (ta + 0.3) * 76, 180 + (ta + 0.3) * 6.3, GOLD, 11)
+    gesicht(L, 905, 1050 + int(16 * min(max(ta, 0) / 4.5, 1)), 135, MINT, "neutral" if ta < 0.55 else "muede")
+    zeit = [-1, -1, 0.55, t3, t4]
+    for k in range(5):
+        if ta < zeit[k]: continue
+        e = 1.0 if k < 2 else ease((ta - zeit[k]) / 0.35); gesicht(L, int(660 - k * 142 - (1 - e) * 280), 1052 - int(6 * abs(math.sin(ta * 3.2 + k))), 112, ELT[k], "froh")
+    for (x0, y0, x1, y1, tx, s, t0) in ((170, 590, 650, 700, 395, "Geht ganz schnell!", t4 + 0.1), (24, 745, 412, 853, 340, "Nur eine Frage!", 0.7), (440, 745, 850, 853, 640, "Haben Sie kurz?", -1)):
+        p = 1.0 if t0 < 0 else ease((ta - t0) / 0.25)
+        if p > 0.02:
+            oy = int((1 - p) * 30); blase(L, x0, y0 + oy, x1, y1 + oy, tx, WHITE, MINT, 6, 30); lab((x0 + x1) // 2, (y0 + y1) // 2 + oy + 2, s, 46, DG, p, WHITE)
+    return L
+def zettel(L, x, y, p):
+    if p <= 0: return
+    w, h = int(52 * p), int(62 * p); rrect(L, x - w, y - h, x + w, y + h, 8, fill=WHITE, line=INK, th=5); cv2.rectangle(L, (x - w + 3, y - h + 3), (x + w - 3, y - h + int(30 * p)), GOLD, -1)
+    if p > 0.9: check(L, x - 2, y + 16, 46, MINT, 11, 1.0)
+def f2(L):
+    ta = A.TA; tafel(L, "1. Extra-Termin geben", 82); te, tv = T(8, "einen"), T(8, "vereinbaren")
+    q = ease((ta - te + 0.15) / 0.3); y1 = int(lerp(570, 740, q))
+    blase(L, 70, 350, 1010, y1, 860, WHITE, DG)
+    lab(540, 420, "„Der Abend ist nicht", 78, DG, 1); lab(540, 508, "für Einzelgespräche.", 78, DG, 1); q2 = ease((ta - te - 0.06) / 0.25); lab(540, 600, "Wir machen", 76, MINT, q2); lab(540, 682, "einen Termin.“", 76, MINT, q2)
+    gesicht(L, 905, 1050 - int(7 * abs(math.sin(ta * 4))), 135, MINT, "froh")
+    for k in (4, 3, 2, 1, 0):
+        z = ease((ta - T(8, "einen") - 0.07 * k) / 0.22); g = min(max((ta - tv + 0.2 - 0.11 * (4 - k)) / 0.8, 0), 1); g = g * g
+        x = int(660 - k * 142 - g * 1000); y = 1052 - int((10 if g > 0 else 5) * abs(math.sin(ta * (9 if g > 0 else 3) + k)))
+        if x > -140:
+            fr = ease((ta - T(8, "nicht") - 0.22 * k) / 0.25) * (1 - ease((ta - te + 0.1) / 0.2)); bl = (1 if k % 2 else -1) * math.sin(max(ta - T(8, "nicht"), 0) * 3) if z <= 0.5 else 0
+            gesicht(L, x, y - int(14 * math.sin(math.pi * min(fr, 1)) if fr < 1 else 0), 112, ELT[k], "froh" if z > 0.5 else "neutral", bl)
+            if fr > 0.02: lab(x, y - 205, "?", int(40 + 44 * fr), GOLDD, fr, WAND)
+            zettel(L, x + 34, y + 25, z)
+    return L
+PUNKTE = [("Hausaufgaben", 1), ("Material", 0), ("Ferienplan", 0), ("Regeln", 1), ("Kontakte", 0)]  # Beispiele, 1 = relevant
+def f3(L):
+    ta = A.TA; tafel(L, "2. Abend kurz planen", 88); tr1, tn = T(11, "relevant,"), T(11, "nur")
+    rrect(L, 122, 352, 978, 1150, 20, fill=(190, 215, 207)); rrect(L, 110, 340, 966, 1138, 20, fill=PAPER, line=INK, th=7)
+    lab(538, 410, "Tagesordnung", 68, DG, 1, PAPER); cv2.line(L, (170, 462), (906, 462), GREYL, 5, AA)
+    f = HEAD(66); n0 = 0
+    for k, (s, gut) in enumerate(PUNKTE):
+        y = 535 + k * 126; m = ease((ta - tr1 + 0.25 - 0.2 * n0) / 0.3) if gut else 0
+        st = ease((ta - tn - 0.13 * (k - n0)) / 0.2) if not gut else 0; w = ease((ta - T(11, "Info?") - 0.05 * k) / 0.45) if not gut else 0
+        if gut: n0 += 1
+        dx = int(90 * w * w); tw = int(f.getlength(s))
+        if gut and m > 0: rrect(L, 236, y - 54, 236 + int((tw + 60) * m), y + 54, 18, fill=(255, 232, 160))
+        if w < 1:
+            A.TXT.append((265 + dx, y, s, f, fade(INK, PAPER, 1 - w), "lm"))
+            if st > 0: cv2.line(L, (250 + dx, y + 8), (250 + dx + int((tw + 30) * st), y - 6), fade(RED, PAPER, 1 - w), 14, AA)
+        cv2.circle(L, (190, y), 34, fade(MINT, PAPER, 1) if gut and m > 0.5 else WHITE, -1, AA); cv2.circle(L, (190, y), 34, MINT if gut and m > 0.5 else GREY, 6, AA)
+        if gut and m > 0.5: check(L, 188, y + 1, 40, WHITE, 10, ease((m - 0.5) * 2))
+        if not gut and st > 0.5: cross(L, 190, y, 15, 1.0, 8, RED)
+    # Stift liest mit und wandert zu dem, was gerade passiert
+    if ta < tr1 - 0.3: yy = 535 + 126 * (min(max(ta, 0) / (tr1 - 0.5), 1) * 4); xx = 800 + 25 * math.sin(ta * 7)
+    elif ta < tn - 0.1: yy = lerp(535, 913, ease((ta - tr1 + 0.05) / 0.35)); xx = 790
+    else: yy = lerp(661, 1039, min((ta - tn) / 0.36, 1)); xx = 740 + 40 * math.sin(ta * 20)
+    a = -40; rpoly(L, *tr(xx, yy, a, 110, 0), 190, 40, a, GOLD, INK, 5); rpoly(L, *tr(xx, yy, a, 190, 0), 34, 40, a, RED, INK, 5); cv2.fillPoly(L, [np.array([tr(xx, yy, a, 16, -20), tr(xx, yy, a, 16, 20), (xx - 18, yy + 15)], np.int32)], INK, AA)
+    return L
+def f4(L):
+    ta = A.TA; tafel(L, "3. Der Rest kommt danach", 74); tb, tf, tm = T(13, "Elternbrief"), T(13, "Folien,"), T(13, "mitschreiben")
+    pf = ease((ta - tf + 0.1) / 0.3); rrect(L, 330, 345, 750, 600, 18, fill=fade((255, 240, 190), WHITE, pf), line=DG, th=9); lab(540, 402, "Folien", 60, DG, 0.45 + 0.55 * pf, fade((255, 240, 190), WHITE, pf))
+    for k in range(3): cv2.line(L, (380, 465 + k * 42), (700 - (k % 2) * 110, 465 + k * 42), MINT if k == 0 else GREY, 12, AA)
+    pm = ease((ta - tm + 0.1) / 0.25)
+    for k, x in enumerate((200, 540, 880)):
+        y = 1040 - int(5 * abs(math.sin(ta * 3 + k))); gesicht(L, x, y, 140, ELT[k], "neutral" if ta < tb else "froh")
+        rrect(L, x - 145, 1090, x + 145, 1122, 8, fill=(150, 110, 70), line=INK, th=4)
+        # Schreibblock und Stift, der Stift faellt weg
+        rrect(L, x - 20, 1052, x + 88, 1094, 5, fill=WHITE, line=INK, th=4); fall = max(ta - tm - 0.12 * k, 0); sx = x + 40 + (6 * math.sin(ta * 13 + k) if fall == 0 else 220 * fall); sy = 1050 - 260 * fall + 1500 * fall * fall; an = -55 + 420 * fall
+        if sy < 1230: rpoly(L, *tr(sx, sy, an, 48, 0), 96, 20, an, GOLD, INK, 4)
+        q = min(max((ta - tb + 0.35 - 0.1 * k) / 0.55, 0), 1); e = q * q * (3 - 2 * q)
+        if q > 0: ex, ey = lerp(540, x - 62, e), lerp(640, 1040, e) - 110 * math.sin(math.pi * e); mail(L, int(ex), int(ey), int(lerp(90, 128, e)), (255, 240, 190), DG, 6)
+    if pm > 0.02: rrect(L, 170, 665 + int((1 - pm) * 20), 910, 795 + int((1 - pm) * 20), 40, fill=DG); lab(540, 732 + int((1 - pm) * 20), "Mitschreiben? Nein.", 74, WHITE, pm, DG)
+    elif ta > tb + 0.4: lab(540, 730, "Elternbrief oder Folien", 72, DG, ease((ta - tb - 0.4) / 0.25), WAND)
+    return L
+def f5(L):
+    ta = A.TA; bg = DG; lab(540, 225, "Wie lange dauert deiner?", 80, WHITE, 1, bg)
+    cv2.circle(L, (540, 545), 215, (30, 94, 77), -1, AA); clock(L, 540, 545, 215, -90 + (ta + 0.4) * 150, 150 + (ta + 0.4) * 12.5, GOLD, 17)
+    hell = int(max(ta, 0) / 0.42) % 3
+    for k, (x, s) in enumerate(((195, "30 Min?"), (540, "60 Min?"), (885, "90 Min?"))):
+        on = k == hell; c = GOLD if on else (30, 94, 77); rrect(L, x - 158, 815, x + 158, 935, 40, fill=c, line=GOLD, th=7); lab(x, 877, s, 66, DG if on else WHITE, 1, c)
+    gesicht(L, 540, 1105, 110, MINT, "froh")
+    return L
 F = umbau.Film(A, [21, 8, 11, 13, 10], ["ELTERNABEND", "TIPP 1", "TIPP 2", "TIPP 3", "UND BEI DIR?"], dark={21, 10},
-    scenes={21: e1, 8: e8, 11: e11, 13: e13, 10: o10},
+    scenes={21: f1, 8: f2, 11: f3, 13: f4, 10: f5}, farbe={8: WAND, 11: WAND, 13: WAND},
+    boden={21: (1112, BODEND), 10: (1155, BODEND), 8: (1112, BODENH), 13: (1122, BODENH)},
     subs={21: gruppen(21, [2, 3, 2, 2, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [4, 5, 4, 6]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])},
     audio=AUDIO, sanft=True, endtail=0.55, musik=0.0 if MUSIK == "ohne" else 0.042, musikdatei="musik_beat.mp3", musikende=10,
-    sfx=[(8, T(8, "vereinbaren"), "mouse-click", 0.3), (13, T(13, "Elternbrief"), "page-turn", 0.3)])
+    sfx=[(8, T(8, "Termin"), "mouse-click", 0.25), (11, T(11, "nur"), "whip", 0.25), (13, T(13, "Elternbrief") - 0.2, "page-turn", 0.3)])
 if __name__ == "__main__": umbau.main(F)

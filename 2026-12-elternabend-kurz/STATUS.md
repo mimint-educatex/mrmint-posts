@@ -1,19 +1,21 @@
 # STATUS: Elternabend kurz halten
 
-Stand 31.12.2026, Fassung 4. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 5. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
 
 Dauer: 26.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Geklonte Stimme (ElevenLabs), am 31.12.2026 neu eingesprochen (Sätze 1 und 3 einzeln, der Rest am Stück, Ordner audio_natur/). Musik: tools/reel_stimme/musik_beat.mp3 (ElevenLabs Music). Bauen mit `python3 umbau_film.py`. Die früheren Fassungen stehen in der Git-Historie.
 
-## Fassung 4: was geändert wurde
+## Fassung 5: was geändert wurde
 - Neuer Einstieg aus Davides Erfahrung: die Gespräche nach dem Elternabend, mit Warteschlange und müder Lehrkraft.
 - Reihenfolge: erst die Lösung für dieses Problem (Extra-Termin), dann der Abend selbst (aussortieren), dann Elternbrief und Folien. "Kurz und knapp" gestrichen, weil es fast dasselbe sagte.
-- Beispiele auf den Karten statt leerer Striche.
+- Bild: eine durchgehende Geschichte mit denselben Figuren. Schlange nach dem Elternabend, Eltern gehen mit Terminzettel, Tagesordnung wird gekürzt, Briefe fliegen zu den Eltern, Stifte fallen weg. Tafel, Boden und heller Mint-Hintergrund statt weißer Folien.
+- Schlussbild mit 30, 60 oder 90 Minuten statt großem Fragezeichen.
 - Stimme komplett neu und lebendiger eingesprochen, ohne künstliches Tempo und ohne Klangfilter, sanfter gemischt (-16,5 LUFS).
 - Neuer Lo-Fi-Beat statt Flächenklang, deutlich leiser als die alte Musik, die Schlussfrage steht ohne Musik.
 
 ## Offene Punkte
-- Beispiele auf den Karten: "Hausaufgaben" kommt aus Davides Angaben. "Regeln", "Material", "Ferienplan" und "Kontakte" sind Vorschläge und müssen von ihm bestätigt oder ersetzt werden (Liste THEMEN in umbau_film.py, keine neue Stimme nötig).
+- Beispiele auf der Tagesordnung: "Hausaufgaben" kommt aus Davides Angaben. "Regeln", "Material", "Ferienplan" und "Kontakte" sind Vorschläge und müssen von ihm bestätigt oder ersetzt werden (Liste PUNKTE in umbau_film.py, keine neue Stimme nötig).
 - In Baden-Württemberg hat laut § 56 SchulG der Klassenelternvertreter den Vorsitz der Klassenpflegschaft. Die Caption stellt es richtig.
+- Eigene Clips oder Stockbilder sind verworfen: Für Clips und Fotos zusammen gab es am 31.12.2026 keine passende kostenlose Verbindung zu Claude.
 - Guter Zeitpunkt zum Posten: kurz vor den Elternabenden im zweiten Halbjahr.
 
 ## Skript (ein Satz = eine Folie)
@@ -42,7 +44,7 @@ Stimme und Musik im Video sind mit KI erzeugt.
 #Elternabend #lehrertok #Klassenleitung #Referendariat #Schulalltag
 
 Instagram kurz:
-Elternabend vorbei, und dann noch eine Stunde Einzelgespräche? Drei Dinge helfen: Extra-Termin geben, vorher aussortieren, den Rest nachreichen. Wie lange dauert dein Elternabend?
+Elternabend vorbei, und dann noch eine Stunde Einzelgespräche? Drei Dinge helfen: Extra-Termin geben, Abend kurz planen, den Rest nachreichen. Wie lange dauert dein Elternabend?
 Stimme und Musik im Video sind mit KI erzeugt.
 #Elternabend #Lehrer #Klassenleitung #Lehrerleben #Schulalltag #Realschule #Referendariat #MrMint
 

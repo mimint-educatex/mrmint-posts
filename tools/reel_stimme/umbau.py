@@ -6,9 +6,9 @@ TOOL = os.path.dirname(os.path.abspath(__file__))
 FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1165
 
 class Film:
-    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f", sanft=False, musikdatei="musik.wav", musikende=None):
+    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f", sanft=False, musikdatei="musik.wav", musikende=None, farbe=None, boden=None):
         """order: alte Foliennummern; cuts: {folie: (start, ende)} in Rohzeit; sfx: (folie, rohzeit, name, lautstaerke)"""
-        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.sanft = sanft; self.musikdatei = musikdatei; self.musikende = musikende; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
+        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.sanft = sanft; self.musikdatei = musikdatei; self.musikende = musikende; self.farbe = farbe or {}; self.boden = boden or {}; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
         self.scenes = dict(anim.SCENES); self.scenes.update(scenes or {})
         if hasattr(anim, "pop"):  # was bei 0 einblenden wuerde, ist im ersten Bild schon da
             alt = anim.pop; anim.pop = lambda t0, d=0.35: 1.0 if t0 <= 0.1 else alt(t0, d)
@@ -31,9 +31,10 @@ class Film:
                 return tuple(a[k] + (b[k] - a[k]) * u for k in (1, 2, 3))
         return kf[-1][1:]
     def frame(self, n, ta):
-        a = self.a; i = self.order[n]; dk = i in self.dark; bg = a.DG if dk else (255, 255, 255)
+        a = self.a; i = self.order[n]; dk = i in self.dark; bg = self.farbe.get(i, a.DG if dk else (255, 255, 255)); bo = self.boden.get(i)  # boden: (y, farbe) laeuft bis zum unteren Bildrand
         a.TA = ta; a.TXT.clear()
         L = np.empty((1350, 1080, 3), np.uint8); L[:] = bg
+        if bo: L[bo[0]:] = bo[1]
         L = self.scenes[i](L)
         if a.TXT: L = a.text(L, a.TXT)
         if i in self.path:
@@ -44,6 +45,7 @@ class Film:
                 M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s + Z]]); head = L[:Z].copy()
                 L = cv2.warpAffine(L, M, (1080, 1350), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); L[:Z] = head
         C = np.empty((1920, 1080, 3), np.uint8); C[:] = bg
+        if bo: C[bo[0] + OFF:] = bo[1]
         C[TOP + OFF:BOT + OFF] = L[TOP:BOT]
         im = Image.fromarray(C); d = ImageDraw.Draw(im)
         d.text((60, 190), self.kick[n], font=a.HEAD(38), fill=a.MINT, anchor="ls")
