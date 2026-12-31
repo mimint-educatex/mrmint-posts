@@ -6,9 +6,9 @@ TOOL = os.path.dirname(os.path.abspath(__file__))
 FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1165
 
 class Film:
-    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f", sanft=False):
+    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f", sanft=False, musikdatei="musik.wav", musikende=None):
         """order: alte Foliennummern; cuts: {folie: (start, ende)} in Rohzeit; sfx: (folie, rohzeit, name, lautstaerke)"""
-        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.sanft = sanft; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
+        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.sanft = sanft; self.musikdatei = musikdatei; self.musikende = musikende; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
         self.scenes = dict(anim.SCENES); self.scenes.update(scenes or {})
         if hasattr(anim, "pop"):  # was bei 0 einblenden wuerde, ist im ersten Bild schon da
             alt = anim.pop; anim.pop = lambda t0, d=0.35: 1.0 if t0 <= 0.1 else alt(t0, d)
@@ -90,7 +90,7 @@ class Film:
         p.stdin.close(); assert p.wait() == 0
     def ton(self, video="stumm.mp4", out="reel.mp4", ziel=None):
         ziel = ziel or (-16.5 if self.sanft else -14.5)
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", os.path.join(TOOL, "musik.wav")]; f = []; n = 1
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", os.path.join(TOOL, self.musikdatei)]; f = []; n = 1
         for g in self.seg:
             cmd += ["-i", next(p for p in (f"{self.audio}/s{g['i']}.wav", f"{self.audio}/s{g['i']}.mp3") if os.path.exists(p))]; a0 = g["s"] / K; a1 = min(g["e"] / K + 0.12, 1e9); dl = int((g["t0"] + g["lead"]) * 1000)
             f.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,atrim={a0:.3f}:{a1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={a1 - a0 - 0.05:.3f}:d=0.05,adelay={dl}:all=1[v{n}]"); n += 1
@@ -100,7 +100,8 @@ class Film:
         for i, tr, name, vol in self.sfx:
             g = [q for q in self.seg if q["i"] == i][0]; t = g["t0"] + g["lead"] + (tr - g["s"]) / K
             cmd += ["-i", os.path.join(TOOL, "sfx", name + ".wav")]; f.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,volume={vol},adelay={int(t * 1000)}:all=1[x{n}]"); fx += f"[x{n}]"; n += 1
-        f.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={self.musik},atrim=0:{self.total},afade=t=out:st={self.total - 0.7}:d=0.7[m]")
+        me = self.total if self.musikende is None else next(q["t0"] for q in self.seg if q["i"] == self.musikende)  # Musik endet vor dieser Folie
+        f.append(f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={self.musik},atrim=0:{self.total},afade=t=out:st={me - 0.35}:d=0.35[m]")
         f.append(f"[m][vo]{fx}amix=inputs={2 + len(self.sfx)}:normalize=0:duration=first[a]")
         subprocess.run(cmd + ["-filter_complex", ";".join(f), "-map", "[a]", "-t", f"{self.total:.3f}", "/tmp/_mix.wav"], check=True)
         LA, LR = (12, 200) if self.sanft else (5, 50)
@@ -112,6 +113,15 @@ class Film:
         af = f"volume={db}dB,alimiter=limit=0.72:attack={LA}:release={LR}:level=false"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", "/tmp/_mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{self.total:.3f}", "-movflags", "+faststart", out], check=True)
         print(out, round(self.total, 1), "s, Lautheit", lufs(af), "LUFS, Verstaerkung", round(db, 1), "dB")
+def blase(L, x0, y0, x1, y1, tx, fill, line, th=8, r=36):
+    """Sprechblase ohne Naht am Zipfel"""
+    m = np.zeros(L.shape[:2], np.uint8)
+    cv2.rectangle(m, (x0 + r, y0), (x1 - r, y1), 255, -1); cv2.rectangle(m, (x0, y0 + r), (x1, y1 - r), 255, -1)
+    for cx, cy in ((x0 + r, y0 + r), (x1 - r, y0 + r), (x0 + r, y1 - r), (x1 - r, y1 - r)): cv2.circle(m, (cx, cy), r, 255, -1, cv2.LINE_AA)
+    cv2.fillPoly(m, [np.array([(tx, y1 - 2), (tx + 56, y1 - 2), (tx + 14, y1 + 56)], np.int32)], 255, cv2.LINE_AA)
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * th + 1, 2 * th + 1)); o = cv2.dilate(m, k)
+    for mk, c in ((o, line), (m, fill)):
+        a = (mk.astype(np.float32) / 255)[..., None]; L[:] = (L * (1 - a) + np.array(c, np.float32) * a).astype(np.uint8)
 def kopf(A, alt, neu, size, y, col, bg=(255, 255, 255)):
     """Ueberschrift ab dem ersten Bild: alten Text entfernen, neuen setzen"""
     A.TXT[:] = [x for x in A.TXT if x[2] != alt]

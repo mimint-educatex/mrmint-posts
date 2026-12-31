@@ -103,7 +103,7 @@ def o8b(L):
     L = o8(L); A.TXT[:] = [x for x in A.TXT if x[2] != "Sag einfach:"]; lab(540, 205, "4. Extra-Termin geben", 84, DG); return L
 # Stimmfassung: STIMME=lebendig nimmt audio_lebendig/ (eigene Wortzeiten und eigenes Tempo), STIMME=schnell die alte Aufnahme mit mehr Tempo
 import json
-ST = os.environ.get("STIMME", ""); AUDIO = "audio_" + ST if ST else "audio_f"
+ST = os.environ.get("STIMME", "natur"); AUDIO = "audio_" + ST if ST else "audio_f"
 if ST:
     _d = json.load(open(AUDIO + "/worte.json")); umbau.K = _d["tempo"]
     for k_, v_ in _d["worte"].items(): A.WORDS[int(k_)] = [tuple(x) for x in v_]
@@ -114,9 +114,55 @@ def gruppen(i, ns):  # Untertitel aus Wortzahlen je Zeile
         b = a + n; ende = w[b][1] - 0.02 if b < len(w) else w[-1][2] + 0.5
         out.append((w[a][1] - 0.05 if a == 0 else w[a][1] - 0.02, ende, [x[0] for x in w[a:b]])); a = b
     return out
-F = umbau.Film(A, [1, 11, 12, 13, 8, 10], ["ELTERNABEND", "TIPP 1", "TIPP 2", "TIPP 3", "TIPP 4", "UND BEI DIR?"], dark={1, 10},
-    scenes={1: o1, 11: o11, 12: o12, 13: o13, 8: o8b, 10: o10},
-    path={},
-    subs={1: gruppen(1, [3, 3, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [6, 1, 4, 6]), 12: gruppen(12, [3, 2, 3]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])}, audio=AUDIO, sanft=ST == "natur",
-    sfx=[(1, T(1, "keine"), "whip", 0.4), (12, T(12, "kurz"), "whoosh", 0.3), (13, T(13, "Elternbrief"), "page-turn", 0.3), (8, T(8, "vereinbaren"), "mouse-click", 0.3)])
+# ===== Fassung 4 (STIMME=natur ist jetzt Standard, STIMME=schnell und lebendig waren Vergleichsproben) =====
+from umbau import blase
+def e1(L):
+    ta = A.TA; bg = DG
+    lab(540, 205, "Elternabend vorbei.", 100, WHITE, 1, bg); lab(540, 310, "Und dann noch bis zu", 88, WHITE, 1, bg); lab(540, 430, "1 Stunde Gespräche.", 94, GOLD, 1, bg)
+    rrect(L, 0, 1112, 1080, 1165, 0, fill=(30, 94, 77))
+    clock(L, 905, 640, 105, -90 + (ta + 0.3) * 76, 180 + (ta + 0.3) * 6.3, GOLD, 11)
+    pface(L, 890, 1050, 120, MINT, True)
+    n = 2 + (ta > 0.55) + (ta > T(21, "noch")) + (ta > T(21, "eine"))
+    for k in range(n):
+        x = 645 - k * 136; e = 1.0 if k < 2 else ease((ta - (0.55, T(21, "noch"), T(21, "eine"))[k - 2]) / 0.35)
+        pface(L, int(x - (1 - e) * 260), 1050 - int(5 * abs(math.sin(ta * 3 + k))), 100, (PARENT, (230, 190, 90), (150, 200, 190), PARENT, (230, 190, 90))[k], False)
+    b = int(5 * math.sin(ta * 3)); blase(L, 215, 590 + b, 755, 760 + b, 610, (255, 255, 255), MINT, 7); lab(485, 677 + b, "Haben Sie kurz?", 62, DG, 1, WHITE)
+    return L
+def e8(L):
+    ta = A.TA; lab(540, 205, "1. Extra-Termin geben", 86, DG); t2 = T(8, "einen")
+    blase(L, 64, 294, 1016, 740, 200, TINTM, DG)
+    lab(540, 375, "„Der Abend ist nicht", 78, DG, 1, TINTM); lab(540, 465, "für Einzelgespräche.", 78, DG, 1, TINTM)
+    q = pop(t2 - 0.1, 0.3); lab(540, 575, "Wir machen", 78, MINT, q, TINTM); lab(540, 662, "einen Termin.“", 78, MINT, q, TINTM)
+    pface(L, 230, 985 - int(5 * abs(math.sin(ta * 4))), 120, MINT, False); pface(L, 850, 985, 120, PARENT, False)
+    rrect(L, 420, 850, 660, 1070, 18, fill=WHITE, line=INK, th=6); cv2.rectangle(L, (423, 853), (657, 905), DG, -1)
+    for a in range(3):
+        for b in range(4): cv2.circle(L, (463 + b * 51, 940 + a * 48), 10, GREYL, -1, AA)
+    if q > 0: cv2.circle(L, (565, 988), int(34 * q), RED, 8, AA)
+    pt = pop(T(8, "vereinbaren"), 0.3)
+    if pt > 0: cv2.circle(L, (650, 855), int(52 * pt), GOLD, -1, AA); cv2.circle(L, (650, 855), int(52 * pt), GOLDD, 7, AA); check(L, 648, 857, 56, DG, 14, pt)
+    return L
+THEMEN = ["Hausaufgaben", "Material", "Ferienplan", "Regeln", "Kontakte"]  # Beispiele auf den Karten, 1 und 4 relevant
+def e11(L):
+    ta = A.TA; lab(540, 215, "2. Abend kurz planen", 90, DG); tr1, ti = T(11, "relevant,"), T(11, "Info?"); GR = (238, 241, 240)
+    p1, p2 = pop(tr1 - 0.1, 0.3), pop(ti - 0.1, 0.3)
+    rrect(L, 60, 640, 520, 1140, 28, fill=TINTM, line=MINT, th=8); rrect(L, 560, 640, 1020, 1140, 28, fill=GR, line=GREY, th=6)
+    lab(290, 705, "Relevant", 72, DG, 0.35 + 0.65 * p1, TINTM); lab(790, 705, "Nur Info", 72, (90, 105, 100), 0.35 + 0.65 * p2, GR)
+    start = [(225, 370), (560, 350), (870, 375), (330, 520), (750, 525)]; ziel = [(290, 835), (790, 835), (790, 945), (290, 945), (790, 1055)]
+    t0 = [tr1 - 0.45, ti - 0.6, ti - 0.42, tr1 - 0.2, ti - 0.24]; gut = [1, 0, 0, 1, 0]
+    for k in range(5):
+        da = 1.0 if k == 0 else ease((ta - (0, 0.45, 0.95, 1.45, 1.95)[k]) / 0.3)
+        if da <= 0: continue
+        q = ease((ta - t0[k]) / 0.45); wob = 7 * math.sin(ta * 3 + k * 1.4) * (1 - q)
+        x, y = lerp(start[k][0], ziel[k][0], q), lerp(start[k][1], ziel[k][1], q) + wob - (1 - da) * 160; w = lerp(360 if k == 0 else 280, 390, q)
+        c = fade(TINTG if gut[k] else GREYL, WHITE, q); ln = fade(GOLDD if gut[k] else GREY, INK, q)
+        rrect(L, int(x - w / 2), int(y - 46), int(x + w / 2), int(y + 46), 16, fill=c, line=ln, th=6); lab(int(x), int(y) + 2, THEMEN[k], 48, INK, 1, c)
+    if p1 > 0: cv2.circle(L, (505, 655), int(56 * p1), GOLD, -1, AA); cv2.circle(L, (505, 655), int(56 * p1), GOLDD, 7, AA); check(L, 502, 657, 60, DG, 15, p1)
+    return L
+def e13(L): return o13(L)
+MUSIK = os.environ.get("MUSIK", "beat")
+F = umbau.Film(A, [21, 8, 11, 13, 10], ["ELTERNABEND", "TIPP 1", "TIPP 2", "TIPP 3", "UND BEI DIR?"], dark={21, 10},
+    scenes={21: e1, 8: e8, 11: e11, 13: e13, 10: o10},
+    subs={21: gruppen(21, [2, 3, 2, 2, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [4, 5, 4, 6]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])},
+    audio=AUDIO, sanft=True, endtail=0.55, musik=0.0 if MUSIK == "ohne" else 0.042, musikdatei="musik_beat.mp3", musikende=10,
+    sfx=[(8, T(8, "vereinbaren"), "mouse-click", 0.3), (13, T(13, "Elternbrief"), "page-turn", 0.3)])
 if __name__ == "__main__": umbau.main(F)
