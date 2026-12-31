@@ -572,3 +572,21 @@ Ordner pinterest/2027-01-raetsel-vorlagen/out/. Nicht vor dem genannten Datum ei
 | 13.01.2027 | H_grossmotiv.jpg | Codes im Alltag | 1761341 | H koralle | Ordner _1761341, PDF 4 Seiten, 0-DE-09 = Bayern |
 
 GESPERRT bis Davide die Korrektur meldet (Fehler im Material): 1786395 Trapez (Schenkel 4 cm bei Höhe 4 cm unmöglich), 1766351 Rechteck und Quadrat (4 mal 6 = 26, U = 45 ergibt nicht 9), 1773644 Dreieck (Maße der Skizze, Umfang 7 + 5 + 9), Paket 1824008 (enthält diese Blätter).
+
+## Lauf 2026-12-31 (Queue war leer, 10 Rätsel-Pins für Fr 01.01. und Sa 02.01., von Hand im Chat gebaut, pinterest/2026-12-31-lauf/)
+Thema oben jeweils mit Blattkopf oder Katalogtitel abgeglichen. 8 eduki-Boards, 2 eigene.
+
+| Zeit | Bild | Titel | URL-ID | Board | Layout, Farbe | Thema laut Blatt | Prüfung |
+|---|---|---|---|---|---|---|---|
+| 01.01. 07:34 | schatten_g.jpg | Schatten: Arbeitsblatt Physik Optik Kernschatten und Halbschatten mit Lösung | 1745625 | Naturwissenschaften eduki | G nacht | Schatten | PDF 2 Seiten, 5 Fragen + Konstruktion, Lösung S. 2, Punkt B im Kernschatten |
+| 01.01. 10:52 | binom1_i.jpg | Erste binomische Formel: Arbeitsblatt Mathe Einführung und Wiederholung mit Lösung | 1710498 | Mathematik eduki | I koralle | Erste binomische Formel (Katalog, Merkkasten) | PDF 2 Seiten, 3 Aufgaben + Zusatz, Lösung S. 2, Behauptung falsch (2ab fehlt) |
+| 01.01. 13:46 | holz_h.jpg | Werkstoff Holz: Arbeitsblatt Technik Klasse 7 Eigenschaften und Faserrichtung mit Lösung | 1894464 | Naturwissenschaften eduki | H petrol | Werkstoff Holz | PDF 2 Seiten, 6 Fragen, Lösung S. 2, Klasse 7 laut Katalog, Quellen richtig |
+| 01.01. 16:43 | vierecke_j.jpg | Vierecke erkennen und benennen: Arbeitsblatt Mathe Vierecksarten mit Lösung | 2082290 | Mathematik eduki | J violett | Vierecke erkennen und benennen | PDF 5 Seiten, 5 Aufgaben, Lösung S. 5, Figur 4b 3 = Trapez |
+| 01.01. 20:09 | lichtbrechung_g.jpg | Lichtbrechung: Arbeitsblatt Physik Optik Einfallswinkel und Brechungswinkel mit Lösung | 1927483 | Naturwissenschaften eduki | G nacht | Lichtbrechung | PDF 3 Seiten, 6 Fragen + 2 Abbildungen, Lösung S. 3, Strahl A richtig (zum Lot) |
+| 02.01. 08:03 | ki_alltag_i.jpg | KI im Alltag verstehen: Arbeitsblatt Informatik Künstliche Intelligenz mit Lösung | 1905034 | Digitale Bildung eduki | I petrol | KI im Alltag verstehen | PDF 5 Seiten, 4 Aufgaben, 3 Stufen, Lösung S. 4-5, Taschenrechner = kein KI |
+| 02.01. 10:38 | bruchrechnung_h.jpg | Bruchrechnung: Materialpaket Mathe Wiederholung und Vertretung mit Lösungen | 1736914 | Mathematik eduki | H koralle | Bruchrechnung (Katalog, 4 Material-Ordner) | ZIP 4 Material-Ordner, Lösungen, 1/2 + 1/3 = 5/6 |
+| 02.01. 13:54 | transistortechnik_j.jpg | Transistortechnik: Materialpaket Technik Elektrotechnik Transistorschaltungen mit Lösungen | 2105262 | Naturwissenschaften eduki | J violett | Transistortechnik (Katalog, 3 Material-Ordner) | ZIP 3 Material-Ordner (2105121, 2105127, 2433420), Basis = Anschluss 3 laut Lösung |
+| 02.01. 16:26 | reihe_parallel_g.jpg | Reihenschaltung und Parallelschaltung: Arbeitsblatt Technik Widerstand berechnen mit Lösung | 2105088 | Technik eigen | G sonne | Reihen- und Parallelschaltung | PDF 4 Seiten, 5 Aufgaben, Lösung S. 4, Schaltplan parallel |
+| 02.01. 19:33 | binaersystem_i.jpg | Binärsystem: Arbeitsblatt Informatik Dezimalzahlen und Binärzahlen umwandeln mit Lösung | 1762384 | Informatik eigen | I petrol | Binärsystem - Umwandeln von Zahlen (Katalog) | PDF 2 Seiten, 16 Umrechnungen, Lösung S. 2, 1011 = 11 stimmt |
+
+Queue reicht bis Sa 02.01. 19:33. Letzter Pin: Layout I, petrol. Nächster Lauf füllt ab So 03.01. auf, weiter mit H oder J.
