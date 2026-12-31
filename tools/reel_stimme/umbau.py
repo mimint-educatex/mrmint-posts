@@ -133,4 +133,4 @@ def main(film):
     if m == "stills": film.stills(sys.argv[2])
     if m in ("alles", "bild"): film.video()
     if m in ("alles", "ton"): film.ton(out=sys.argv[2] if len(sys.argv) > 2 else "reel.mp4")
-    if m == "alles": Image.fromarray(film.frame(0, film.ta(film.seg[0], 0))).save("cover.png")
+    if m == "alles": Image.fromarray(film.frame(0, film.ta(film.seg[0], getattr(film, "coverzeit", 0)))).save("cover.png")

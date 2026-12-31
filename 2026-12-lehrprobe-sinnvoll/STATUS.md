@@ -1,45 +1,44 @@
 # STATUS: Lehrprobe ist realitätsfern, aber trotzdem sinnvoll
 
-Stand 31.12.2026, Fassung 2. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
 
-Dauer: 33.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Vorhandene Aufnahme der geklonten Stimme, keine neue erzeugt. Bauen mit `python3 umbau_film.py`. Die erste Fassung steht in der Git-Historie.
+Dauer: 27.1 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
-## Fassung 2: was geändert wurde
-- Einstieg ist jetzt die Zahl, als Titel ab dem ersten Bild. Neue Reihenfolge, alte Folien 2, 6, 8 und 9 gestrichen.
-- Sprechpausen gekürzt, Ton auf rund -14,5 LUFS angehoben, vier leise Soundeffekte.
-- Größere Bilder, Überschriften mit Aussage, Zooms ohne abgeschnittene Schrift.
+## Was neu ist
+- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat statt ruhiger Musik, Schlussfrage ohne Musik.
+- Eine Geschichte mit derselben Figur: Nacht vor der Lehrprobe, Kästchen am Lineal, voller Stundenplan, Prüfung, Alltagstasche, Waage.
+- Davides Detail mit den millimetergenau ausgerichteten Kästchen steht jetzt früh im Video.
 
 ## Offene Punkte
-- Ein echtes Beispiel von Davide, was er aus einer Lehrprobe in den Alltag mitgenommen hat, würde das Video stärker machen. Dafür wäre eine neue Aufnahme nötig.
-- Der Prüfungsfakt (alte Folie 6) ist gestrichen, § 24 Sek I PO muss dafür nicht mehr geprüft werden.
+- Die Karten auf Folie 5 (Einstieg, Plakat, Versuch, Rollenspiel, Tippkarten) sind Beispiele und keine Aussage von Davide.
 
-## Skript (ein Satz = eine Folie)
-1. An einer Lehrprobenstunde hängen locker zehn bis zwanzig Stunden Vorbereitung, vor allem für selbst erstelltes Material. (bisher Folie 3)
-2. Im Alltag ist das nicht machbar, und dort erwartet es auch niemand. (bisher Folie 4)
-3. Die Lehrprobe ist realitätsfern. Trotzdem hat sie ihren Sinn. (bisher Folie 1)
-4. Die Prüfer wollen sehen, was du kannst und was das Bestmögliche wäre, wenn du die Zeit hättest. (bisher Folie 5)
-5. Meine Einordnung: Wer es einmal richtig gemacht hat, setzt später mit weniger Aufwand gute Stunden um. (bisher Folie 7)
-6. Wie war das bei dir: Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß? (bisher Folie 10)
+## Skript (ein Absatz = eine Folie)
+1. Bis zu zwanzig Stunden Vorbereitung, für eine einzige Unterrichtsstunde.
+2. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
+3. Im Alltag geht das nicht, und da erwartet es auch niemand.
+4. Aber die Prüfer wollen sehen, was du kannst, wenn du die Zeit hättest.
+5. Und davon profitierst du später: Du speckst ab und pickst dir einzelne Elemente raus.
+6. Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
 
-## Ich-Aussagen und Erfahrungen (von Davide zu bestätigen)
-- Folie 1: 10 bis 20 Stunden Vorbereitung. Davides Erfahrung, keine Studie.
-- Folie 2 und 3: im Alltag nicht machbar, realitätsfern, trotzdem sinnvoll.
-- Folie 4: was Prüfer sehen wollen. Davides Einschätzung.
-- Folie 5: "Meine Einordnung". Davides Einschätzung.
+## Ich-Aussagen und Erfahrungen
+- Folie 1: bis zu 20 Stunden Vorbereitung. Davides Erfahrung (seine Antwort vom 16.12.2026), keine Studie.
+- Folie 2: Kästchen millimetergenau ausgerichtet. Davides Erfahrung (seine Antwort im Dezember 2026).
+- Folie 3 bis 5: Davides Einschätzung (16.12.2026).
 
-## Captions (Entwurf)
+## Captions
 TikTok-Titel: Bis zu 20 Stunden Vorbereitung für EINE Stunde?
 
 TikTok lang:
-Bis zu 20 Stunden Vorbereitung für eine einzige Stunde: So habe ich Lehrproben erlebt, vor allem mit selbst erstelltem Material. Im Alltag ist das nicht machbar, und dort erwartet es auch niemand.
-Trotzdem finde ich die Lehrprobe relativ sinnvoll: Wer es einmal richtig gemacht hat, setzt später mit weniger Aufwand gute Stunden um. Im Alltag speckt man ab und pickt sich einzelne Elemente heraus.
-Ob der Aufwand in diesem Ausmaß sinnvoll ist, weiß ich selbst nicht. Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
-Die Stimme im Video ist mit KI erzeugt.
+Bis zu 20 Stunden Vorbereitung für eine einzige Stunde. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
+Im Alltag ist das nicht machbar, und dort erwartet es auch niemand. Trotzdem finde ich die Lehrprobe relativ sinnvoll: Die Prüfer sehen, was du kannst, wenn du die Zeit hättest. Und wer es einmal so gemacht hat, speckt später ab und pickt sich einzelne Elemente heraus.
+Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
+Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #lehrprobe #lehrertok #realschule #lehramt
 
 Instagram kurz:
-Bis zu 20 Stunden Vorbereitung für EINE Stunde. Realitätsfern, und trotzdem hat die Lehrprobe für mich ihren Sinn. Hat sie dir etwas gebracht, oder war der Aufwand zu groß?
-Die Stimme im Video ist mit KI erzeugt.
+Bis zu 20 Stunden für EINE Unterrichtsstunde. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
+Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
+Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #lehrprobe #lehrerleben #realschule #lehramt #lehrerin #lehrer #bildung
 
 ## Quellen (Foliennummern der ersten Fassung)
@@ -50,4 +49,3 @@ Die Stimme im Video ist mit KI erzeugt.
 
 Nicht erreichbar (robots/Fehler): landesrecht-bw.de Volltext der Sek I PO. Daher enthält das Skript keine Gewichtung und keine Anzahl von Prüfungsstunden, nur die belegte Aussage aus Quelle 2. Optional vor Veröffentlichung: Stand der Sek I PO und der Seminar-Präsentation auf Aktualität prüfen.
 Hinweis: Das Schlagwort "Lehramt Realschule" läuft im Vorbereitungsdienst über Sekundarstufe I (Sek I PO), nicht mehr über die alte Realschullehrerprüfungsordnung.
-
