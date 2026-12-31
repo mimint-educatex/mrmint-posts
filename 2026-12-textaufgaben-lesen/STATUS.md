@@ -1,48 +1,45 @@
 # STATUS: Textaufgaben sind oft Leseaufgaben
 
-Stand 31.12.2026, Fassung 2. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
 
-Dauer: 32.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Vorhandene Aufnahme der geklonten Stimme, keine neue erzeugt. Bauen mit `python3 umbau_film.py`. Die erste Fassung steht in der Git-Historie.
+Dauer: 25.4 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
-## Fassung 2: was geändert wurde
-- Einstieg mit echter Aufgabe statt These, "Rechnen klappt. Textaufgabe nicht. Warum?" ab dem ersten Bild.
-- Alte Folien 3, 4, 5 und 9 gestrichen (Theorie, Bildungsplan, Relativierung). Die falsche Zuordnung "Im Bildungsplan heißt es" ist damit weg, auch aus der Caption.
-- Drei nummerierte Tipps, überflüssige Zahl 11 wird durchgestrichen, Schild und Skizze neu gezeichnet.
-- Pausen gekürzt, Ton auf rund -14,5 LUFS, leise Soundeffekte.
+## Was neu ist
+- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat, Schlussfrage ohne Musik.
+- Eine einzige Aufgabe zieht sich durch: Lena, 24 Äpfel, 9 verschenkt. Die Rechnung gelingt, der Text nicht, dann drei Tipps an genau dieser Aufgabe.
 
 ## Offene Punkte
-- Die These ist bewusst zugespitzt. Neben dem Lesen spielt auch das Verständnis der Rechenoperation eine Rolle, das steht in der TikTok-Caption.
-- Die Skizzenstudie (Folie 5) konnte der Prüfer nicht selbst abrufen, Quelle siehe unten. Vor dem Posten am besten einmal nachlesen.
-- Nur mit neuer Stimme möglich: gesprochener Einstieg "24 minus 9 ist kein Problem, aber sobald Lena Äpfel verschenkt, geht nichts mehr."
+- Die Lena-Aufgabe ist ein erfundenes Rechenbeispiel, keine Szene aus Davides Unterricht.
 
-## Skript (ein Satz = eine Folie)
-1. Viele Textaufgaben sind eher Leseaufgaben als Rechenaufgaben. (Anfang "Lehrkräfte, mal zugespitzt:" weggeschnitten, "Mal zugespitzt" steht im Bild) (bisher Folie 1)
-2. Wer daran scheitert, bekommt schnell das Etikett: kann nicht rechnen. (bisher Folie 2)
-3. Eine Hilfe: erst die Frage finden und unterstreichen, dann die wichtigen Zahlen markieren. (bisher Folie 6)
-4. Eine verbreitete Empfehlung: die Aufgabe in eigenen Worten erzählen lassen, bevor gerechnet wird. (bisher Folie 7)
-5. Bei der Skizze zählt offenbar die Qualität: Die bloße Aufforderung zu zeichnen brachte in einer Studie noch keinen Vorteil. (bisher Folie 8)
-6. Was hilft bei dir, wenn eine Textaufgabe nur angestarrt wird? (bisher Folie 10)
+## Skript (ein Absatz = eine Folie)
+1. Vierundzwanzig minus neun? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr.
+2. Oft hakt es am Lesen, nicht am Rechnen.
+3. Erstens: Lass zuerst die Frage unterstreichen, dann die wichtigen Zahlen markieren.
+4. Zweitens: Die Aufgabe in eigenen Worten erzählen, bevor gerechnet wird.
+5. Drittens: Eine Skizze mit Maßen, nicht einfach drauflos malen.
+6. Was hilft in deiner Klasse?
 
-## Ich-Aussagen und Erfahrungen (von Davide zu bestätigen)
+## Ich-Aussagen und Erfahrungen
 - Keine Ich-Aussagen.
 
-## Captions (Entwurf)
-TikTok-Titel: Rechnen klappt, Textaufgabe nicht? Drei Tipps
+## Captions
+TikTok-Titel: 24 minus 9? Kein Problem. Aber mit Lena und Äpfeln geht nichts mehr
 
 TikTok lang:
-24 minus 9 klappt. Aber sobald Lena Äpfel verschenkt, geht nichts mehr. Mal zugespitzt: Viele Textaufgaben sind eher Leseaufgaben als Rechenaufgaben. Natürlich spielt auch das Verständnis der Rechenoperation eine Rolle.
-Drei Ideen zum Ausprobieren:
-1. Erst die Frage finden und unterstreichen, dann die wichtigen Zahlen markieren.
-2. Die Aufgabe in eigenen Worten erzählen lassen, bevor gerechnet wird.
-3. Auf die Qualität der Skizze achten. In einer Studie an Realschulen (Klassen 9 und 10) brachte die bloße Aufforderung zu zeichnen noch keinen Vorteil.
-Wie stark jeder Trick einzeln wirkt, ist teils noch offen. Was hilft bei dir, wenn eine Textaufgabe nur angestarrt wird?
-Die Stimme im Video ist mit KI erzeugt.
-#Textaufgaben #Mathelehrer #lehrertok #Mathematikunterricht #Referendariat
+24 minus 9? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr. Oft hakt es am Lesen, nicht am Rechnen.
+Drei Dinge, die helfen können:
+1. Zuerst die Frage unterstreichen, dann erst die wichtigen Zahlen markieren. So ist klar, wonach gesucht wird.
+2. Die Aufgabe in eigenen Worten erzählen, bevor gerechnet wird. Wer sie erzählen kann, hat sie verstanden.
+3. Eine Skizze mit Maßen: ein Balken für 24, ein Stück davon für 9, der Rest ist gesucht. Schön malen hilft beim Rechnen nicht.
+Was hilft in deiner Klasse?
+Stimme und Musik im Video sind mit KI erzeugt.
+#lehrertok #mathe #textaufgaben #matheunterricht #realschule
 
 Instagram kurz:
-Rechnen klappt, Textaufgabe nicht? Drei Ideen: Frage zuerst unterstreichen, in eigenen Worten erzählen, gute Skizze zeichnen. Was hilft bei dir, wenn eine Textaufgabe nur angestarrt wird?
-Die Stimme im Video ist mit KI erzeugt.
-#Textaufgaben #Mathematik #Lehrerinstagram #Realschule #Unterrichtsideen #Mathelehrer #Referendariat #Sprachbildung
+24 minus 9? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr. Oft hakt es am Lesen, nicht am Rechnen.
+Was hilft in deiner Klasse?
+Stimme und Musik im Video sind mit KI erzeugt.
+#matheunterricht #textaufgaben #mathe #realschule #lehrerleben #referendariat #lehrer #unterricht
 
 ## Quellen (Foliennummern der ersten Fassung)
 1. Prediger (2019), Überblick "Welche Forschung kann Sprachbildung im Fachunterricht empirisch..." https://wwwold.mathematik.tu-dortmund.de/~prediger/veroeff/19-SpraFaJena-Prediger-MuM-Ueberblick-Webversion.pdf (bundesweit/Forschung). Belegt: Einfluss der Sprachkompetenz auf die Mathematikleistung wiederholt nachgewiesen (Stanat 2006; Haag u. a. 2015) [Folie 3, nur dieser Teil]. Der Vergleich "Sprachkompetenz hängt enger mit der Mathematikleistung zusammen als reine Lesekompetenz" stammt aus Prediger u. a. 2015 und Ufer u. a. 2013 (zitiert bei Prediger 2019, S. 2), korrelativer Zusammenhang, daher "Studien deuten darauf hin" [Folie 3]. Die Teilaussage zu Migrationshintergrund und sozioökonomischem Status wird nicht verwendet, da nicht eigens geprüft. Lesehürden können die Lösungshäufigkeit aller Lernenden senken, benachteiligen Sprachschwache aber in keinem Item besonders (MuM-ZP, Prediger u. a. 2015, S. 6) [Folie 4]. Befunde teils nicht eindeutig (Haag u. a. 2015 "wenig prägnant"), daher vorsichtige Formulierung.
@@ -53,4 +50,3 @@ Die Stimme im Video ist mit KI erzeugt.
 6. Rellensmann, Schukajlow, Blomberg und Leopold (2018), Skizzen bei Modellierungsaufgaben (116 Schüler Klasse 9/10 an drei Realschulen, randomisiert, Pythagoras-Aufgaben). https://eldorado.tu-dortmund.de/server/api/core/bitstreams/baa8df1d-9cf9-452d-a812-57100f66f7bc/content (bundesweit, Studie an Realschulen). Belegt: kein direkter Effekt der Aufforderung zum Zeichnen auf die Leistung, aber indirekter Effekt über die Skizzenqualität (Mediation, ca. 15 % erklärte Varianz) [Folie 8]. Deshalb "offenbar" und "in einer Studie" im Skript.
 Zahlen im Skript: keine. (Die Zahlen aus den Quellen, z. B. 116 Schüler, wurden bewusst nicht gesprochen; falls nachträglich gewünscht, Quelle 6.)
 Nicht verwendet, da nicht prüfbar: IQB-Bildungstrend-Zahlen (Zielseite blockiert bzw. Foliensatz ohne passende Zahl).
-

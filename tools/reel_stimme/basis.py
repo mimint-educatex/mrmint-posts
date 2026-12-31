@@ -147,6 +147,9 @@ def dreh(L, x, y, s, size, col, ang=0.0, p=1.0):
     if p <= 0.02: return
     f = HEAD(size); w = int(f.getlength(s)) + 40; M = Image.new("RGBA", (w, size * 2), (0, 0, 0, 0)); ImageDraw.Draw(M).text((w // 2, size), s, font=f, fill=tuple(col) + (int(255 * min(p, 1)),), anchor="mm")
     M = M.rotate(-ang, Image.BICUBIC, expand=True); im = Image.fromarray(L); im.paste(M, (int(x) - M.width // 2, int(y) - M.height // 2), M); L[:] = np.array(im)
+def fest(L):
+    """Schrift jetzt schon setzen, damit das Folgende davor liegt"""
+    L[:] = text(L, TXT); TXT.clear()
 def tafel(L, s, size=84):
     rrect(L, 50, 160, 1030, 312, 18, fill=HOLZ, line=INK, th=5); rrect(L, 68, 178, 1012, 294, 8, fill=DG)
     while HEAD(size).getlength(s) > 890: size -= 2
@@ -158,6 +161,11 @@ def titel(z1, z2, z3, g=(104, 92, 104), y=(205, 312, 430), gold=3):
 def gesicht(L, cx, cy, s, col, art="froh", blick=0):
     """art: froh, neutral, muede, sorge, oh"""
     cx, cy, s = int(cx), int(cy), int(s); person(L, cx, cy, s, col); r = int(s * 0.45); hy = cy - int(s * 0.9)
+    if art != "muede" and (_z.TA + cx * 0.013) % 2.3 < 0.13:  # Blinzeln haelt ruhige Bilder lebendig
+        for sg in (-1, 1): ex = cx + sg * int(r * 0.38) + int(blick * r * 0.2) * (art != "froh"); cv2.line(L, (ex - int(r * 0.14), hy - int(r * 0.06)), (ex + int(r * 0.14), hy - int(r * 0.06)), INK, max(int(r * 0.08), 3), AA)
+        if art == "froh": cv2.ellipse(L, (cx, hy + int(r * 0.2)), (int(r * 0.42), int(r * 0.3)), 0, 20, 160, INK, max(int(r * 0.08), 3), AA)
+        else: cv2.line(L, (cx - int(r * 0.25), hy + int(r * 0.42)), (cx + int(r * 0.25), hy + int(r * 0.42)), INK, max(int(r * 0.08), 3), AA)
+        return
     if art in ("froh", "muede"): face(L, cx, hy, r, art == "muede"); return
     for sg in (-1, 1):
         ex = cx + sg * int(r * 0.38) + int(blick * r * 0.2); cv2.circle(L, (ex, hy - int(r * 0.08)), max(int(r * 0.11), 2), INK, -1, AA)
