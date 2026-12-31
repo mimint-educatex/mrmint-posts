@@ -560,3 +560,15 @@ Quellen: Drive (Einzel-PDFs aus Ordnern, per Seitenansicht geprüft). eduki nich
 | 31.12. 19:49 | metallfeile_d_aufgabe.jpg | Metallfeile: Arbeitsblatt Technik Feilen Hieb und Raspel unterscheiden mit Lösung | 2489093 | Technik eigen | D | Ordner _2489093 = Katalog (2,99€), PDF 3 Seiten, 4 Aufgaben, Lösung S. 3, 2. Pin, Layout D |
 
 Board-Verteilung: 5 eigene, 5 eduki. Queue reicht bis Do 31.12. 19:49. Nächster Lauf füllt ab Fr 01.01. auf. Kontrolle nach dem Einplanen: 10 geplant, alle Uhrzeiten verschieden und neu gegenüber den letzten 14 Tagen.
+
+## Lager Rätsel-Pins (31.12.2026, Bilder fertig, vom Prüf-Agenten freigegeben, noch NICHT eingeplant)
+Ordner pinterest/2027-01-raetsel-vorlagen/out/. Nicht vor dem genannten Datum einplanen (14-Tage-Regel). Texte beim Einplanen nach den Textregeln schreiben. Nach dem Einplanen hier ERLEDIGT eintragen.
+
+| Frühestens | Bild | Suchbegriff für den Titel | URL-ID | Layout, Farbe | Prüfung |
+|---|---|---|---|---|---|
+| 10.01.2027 | J_lupe.jpg | Schaltzeichen | 2105053 | J violett | Ordner _2105053, PDF 5 Seiten, 17 Bauteile gezählt |
+| 13.01.2027 | G_geteilt.jpg | Sonnenfinsternis und Mondfinsternis | 1764819 | G nacht | Ordner _1764819, PDF 2 Seiten, 3 Fragen + Bildzuordnung, Lösung S. 2 |
+| 13.01.2027 | I_stimmts.jpg | Stromkreis und Kurzschluss | 2105056 | I petrol | Ordner _2105056, PDF 3 Seiten, Lösung S. 3 |
+| 13.01.2027 | H_grossmotiv.jpg | Eiercode | 1761341 | H koralle | Ordner _1761341, PDF 4 Seiten, 0-DE-09 = Bayern |
+
+GESPERRT bis Davide die Korrektur meldet (Fehler im Material): 1786395 Trapez (Schenkel 4 cm bei Höhe 4 cm unmöglich), 1766351 Rechteck und Quadrat (4 mal 6 = 26, U = 45 ergibt nicht 9), 1773644 Dreieck (Maße der Skizze, Umfang 7 + 5 + 9), Paket 1824008 (enthält diese Blätter).
