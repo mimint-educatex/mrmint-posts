@@ -1,4 +1,4 @@
-# STATUS: Lehrwerk statt alles selbst erstellen,
+# STATUS: Lehrwerk statt alles selbst erstellen
 
 Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
 

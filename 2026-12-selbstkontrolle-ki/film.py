@@ -13,7 +13,7 @@ def f1(L):
         gesicht(L, x, 1012 - (int(20 * abs(math.sin(ta * 8 + k))) if ta > ta2 - 0.1 else 0), 118, KI[k], "neutral" if ta < tl else "oh" if ta < ta2 else "froh", -1)
     tisch(L, 420, 1050, 1078)
     for k, x in enumerate((950, 735, 520)):
-        for art, t0 in ((0, tg + 0.12 * k), (1, tl - 0.55 + 0.16 * k)):
+        for art, t0 in ((0, tg + 0.12 * k), (1, 0.12 + 0.4 * k)):
             q = min(max((ta - t0) / 0.42, 0), 1); e = q * q * (3 - 2 * q); zx = x + (44 if art else -44); px = lerp(330 + (30 if art else 0), zx, e); py = lerp(640 + (0 if art else 18), 1046, e) - 150 * math.sin(math.pi * e); g = lerp(0.84, 0.36, e)
             if q <= 0 and k < 2: continue
             if art: loes(L, px, py, 230 * g, 290 * g, 7 * (1 - e) + 4 + 4 * math.sin(ta * 4) * (1 - e), max(int(58 * g), 18))
@@ -24,7 +24,7 @@ def f2(L):
     for k, (s, g, r) in enumerate((("7 · 8 = 56", 1, "56"), ("6 · 9 = 54", 1, "54"), ("8 · 9 = 74", 0, "72"))):
         y = 500 + k * 115; lab(110, y, s, 62, INK, 1, PAPER, an="lm"); lab(825, y, r, 66, INK, 1, GOLD); p = an(0.1 + 0.3 * k, 0.2)
         if p > 0.02: (check(L, 545, y, 58, MINT, 13, p) if g else cross(L, 545, y, 24, p, 12, RED))
-    x = lerp(800, 610, 0.5 + 0.5 * math.cos(ta * 6)); gesicht(L, 540, 1045, 130, KI[0], "froh", math.sin(ta * 6)); stift(L, int(655 + 20 * math.sin(ta * 9)), 1020, -50, 130); 
+    x = lerp(800, 610, 0.5 + 0.5 * math.cos(ta * 6)); gesicht(L, 540, 1045, 130, KI[0], "froh", math.sin(ta * 6)); kk = min(max((ta - 0.1) / 0.3, 0), 2.99); stift(L, int(572 + 10 * math.sin(ta * 20)), int(515 + 115 * (int(kk) + ease((kk % 1 - 0.6) / 0.4) if kk < 2 else 2)), 50, 170); 
     return L
 def f3(L):
     ta = zeit(); td, tu, tg, tr_ = T(3, "Deshalb"), T(3, "Umgang"), T(3, "geübt"), T(3, "Ritual"); w = ease((ta - td + 0.1) / 0.3)
@@ -36,7 +36,7 @@ def f3(L):
         n = min(max((ta - 0.2) / 1.4, 0), 1); cv2.line(L, (250 + o, 1052), (int(250 + 150 * n) + o, 1046), INK, 7, AA); stift(L, int(255 + 150 * n) + o, 1046, -60, 170)
         p = an(T(3, "abschreiben") - 0.1, 0.25)
         for k in range(3):
-            q = (ta * 1.3 + k / 3) % 1; lab(int(lerp(760, 400, q)) + o, int(lerp(800, 1000, q) - 230 * math.sin(math.pi * q)), ("56", "54", "72")[k], 60, GOLDD, p * math.sin(math.pi * q), WAND)
+            q = (ta * 1.3 + k / 3) % 1; lab(int(lerp(760, 400, q)) + o, int(lerp(700, 1000, q) - 260 * math.sin(math.pi * q)), ("56", "54", "72")[k], 60, GOLDD, (0 if 330 < lerp(760, 400, q) < 640 and lerp(700, 1000, q) - 260 * math.sin(math.pi * q) > 640 else 1) * p * math.sin(math.pi * q), WAND)
         if o > -500: sprech(L, 90 + o, 360, 700 + o, 540, 430 + o, ["Schnell abmalen ..."], 58, p, WHITE, KI[0])
     if w > 0:
         o = int(1100 * (1 - w)); cx, cy = 540 + o, 620; S = ("Rechnen", "Vergleichen", "Verbessern"); akt = int(max(ta - tu, 0) / 0.42) % 3 if ta > tu else 0
@@ -73,7 +73,7 @@ def f5(L):
         c = GOLD if j == k else BODEND; rrect(L, x - 180, 830, x + 180, 960, 40, fill=c, line=GOLD, th=8); lab(x, 897, s, 88, DG if j == k else WHITE, 1, c)
     gesicht(L, 540, 1050 - int(6 * abs(math.sin(ta * 5))), 118, MINT, "froh", -1 if k == 0 else 1)
     return L
-F = film({1: f1, 2: f2, 3: f3, 4: f4, 5: f5}, ["SELBSTKONTROLLE", "SO GEHT ES", "DER HAKEN", "EHRLICH", "UND DU?"],
+F = film({1: f1, 2: f2, 3: f3, 4: f4, 5: f5}, ["SELBSTKONTROLLE", "SO GEHT ES", "MIT ÜBUNG", "EHRLICH", "UND DU?"],
     {1: [4, 2, 2, 2], 2: [2, 2], 3: [2, 2, 3, 3, 2, 3, 3], 4: [2, 3, 3], 5: [4, 3]}, cover=1.75,
     sfx=[(1, T(1, "Gleich"), "whip", 0.2), (3, T(3, "Deshalb") - 0.1, "whoosh", 0.2), (4, T(4, "nicht"), "switch", 0.22)])
 if __name__ == "__main__": los(F)

@@ -13,7 +13,7 @@ def schneide(m, teile, ordner="audio_neu", quelle="audio/am_stueck.mp3", gross=(
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", quelle, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout, np.int16).astype(float)
     rms = lambda t: np.sqrt((x[int(t * 16000):int((t + .02) * 16000)] ** 2).mean())
     def grenze(a, b):  # leiseste Stelle zwischen Wort a und b
-        ts = np.arange(W[a][2] - 0.12, W[b][1] + 0.06, .005); v = [rms(t) for t in ts]; k = int(np.argmin(v)); return float(ts[k] + .01), int(v[k])
+        ts = np.arange(W[a][2] - 0.03, W[b][1] + 0.06, .005); v = [rms(t) for t in ts]; k = int(np.argmin(v)); return float(ts[k] + .01), int(v[k])
     p = 0; out = {}
     for i, n in teile:
         while any(a == p for a, _ in weg): p = [b for a, b in weg if a == p][0]

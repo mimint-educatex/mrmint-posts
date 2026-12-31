@@ -20,13 +20,13 @@ Dauer: 17.4 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `pytho
 5. Würdest du deiner Klasse die Lösungen geben?
 
 ## Ich-Aussagen und Erfahrungen
-- Alle Aussagen stammen aus Davides Antwort vom 16.12.2026 (Lösungen mitgeben, muss geübt und ritualisiert werden, geht nicht mit jeder Klasse).
+- Alle Aussagen stammen aus Davides Antwort vom 16.12.2026 (Lösungen bei Arbeitsblättern und Buchaufgaben mitgeben, fast immer Selbstkontrolle statt eigener Lösungssicherung, muss geübt und ritualisiert werden, geht nicht mit jeder Klasse).
 
 ## Captions
 TikTok-Titel: Ich gebe meinen Schülern die Lösungen. Gleich mit dem Arbeitsblatt
 
 TikTok lang:
-Ich gebe meinen Schülern die Lösungen, gleich mit dem Arbeitsblatt. Auch bei Aufgaben aus dem Buch. Sie kontrollieren sich dann selbst, und wir müssen nicht jede Aufgabe gemeinsam durchgehen.
+Ich gebe meinen Schülern die Lösungen, gleich mit dem Arbeitsblatt. Auch bei Aufgaben aus dem Buch. Sie kontrollieren sich dann selbst. Das ersetzt bei mir fast immer die eigene Lösungssicherung.
 Klar, abschreiben geht auch. Deshalb muss der Umgang mit den Lösungen geübt werden, bis er zum Ritual wird. Und ehrlich: Es klappt nicht mit jeder Klasse.
 Würdest du deiner Klasse die Lösungen geben?
 Stimme und Musik im Video sind mit KI erzeugt.
