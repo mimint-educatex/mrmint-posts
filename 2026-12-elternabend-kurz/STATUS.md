@@ -1,48 +1,49 @@
 # STATUS: Elternabend kurz halten
 
-Stand 31.12.2026, Fassung 2. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 3. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
 
-Dauer: 32.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Vorhandene Aufnahme der geklonten Stimme, keine neue erzeugt. Bauen mit `python3 umbau_film.py`. Die erste Fassung steht in der Git-Historie.
+Dauer: 27.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Geklonte Stimme (ElevenLabs), Folien 2 bis 4 am 31.12.2026 neu erzeugt (121 Credits), der Rest aus der ersten Aufnahme. Bauen mit `python3 umbau_film.py`. Die früheren Fassungen stehen in der Git-Historie.
 
-## Fassung 2: was geändert wurde
-- Einstieg: "2 Stunden Elternabend? Dieser Satz hilft." ab dem ersten Bild, die Uhr wird nach gut einer Sekunde durchgestrichen.
-- Der Satz zum Nachsprechen steht auf Folie 5 als Text, abgeleitet aus dem Gesprochenen.
-- Alte Folien 2, 5, 7 und 9 gestrichen. Neue Reihenfolge: erst das Problem (Gespräche danach), dann die Regel, dann der Satz.
-- Neue Zeichnung für die Regel statt grober Landkarte. Pausen gekürzt, Ton auf rund -14,5 LUFS, drei leise Soundeffekte.
+## Fassung 3: was geändert wurde
+- Das Video sagt jetzt, wie der Elternabend kurz wird: vier Tipps, die ersten drei aus Davides Antwort vom 31.12.2026, neu eingesprochen.
+- Titel ab dem ersten Bild: "2 Stunden Elternabend? So geht's kürzer."
+- Gegenüber Fassung 2 raus: müde Eltern, Gespräche danach, Regel des Kultusministeriums. Die Gespräche danach stehen in der Caption.
+- Ton auf rund -14,5 LUFS, vier leise Soundeffekte.
 
 ## Offene Punkte
-- Größte Lücke: Wie Davide seinen Elternabend konkret kurz hält (Ablauf, Dauer, Material) fehlt. Dafür braucht es seine Angaben und eine neue Aufnahme.
 - In Baden-Württemberg hat laut § 56 SchulG der Klassenelternvertreter den Vorsitz der Klassenpflegschaft. "Dein Elternabend" kann deshalb Kommentare auslösen. Die Caption stellt es richtig.
-- Die Regel zu Einzelfällen stützt sich auf die Broschüre des Kultusministeriums (Quelle unten), der Prüfer konnte sie nicht selbst abrufen.
-- Die Regel auf Folie 4 dauert gut 8 Sekunden. Kürzer geht nur mit neuer Stimme.
+- Die drei neuen Sätze einmal anhören, sie wurden nur gemessen.
 - Guter Zeitpunkt zum Posten: kurz vor den Elternabenden im zweiten Halbjahr.
 
 ## Skript (ein Satz = eine Folie)
 1. Dein Elternabend muss keine zwei Stunden dauern. (bisher Folie 1)
-2. Alle kommen müde vom Tag, und keiner hat Lust auf zwei Stunden. (bisher Folie 3)
-3. Nach dem Elternabend wollen oft Eltern noch kurz persönlich sprechen, bei mir kam so eine halbe bis eine Stunde dazu. (bisher Folie 6)
-4. In Baden-Württemberg ist die Klassenpflegschaft für die Themen der ganzen Klasse da, Einzelfälle gehören laut Kultusministerium grundsätzlich nicht dorthin. (bisher Folie 4)
+2. Ich plane ihn von Anfang an kurz: Was ist wirklich relevant, und was ist nur zur Info? (neu, audio_f/s11.mp3)
+3. Die wichtigen Punkte formuliere ich kurz und knapp. (neu, audio_f/s12.mp3)
+4. Alles Weitere bekommen die Eltern danach per Elternbrief oder als Folien, mitschreiben muss also niemand. (neu, audio_f/s13.mp3)
 5. Du kannst mit gutem Gewissen sagen, dass der Abend nicht für Einzelgespräche gedacht ist, und einen Termin vereinbaren lassen. (bisher Folie 8)
 6. Wie lange dauert dein Elternabend? (bisher Folie 10)
 
 ## Ich-Aussagen und Erfahrungen (von Davide zu bestätigen)
-- Folie 2: Alle kommen müde, keiner hat Lust auf zwei Stunden. Davides Erfahrung.
-- Folie 3: "bei mir kam so eine halbe bis eine Stunde dazu". Ich-Aussage.
-- Folie 5: Der Satz im Bild ist eine Zusammenfassung des Gesprochenen. Bitte prüfen, ob die Formulierung für Davide passt.
+- Folien 2 bis 4: von Davide am 31.12.2026 so beschrieben, Skript von ihm freigegeben.
+- Folie 5: Der Satz im Bild ist eine Zusammenfassung des Gesprochenen, sinngemäß von Davide.
+- Caption: "eine halbe bis eine Stunde dazu" ist Davides Erfahrung.
 
 ## Captions (Entwurf)
-TikTok-Titel: 2 Stunden Elternabend? Dieser Satz hilft.
+TikTok-Titel: 2 Stunden Elternabend? So geht's kürzer.
 
 TikTok lang:
-Dein Elternabend muss keine zwei Stunden dauern. Alle kommen müde vom Tag. Und danach wollen oft noch Eltern kurz persönlich sprechen, bei mir kam so eine halbe bis eine Stunde dazu.
-Ein Satz dafür: "Der Abend ist nicht für Einzelgespräche. Wir machen einen Termin." In Baden-Württemberg ist die Klassenpflegschaft laut Kultusministerium für die Themen der ganzen Klasse da, Einzelfälle gehören grundsätzlich nicht dorthin. Den Vorsitz hat dort übrigens die Elternvertretung, ihr plant den Abend also am besten gemeinsam.
-Die kurzen Gespräche danach bringen auch Austausch.
+Dein Elternabend muss keine zwei Stunden dauern. So geht's kürzer:
+1. Schon beim Planen aussortieren: Was ist wirklich relevant, und was ist nur zur Info?
+2. Die wichtigen Punkte kurz und knapp formulieren.
+3. Alles Weitere bekommen die Eltern danach per Elternbrief oder als Folien. Das sage ich auch dazu, dann muss niemand mitschreiben.
+4. Einzelgespräche bekommen einen eigenen Termin. Bei mir kam danach sonst so eine halbe bis eine Stunde dazu.
+Übrigens: In Baden-Württemberg hat die Elternvertretung den Vorsitz der Klassenpflegschaft, am besten plant ihr den Abend also gemeinsam.
 Wie lange dauert dein Elternabend?
 Die Stimme im Video ist mit KI erzeugt.
 #Elternabend #lehrertok #Klassenleitung #Referendariat #Schulalltag
 
 Instagram kurz:
-2 Stunden Elternabend? Muss nicht sein. Einzelgespräche bekommen einen eigenen Termin. Wie lange dauert dein Elternabend?
+2 Stunden Elternabend? Muss nicht sein. Vorher aussortieren, kurz formulieren, den Rest per Elternbrief oder Folien nachreichen. Wie lange dauert dein Elternabend?
 Die Stimme im Video ist mit KI erzeugt.
 #Elternabend #Lehrer #Klassenleitung #Lehrerleben #Schulalltag #Realschule #Referendariat #MrMint
 
