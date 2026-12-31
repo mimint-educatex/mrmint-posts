@@ -31,8 +31,10 @@ def o3(L):  # neuer Einstieg, dunkel
     rrect(L, 70, base, 1010, base + 46, 10, fill=MINT); cv2.rectangle(L, (130, base + 46), (168, 1140), MINT, -1); cv2.rectangle(L, (912, base + 46), (950, 1140), MINT, -1)
     return L
 def o4(L):
-    if A.TA < T(4, "erwartet"): fperson(L, 540, 960, 125, MINT)
-    s4(L); kopf("Alltag", "Im Alltag? Geht nicht.", 88, 240); return L
+    s4(L); te = T(4, "erwartet"); L[735:1130] = 255
+    fperson(L, 540, 960, 125, MINT, "relaxed" if A.TA > te else None)
+    if A.TA > te: sparks(L, 540, 847, 78, GOLD, 8, pop(te, 0.3), rot=0.3)
+    kopf("Alltag", "Im Alltag? Geht nicht.", 88, 240); return L
 def o1(L):
     r = s1(L); tt = T(1, "Trotzdem")
     if A.TA < tt: swap("Lehrprobe", "Realitätsfern", 112)

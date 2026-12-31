@@ -10,6 +10,8 @@ class Film:
         """order: alte Foliennummern; cuts: {folie: (start, ende)} in Rohzeit; sfx: (folie, rohzeit, name, lautstaerke)"""
         self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
         self.scenes = dict(anim.SCENES); self.scenes.update(scenes or {})
+        if hasattr(anim, "pop"):  # was bei 0 einblenden wuerde, ist im ersten Bild schon da
+            alt = anim.pop; anim.pop = lambda t0, d=0.35: 1.0 if t0 <= 0.1 else alt(t0, d)
         self.seg = []; t = 0
         for n, i in enumerate(order):
             ws = anim.WORDS[i]; s, e = (cuts or {}).get(i, (0.0, ws[-1][2]))
@@ -108,6 +110,10 @@ class Film:
         af = f"volume={db}dB,alimiter=limit=0.8:level=false"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", "/tmp/_mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{self.total:.3f}", "-movflags", "+faststart", out], check=True)
         print(out, round(self.total, 1), "s, Lautheit", lufs(af), "LUFS, Verstaerkung", round(db, 1), "dB")
+def kopf(A, alt, neu, size, y, col, bg=(255, 255, 255)):
+    """Ueberschrift ab dem ersten Bild: alten Text entfernen, neuen setzen"""
+    A.TXT[:] = [x for x in A.TXT if x[2] != alt]
+    if neu: A.TXT.append((540, y, neu, A.HEAD(size), col, "mm"))
 def main(film):
     m = sys.argv[1] if len(sys.argv) > 1 else "alles"
     if m == "stills": film.stills(sys.argv[2])
