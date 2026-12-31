@@ -11,3 +11,8 @@ Prüfe: Passen Sprechweise (Skript und Satzzeichen, STATUS.md), Musik, Bewegung 
 Noten 1 bis 10 (6 = solide, 7 = gut, 8 = sehr gut) für Hook, Inhalt, Optik, Tempo, Ton (nur Messwerte), Viralpotenzial. Sei ehrlich, keine Gefälligkeitsnoten. Zu jeder Note unter 6: genau welche Änderung sie auf 6 bringt, und ob das ohne neue Stimme geht.
 Entscheide GO oder KEIN GO. KEIN GO bei echten Fehlern, die ein Zuschauer merkt, oder wenn eine Note unter 6 liegt und mit Bild, Text, Schnitt oder neuer Aufnahme machbar steigen kann.
 Bericht (max. 350 Wörter) in den Scratch-Ordner. Antworte mit: GO oder KEIN GO, Noten, Muss-Punkte mit Zeitstempel und Lösung, Kann-Punkte.
+
+## INHALT ZUERST (wichtigster Teil)
+Du bekommst dazu Davides Aussagen im Wortlaut und die Liste der gestrichenen Sätze. Fehlen sie, frag danach. Dann beantworte:
+1. Was will der Zuschauer nach diesem Titel wissen, und bekommt er es, samt WARUM und Nutzen? 2. Fehlt etwas Wichtiges, das gestrichen wurde? 3. Ist eine Nebensache zur Hauptsache geworden? 4. Unterstützen Bilder und Titelbild die Hauptaussage? 5. Sind beide Captions richtig gewichtet? 6. Wird Davide etwas in den Mund gelegt?
+Bei einem echten Mangel: KEIN GO, auch wenn Bild und Ton gut sind.

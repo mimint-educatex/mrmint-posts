@@ -26,6 +26,13 @@ Ergänzt `mrmint-instagram-post` (Repo-Setup, Buffer, Captions, Story, Posting-R
 
 ## 2. Inhalt und Skript
 
+ZUERST DER INHALT (Davide hat am 31.12.2026 zwei Videos verworfen, weil beim Kürzen ungefragt das Wichtigste weggefallen war):
+- Vor dem Schreiben zwei Sätze notieren: Was will der Zuschauer nach diesem Titel wissen? WARUM ist das so, was hat er davon? Beide Antworten müssen im Video stehen und dürfen nie gekürzt werden. "So mache ich es" ohne Nutzen ist kein Inhalt.
+- Alle Aussagen von Davide zum Thema auflisten und nach Wichtigkeit ordnen. Eine Nebensache darf nicht zur Hauptsache werden, nur weil sie ein schönes Bild gibt (Kästchen am Arbeitsblatt statt Ziel, Aufbau und Methoden).
+- Was gestrichen wird, in STATUS.md unter "Gestrichen" mit Grund notieren und Davide beim Zeigen des Skripts in einem Satz nennen. Nie still weglassen.
+- Vorteile vor Einschränkungen: erst Problem, dann Nutzen, dann der Haken.
+- Auch Bilder, Titelbild und beide Captions müssen die Hauptaussage tragen.
+
 - 17 bis 28 Sekunden, EIN Thema, 4 bis 6 Folien, eine Folie = ein Satz. Zweites Thema wird ein eigenes Video.
 - Aufbau: Hook, erster Nutzen spätestens auf Folie 2, Einschränkung ehrlich nennen, Schlussfrage.
 - Hook: Zahl, Widerspruch oder Szene, die Lehrkräfte sofort kennen ("Bis zu zwanzig Stunden Vorbereitung, für EINE Unterrichtsstunde", "Ich gebe meinen Schülern die Lösungen"). Das große Thema muss vorkommen. Vorgegebene Hooks wörtlich.
@@ -79,7 +86,7 @@ Häufige Fehler, die die Prüfer gefunden haben:
 
 1. `python3 film.py stills x.png`, Kontaktbogen ansehen, dazu mit `bilder()` die Übergänge und Zwischenzeiten. Erst dann `python3 film.py`. Höchstens zwei Renderings gleichzeitig.
 2. STATUS.md: Stand, Dauer, Skript, Herkunft der Aussagen mit Datum, offene Punkte, Captions, Quellen.
-3. PFLICHT: Über JEDES Video läuft ein eigener Prüfagent, der den Bau nicht kennt. Auftrag: `tools/reel_stimme/PRUEFAUFTRAG.md` plus Ordner und Runde. Er sieht Bilder im Halbsekundentakt an, misst den Ton und prüft, ob Stimmung, Musik und Figuren zum Thema passen, und vergibt Noten für Hook, Inhalt, Optik, Tempo, Ton, Viralpotenzial.
+3. PFLICHT, zwei Stufen. Vor der Aufnahme prüft ein Agent das SKRIPT gegen Davides Aussagen und die Liste der gestrichenen Sätze (das spart Credits). Danach läuft über JEDES Video ein eigener Prüfagent, der den Bau nicht kennt. Auftrag: `tools/reel_stimme/PRUEFAUFTRAG.md` plus Ordner, Runde, Davides Aussagen im Wortlaut und die gestrichenen Sätze. Ohne diese beiden Listen kann er den Inhalt nicht beurteilen. Er sieht Bilder im Halbsekundentakt an, misst den Ton und prüft, ob Stimmung, Musik und Figuren zum Thema passen, und vergibt Noten für Hook, Inhalt, Optik, Tempo, Ton, Viralpotenzial.
 4. Muss-Punkte beheben, sinnvolle Kann-Punkte gleich mit, neu rendern, DENSELBEN Agenten erneut prüfen lassen. Wiederholen, bis GO kommt und möglichst jede Note mindestens 6 von 10 ist. Bleibt eine Note darunter, Davide den Grund nennen statt die Note zu schönen.
 5. Agent-Aussagen über Sachen, die er nicht wissen kann (Bestätigung durch Davide), selbst prüfen. Niemand kann den Ton hören: ehrlich sagen und Davide um sein Ohr bitten.
 6. Commit, `git pull --rebase`, Push. Video per SendUserFile schicken. `stumm.mp4` und `musik_beat.mp3` nicht einchecken.
@@ -104,4 +111,5 @@ Häufige Fehler, die die Prüfer gefunden haben:
 - Stimme nicht einschläfernd und ohne künstliches Tempo, aber passend zum Thema: Bei einem ernsten Thema passt keine aufgeregte Stimme.
 - Musik passend zum Informativen, keine Fahrstuhlmusik.
 - Animationen abwechslungsreich und passend zur Aussage, nicht KI-artig wiederholt. Smileys statt Herzen, schlichte Figuren.
+- Lösungen-Video: Vorteile gegenüber dem Plenum fehlten, "Sinn komplett verfehlt". Lehrprobe-Video: nur Arbeitsblätter und Perfektionismus, "das Unwichtigste".
 - Reflektiert statt schwarz oder weiß.

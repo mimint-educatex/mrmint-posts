@@ -72,12 +72,13 @@ def f3(L):
     aufgabe(L, x, y, 78, lh, PAPER, (z1, z2), fr)
     # Stift zeigt, was gerade passiert
     fx = x + f.getlength(AUFG[2]) * fr; a = x + f.getlength("Lena hat ")
-    P = [(-0.5, 640, 880), (tf - 0.35, 560, 850), (tf, x, y + 2 * lh + 55), (tu + 0.6, x + f.getlength(AUFG[2]), y + 2 * lh + 55), (tw - 0.02, a, y + 20), (tw + 0.35, a + 110, y + 20), (tz + 0.12, x, y + lh + 20), (tz + 0.5, x + 56, y + lh + 20), (tm + 0.6, 1250, 700)]
+    P = [(-0.5, 640, 880), (tf - 0.4, 500, 800), (tf - 0.15, 160, 770), (tf, x, y + 2 * lh + 55), (tu + 0.6, x + f.getlength(AUFG[2]), y + 2 * lh + 55), (tw - 0.02, a, y + 20), (tw + 0.35, a + 110, y + 20), (tz + 0.12, x, y + lh + 20), (tz + 0.5, x + 56, y + lh + 20), (tm + 0.6, 1250, 700)]
     px, py = P[-1][1:]
     for p, q in zip(P, P[1:]):
         if p[0] <= ta < q[0]: u = ease((ta - p[0]) / (q[0] - p[0])) if q[0] != tu + 0.6 else (ta - p[0]) / (q[0] - p[0]); px, py = lerp(p[1], q[1], u), lerp(p[2], q[2], u); break
-    fest(L); m = an(tw - 0.2, 0.2); stift(L, int(px), int(py), 48, 135, GOLD if m > 0.5 else MINT)
+    fest(L); m = an(tw - 0.2, 0.2)
     gesicht(L, 300, 1030, 150, KIND, "neutral" if ta < tu else "froh", 1)
+    stift(L, int(px), int(py), 48, 135, GOLD if m > 0.5 else MINT)
     p1, p2 = an(tu + 0.55, 0.25), an(tz - 0.05, 0.25); jg = ta > T(3, "gesucht") - 0.1
     if p1 > 0.02: pille(L, 470, 868, 1010, 962, "Was ist gesucht?", 56 + (int(5 * abs(math.sin(ta * 7))) if jg else 0), p1, DG if jg else MINT)
     if p2 > 0.02: pille(L, 470, 992, 1010, 1086, "Was ist gegeben?", 56, p2, GOLD, DG)
@@ -113,7 +114,7 @@ def f5(L):
         c = (a + b) / 2; h = (b - a) / 2 * p; arrow(L, (c, y), (c - h, y), col, 8, 26); arrow(L, (c, y), (c + h, y), col, 8, 26); rrect(L, int(c - 62), y - 46, int(c + 62), y + 46, 14, fill=(GOLD if ta > tm - 0.1 else PAPER) if z == "?" else HELLGOLD if p > 0.9 else PAPER); lab(int(c), y, z, 84, col, p, PAPER)
     mass(x0, x1, 446, "24", INK, an(tz - 0.1, 0.25)); mass(x0, xm - 8, 734, "?", MINT, an(tz + 0.35, 0.25)); mass(xm + 8, x1, 734, "9", RED, an(tz + 0.15, 0.25))
     gesicht(L, 170, 1035, 140, KIND, "froh", 1); px = lerp(x0, x1, u); stift(L, int(px if ta < 0.5 else 305 + 8 * math.sin(ta * 6)), int(655 if ta < 0.5 else 985), 48, 105)
-    pille(L, 430, 870, 1010, 970, "Schön? Egal.", 62, an(ts - 0.1, 0.25), GREYL, INK); pille(L, 430, 990, 1010, 1096, "So siehst du, was fehlt", 47, an(tm - 0.15, 0.25), MINT)
+    pille(L, 430, 870, 1010, 970, "Schön? Egal.", 62, an(ts - 0.1, 0.25), GREYL, INK); pille(L, 430, 990, 1010, 1096, "So siehst du, was gesucht ist", 38, an(tm - 0.15, 0.25), MINT)
     return L
 def f6(L):
     ta = zeit(); lab(540, 215, "Woran hakt es", 104, WHITE, 1, DG); lab(540, 325, "bei deiner Klasse?", 100, GOLD, 1, DG); k = 0 if ta < T(6, "oder") else 1

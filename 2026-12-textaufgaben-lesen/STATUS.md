@@ -5,7 +5,7 @@ Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufn
 Dauer: 27.2 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
-- Zu jedem Tipp steht jetzt im Video, warum er hilft: So ist klar, was gesucht ist. Da merkst du, ob die Aufgabe verstanden ist. Mit den richtigen Zahlen in der Skizze siehst du, was fehlt (im Bild).
+- Zu jedem Tipp steht jetzt im Video, warum er hilft: So ist klar, was gesucht ist. Da merkst du, ob die Aufgabe verstanden ist. Mit den richtigen Zahlen in der Skizze siehst du, was gesucht ist (im Bild).
 - Schlussfrage zum Diskutieren: Lesen oder Rechnen?
 
 ## Offene Punkte
@@ -31,7 +31,7 @@ TikTok lang:
 Drei Dinge, die helfen können:
 1. Zuerst die Frage unterstreichen, dann erst die wichtigen Zahlen. So ist klar, was gesucht ist.
 2. Die Aufgabe in eigenen Worten erzählen. Da merkst du schnell, ob sie verstanden ist, noch bevor gerechnet wird.
-3. Eine Skizze, die nicht schön sein muss, bei der aber die Zahlen stimmen: ein Balken für 24, ein Stück davon für 9, der Rest ist gesucht. So sieht man, was fehlt.
+3. Eine Skizze, die nicht schön sein muss, bei der aber die Zahlen stimmen: ein Balken für 24, ein Stück davon für 9, der Rest ist gesucht. So sieht man, was gesucht ist.
 Wie stark jeder Tipp einzeln wirkt, ist in der Forschung teils noch offen. Zum Ausprobieren taugen sie trotzdem.
 Woran hakt es bei deiner Klasse: Lesen oder Rechnen?
 Stimme und Musik im Video sind mit KI erzeugt.

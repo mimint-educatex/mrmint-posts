@@ -5,7 +5,7 @@ lade()
 def f1(L):
     ta = zeit(); t3, t4 = T(1, "noch"), T(1, "eine")
     lab(540, 215, "Der Elternabend ist", 100, WHITE, 1, DG); lab(540, 335, "keine Sprechstunde.", 102, GOLD, 1, DG)
-    pz = an(t3 - 0.6, 0.3); rot = (190, 62, 50)
+    pz = 1.0 if ta > t3 - 0.5 else 0.0; rot = (190, 62, 50)
     if pz > 0.02: rrect(L, 640, 425, 1030, 500, 34, fill=fade(rot, DG, pz)); lab(835, 464, "+ bis zu 60 Min", 48, WHITE, 1.0 if pz > 0.6 else 0, rot)
     clock(L, 935, 622, 95, -90 + (ta + 0.3) * 76, 180 + (ta + 0.3) * 6.3, GOLD, 11)
     gesicht(L, 905, 1030 + int(8 * min(max(ta, 0) / 4.5, 1)), 135, MINT, "neutral" if ta < 0.55 else "muede")
@@ -21,9 +21,9 @@ def termin(L, x, y, p):
     w, h = int(50 * p), int(60 * p); x, y = int(x), int(y); rrect(L, x - w, y - h, x + w, y + h, 8, fill=WHITE, line=INK, th=5); cv2.rectangle(L, (x - w + 3, y - h + 3), (x + w - 3, y - h + int(28 * p)), GOLD, -1)
     if p > 0.9: check(L, x - 2, y + 16, 44, MINT, 11, 1.0)
 def f2(L):
-    ta = zeit(); tafel(L, "Lieber mit Termin", 96); ts, td, tt = T(2, "sagen"), T(2, "Dafür"), T(2, "Termin"); a = 1 - an(T(2, "Aber") - 0.1, 0.25)
-    if a > 0.05: sprech(L, 60, 545, 500, 670, 300, ["Danke, das hilft!"], 48, a, WHITE, LEUTE[1]); sprech(L, 560, 400, 1010, 525, 880, ["Gern geschehen!"], 50, a * an(0.3, 0.2), WHITE, MINT)
-    b = an(ts - 0.1, 0.25)
+    ta = zeit(); tafel(L, "Ein Termin ist okay", 92); ts, td, tt = T(2, "sagen"), T(2, "Dafür"), T(2, "Termin"); a = 1 - an(T(2, "Aber") - 0.1, 0.25)
+    if a > 0.05: sprech(L, 60, 545, 500, 670, 300, ["Danke, das hilft!"], 48, a, WHITE, LEUTE[1]); sprech(L, 560, 400, 1010, 525, 880, ["Gern geschehen!"], 50, a, WHITE, MINT)
+    b = an(T(2, "Aber") + 0.1, 0.25)
     if b > 0.02:
         sprech(L, 90, 370, 1010, 640, 870, [], 60, b)
         if ta < td - 0.1:
@@ -40,7 +40,7 @@ def f3(L):
     rrect(L, 70, 345, 430, 645, 14, fill=fade((24, 34, 66), (150, 205, 230), hell), line=WHITE, th=12); M = L[352:639, 77:423]
     cv2.circle(M, (int(60 + 150 * hell), int(70 + 330 * hell)), 48, GOLD, -1, AA); mx = int(420 - 160 * ease((ta - 1.6) / 1.2)); cv2.circle(M, (mx, 95), 40, (245, 240, 215), -1, AA); cv2.circle(M, (mx + 19, 84), 35, tuple(int(v) for v in fade((24, 34, 66), (150, 205, 230), hell)), -1, AA)
     cv2.line(L, (250, 352), (250, 639), WHITE, 8, AA); cv2.line(L, (77, 495), (423, 495), WHITE, 8, AA)
-    q = an(tz - 0.15, 0.25); clock(L, 720, 495, 140, -90 + ta * 170, 200 + ta * 14, DG, 15)
+    q = an(tz - 0.15, 0.25); clock(L, 720, 495, 140, -90 + (ta + 0.1) * 280, 30 + (ta + 0.1) * 23.3, DG, 15)
     if q > 0.02: rrect(L, 530, 432, 910, 558, 30, fill=WHITE, line=RED, th=9); lab(720, 497, "2 Stunden?", 64, INK, q); plakette(L, 912, 428, 62, an(tz + 0.3, 0.2), False)
     muede = ta > tl
     p = an(tl - 0.1, 0.25)
@@ -69,6 +69,8 @@ def f4(L):
         elif g < 1: q = g * g * (3 - 2 * g); zy = 450 if n1 != 2 else 715; flug.append((lerp(172 + f.getlength(s) / 2, 845, q), lerp(y, zy, q) - 60 * math.sin(math.pi * q), int(lerp(56, 26, q)), s))
     fest(L)
     for x, y, z, s in flug: rpoly(L, x, y, HEAD(z).getlength(s) + 30, z * 1.6, -6, WHITE, INK, 4); dreh(L, x, y, s, z, INK, -6)
+    st = an(tb - 0.1, 0.25)
+    if st > 0.02: z = 1.3 - 0.3 * st; rpoly(L, 335, 703, 500 * z, 176 * z, -5, WHITE, MINT, 11); dreh(L, 330, 664, "Kurz, aber", int(68 * z), DG, -5, st); dreh(L, 338, 740, "informativ", int(74 * z), MINT, -5, st)
     gesicht(L, 845, 1058 - int(5 * abs(math.sin(ta * 4))), 98, MINT, "neutral" if ta < tr1 else "froh", -1)
     return L
 def f5(L):
