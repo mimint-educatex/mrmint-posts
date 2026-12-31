@@ -1,53 +1,53 @@
 # STATUS: Elternabend kurz halten
 
-Stand 25.12.2026. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 2. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
 
-Dauer: 54,6 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Stimme: Davides geklonte Stimme (ElevenLabs, eleven_v4, Tempo 1,08), leise Musik.
+Dauer: 32.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Vorhandene Aufnahme der geklonten Stimme, keine neue erzeugt. Bauen mit `python3 umbau_film.py`. Die erste Fassung steht in der Git-Historie.
+
+## Fassung 2: was geändert wurde
+- Einstieg: "2 Stunden Elternabend? Dieser Satz hilft." ab dem ersten Bild, die Uhr wird nach gut einer Sekunde durchgestrichen.
+- Der Satz zum Nachsprechen steht auf Folie 5 als Text, abgeleitet aus dem Gesprochenen.
+- Alte Folien 2, 5, 7 und 9 gestrichen. Neue Reihenfolge: erst das Problem (Gespräche danach), dann die Regel, dann der Satz.
+- Neue Zeichnung für die Regel statt grober Landkarte. Pausen gekürzt, Ton auf rund -14,5 LUFS, drei leise Soundeffekte.
 
 ## Offene Punkte
-Bekannte Schwächen: Zusatzüberschrift Elternabend auf Folie 1 (für Lesbarkeit des Titelbilds), BW-Umriss grob, Figuren auf Folie 3 mit Gesichtern, Audio endet ca. 0,6 s vor Videoende. Quelle: Elterninfo für Elternvertreter 2025/26 des Kultusministeriums BW (S. 8 und S. 13).
-
-Alle Ich-Aussagen unten sind **von Davide zu bestätigen**. Sie stammen aus seinen bestätigten Erfahrungen (Memory), konnten aber nicht gegen frühere Chats geprüft werden.
-
-## Hook-Varianten
-1. "Dein Elternabend muss keine zwei Stunden dauern." (Hot Take)
-2. "Klassenleitung: Ein Elternabend darf kurz sein und trotzdem viel Information liefern."
-3. "Lehrkraefte, ihr braucht fuer den Elternabend keine zwei Stunden."
-
-Empfehlung: Variante 1. Klarer Hot Take, spricht direkt an ("Dein"), Thema "Elternabend" steht im ersten Wort, in unter drei Sekunden verstaendlich. Das Gegengewicht (Vorteil des Austauschs) kommt im Verlauf.
+- Größte Lücke: Wie Davide seinen Elternabend konkret kurz hält (Ablauf, Dauer, Material) fehlt. Dafür braucht es seine Angaben und eine neue Aufnahme.
+- In Baden-Württemberg hat laut § 56 SchulG der Klassenelternvertreter den Vorsitz der Klassenpflegschaft. "Dein Elternabend" kann deshalb Kommentare auslösen. Die Caption stellt es richtig.
+- Die Regel zu Einzelfällen stützt sich auf die Broschüre des Kultusministeriums (Quelle unten), der Prüfer konnte sie nicht selbst abrufen.
+- Die Regel auf Folie 4 dauert gut 8 Sekunden. Kürzer geht nur mit neuer Stimme.
+- Guter Zeitpunkt zum Posten: kurz vor den Elternabenden im zweiten Halbjahr.
 
 ## Skript (ein Satz = eine Folie)
-1. Dein Elternabend muss keine zwei Stunden dauern.
-2. Ich halte meinen Elternabend kurz, aber sehr informativ.
-3. Alle kommen müde vom Tag, und keiner hat Lust auf zwei Stunden.
-4. In Baden-Württemberg ist die Klassenpflegschaft für die Themen der ganzen Klasse da, Einzelfälle gehören laut Kultusministerium grundsätzlich nicht dorthin.
-5. Dafür gibt es Elternsprechstunden und Elternsprechtage.
-6. Nach dem Elternabend wollen oft Eltern noch kurz persönlich sprechen, bei mir kam so eine halbe bis eine Stunde dazu.
-7. Das bringt Austausch und kommt gut an, aber du bleibst eben länger.
-8. Du kannst mit gutem Gewissen sagen, dass der Abend nicht für Einzelgespräche gedacht ist, und einen Termin vereinbaren lassen.
-9. Am Ende muss jeder für sich entscheiden, was für ein Typ er ist.
-10. Wie lange dauert dein Elternabend?
+1. Dein Elternabend muss keine zwei Stunden dauern. (bisher Folie 1)
+2. Alle kommen müde vom Tag, und keiner hat Lust auf zwei Stunden. (bisher Folie 3)
+3. Nach dem Elternabend wollen oft Eltern noch kurz persönlich sprechen, bei mir kam so eine halbe bis eine Stunde dazu. (bisher Folie 6)
+4. In Baden-Württemberg ist die Klassenpflegschaft für die Themen der ganzen Klasse da, Einzelfälle gehören laut Kultusministerium grundsätzlich nicht dorthin. (bisher Folie 4)
+5. Du kannst mit gutem Gewissen sagen, dass der Abend nicht für Einzelgespräche gedacht ist, und einen Termin vereinbaren lassen. (bisher Folie 8)
+6. Wie lange dauert dein Elternabend? (bisher Folie 10)
 
-## Quellen
+## Ich-Aussagen und Erfahrungen (von Davide zu bestätigen)
+- Folie 2: Alle kommen müde, keiner hat Lust auf zwei Stunden. Davides Erfahrung.
+- Folie 3: "bei mir kam so eine halbe bis eine Stunde dazu". Ich-Aussage.
+- Folie 5: Der Satz im Bild ist eine Zusammenfassung des Gesprochenen. Bitte prüfen, ob die Formulierung für Davide passt.
+
+## Captions (Entwurf)
+TikTok-Titel: 2 Stunden Elternabend? Dieser Satz hilft.
+
+TikTok lang:
+Dein Elternabend muss keine zwei Stunden dauern. Alle kommen müde vom Tag. Und danach wollen oft noch Eltern kurz persönlich sprechen, bei mir kam so eine halbe bis eine Stunde dazu.
+Ein Satz dafür: "Der Abend ist nicht für Einzelgespräche. Wir machen einen Termin." In Baden-Württemberg ist die Klassenpflegschaft laut Kultusministerium für die Themen der ganzen Klasse da, Einzelfälle gehören grundsätzlich nicht dorthin. Den Vorsitz hat dort übrigens die Elternvertretung, ihr plant den Abend also am besten gemeinsam.
+Die kurzen Gespräche danach bringen auch Austausch.
+Wie lange dauert dein Elternabend?
+Die Stimme im Video ist mit KI erzeugt.
+#Elternabend #lehrertok #Klassenleitung #Referendariat #Schulalltag
+
+Instagram kurz:
+2 Stunden Elternabend? Muss nicht sein. Einzelgespräche bekommen einen eigenen Termin. Wie lange dauert dein Elternabend?
+Die Stimme im Video ist mit KI erzeugt.
+#Elternabend #Lehrer #Klassenleitung #Lehrerleben #Schulalltag #Realschule #Referendariat #MrMint
+
+## Quellen (Foliennummern der ersten Fassung)
 - https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Schulartuebergreifend/KM_Elterninfo_Elternvertreter_2025-2026_BF.pdf (BW, Kultusministerium): Klassenpflegschaft behandelt klassenbezogene Themen; "Einzelfaelle duerfen im Rahmen der Klassenpflegschaft nicht erörtert werden" (S. 8). Dazu: "Aufgabe der Klassenpflegschaft ist es grundsaetzlich nicht, problematische Einzelfaelle zu behandeln ... Hierzu sind vielmehr Elternsprechstunden und Elternsprechtage da" (S. 13). Einzelfaelle ohne Namensnennung duerfen laut Text mittelbar vorkommen, daher in Folie 4 "grundsaetzlich". Basis fuer Folien 4 und 5.
 - https://lxgesetze.de/schg/55 (BW, Schulgesetz, nur Nachschlagewerk): Klassenpflegschaft als Mitwirkungsform nach § 55 SchG. Nur Hintergrund, nicht im Text zitiert; Primaerbeleg ist die KM-Broschuere.
 - Nicht belegt / bewusst nicht verwendet: Zeitempfehlungen fuer Elternabende. Es wurde nichts Belastbares gefunden, daher keine Zahlen ausser Davides eigener Angabe "zwei Stunden". Auch zu Elternerwartungen fand sich keine verlaessliche Studie; daher keine Aussagen dazu.
 
-## Ich-Aussagen (von Davide zu bestätigen)
-- Folie 2: "Ich halte meinen Elternabend kurz, aber sehr informativ." Herkunft: Davide (bestaetigt: kurz, aber sehr informativ halten).
-- Folie 6: "bei mir kam so eine halbe bis eine Stunde dazu." Herkunft: Davide (bestaetigt).
-- Folie 3 (neutral formuliert, aber aus Davides Erfahrung: alle haben keine Lust auf zwei Stunden). Folien 7 und 8 sinngemaess aus Davides Bewertung (Vorteil Austausch, Nachteil laenger bleiben, mit gutem Gewissen auf Termin verweisen). Folie 9: Davide ("Jeder muss fuer sich entscheiden, was fuer ein Typ er ist").
-- Nicht als Ich-Aussage, aber aus Davides Aussagen: "kommt gut an" (Folie 7).
-
-## Captions (Entwurf)
-TikTok lang:
-Dein Elternabend muss keine zwei Stunden dauern. Ich halte meinen kurz, aber sehr informativ, denn alle kommen müde vom Tag. In Baden-Württemberg ist die Klassenpflegschaft laut Kultusministerium für die Themen der ganzen Klasse da, Einzelfälle gehören dort grundsätzlich nicht hin. Dafür gibt es Elternsprechstunden und Elternsprechtage. Nach dem Elternabend wollen trotzdem oft Eltern noch kurz sprechen. Bei mir kam so eine halbe bis eine Stunde dazu. Das bringt Austausch, aber man bleibt länger. Du kannst auf einen Termin verweisen, jeder entscheidet für sich, was für ein Typ er ist. Wie lange dauert dein Elternabend?
-#Elternabend #Lehrerleben #Klassenleitung #Referendariat #Schulalltag
-Die Stimme im Video ist mit KI erzeugt.
-
-Instagram kurz:
-Elternabend kurz, aber informativ: Wie machst du das? Und was ist mit den Gesprächen danach? Wie lange dauert dein Elternabend?
-#Elternabend #Lehrer #Klassenleitung #Lehrerleben #Schulalltag #Realschule #Referendariat #MrMint
-Die Stimme im Video ist mit KI erzeugt.
-
-TikTok-Titel (max. 90 Zeichen): Elternabend: Muss das wirklich zwei Stunden dauern? (54 Zeichen)
