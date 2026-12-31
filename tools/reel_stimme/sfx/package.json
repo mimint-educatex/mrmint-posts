@@ -1,0 +1,6 @@
+{
+  "name": "mrmint-sfx",
+  "private": true,
+  "description": "Quelle der Soundeffekte. Das Paket enthaelt nur Links, die WAV-Dateien laedt holen.sh.",
+  "dependencies": { "@remotion/sfx": "4.0.553" }
+}
