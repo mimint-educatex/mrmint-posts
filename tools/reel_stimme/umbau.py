@@ -6,9 +6,9 @@ TOOL = os.path.dirname(os.path.abspath(__file__))
 FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1165
 
 class Film:
-    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None):
+    def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None, audio="audio_f"):
         """order: alte Foliennummern; cuts: {folie: (start, ende)} in Rohzeit; sfx: (folie, rohzeit, name, lautstaerke)"""
-        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
+        self.a = anim; self.order = order; self.kick = kick; self.dark = dark; self.path = path or {}; self.sfx = sfx; self.audio = audio; self.musik = musik; self.zone = zone or {}  # zone: {folie: y}, ab dieser Hoehe wird gezoomt, die Ueberschrift darueber bleibt stehen
         self.scenes = dict(anim.SCENES); self.scenes.update(scenes or {})
         if hasattr(anim, "pop"):  # was bei 0 einblenden wuerde, ist im ersten Bild schon da
             alt = anim.pop; anim.pop = lambda t0, d=0.35: 1.0 if t0 <= 0.1 else alt(t0, d)
@@ -91,7 +91,7 @@ class Film:
     def ton(self, video="stumm.mp4", out="reel.mp4", ziel=-14.5):
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", os.path.join(TOOL, "musik.wav")]; f = []; n = 1
         for g in self.seg:
-            cmd += ["-i", f"audio_f/s{g['i']}.mp3"]; a0 = g["s"] / K; a1 = min(g["e"] / K + 0.12, 1e9); dl = int((g["t0"] + g["lead"]) * 1000)
+            cmd += ["-i", f"{self.audio}/s{g['i']}.mp3"]; a0 = g["s"] / K; a1 = min(g["e"] / K + 0.12, 1e9); dl = int((g["t0"] + g["lead"]) * 1000)
             f.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=stereo,atrim={a0:.3f}:{a1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={a1 - a0 - 0.05:.3f}:d=0.05,adelay={dl}:all=1[v{n}]"); n += 1
         nv = n - 1
         f.append("".join(f"[v{k}]" for k in range(1, n)) + f"amix=inputs={nv}:normalize=0:dropout_transition=0,acompressor=threshold=0.08:ratio=3:attack=5:release=90[vo]")

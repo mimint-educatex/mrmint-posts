@@ -101,11 +101,22 @@ def o13(L):  # Brief und Folien, niemand schreibt mit
     return L
 def o8b(L):
     L = o8(L); A.TXT[:] = [x for x in A.TXT if x[2] != "Sag einfach:"]; lab(540, 205, "4. Extra-Termin geben", 84, DG); return L
+# Stimmfassung: STIMME=lebendig nimmt audio_lebendig/ (eigene Wortzeiten und eigenes Tempo), STIMME=schnell die alte Aufnahme mit mehr Tempo
+import json
+ST = os.environ.get("STIMME", ""); AUDIO = "audio_" + ST if ST else "audio_f"
+if ST:
+    _d = json.load(open(AUDIO + "/worte.json")); umbau.K = _d["tempo"]
+    for k_, v_ in _d["worte"].items(): A.WORDS[int(k_)] = [tuple(x) for x in v_]
+def gruppen(i, ns):  # Untertitel aus Wortzahlen je Zeile
+    assert sum(ns) == len(A.WORDS[i]), i
+    w = A.WORDS[i]; out = []; a = 0
+    for n in ns:
+        b = a + n; ende = w[b][1] - 0.02 if b < len(w) else w[-1][2] + 0.5
+        out.append((w[a][1] - 0.05 if a == 0 else w[a][1] - 0.02, ende, [x[0] for x in w[a:b]])); a = b
+    return out
 F = umbau.Film(A, [1, 11, 12, 13, 8, 10], ["ELTERNABEND", "TIPP 1", "TIPP 2", "TIPP 3", "TIPP 4", "UND BEI DIR?"], dark={1, 10},
     scenes={1: o1, 11: o11, 12: o12, 13: o13, 8: o8b, 10: o10},
     path={},
-    subs={11: [(-0.05, 1.48, ["Ich", "plane", "ihn", "von", "Anfang", "an"]), (1.48, 2.4, ["kurz:"]), (2.4, 4.08, ["Was", "ist", "wirklich", "relevant,"]), (4.08, 6.2, ["und", "was", "ist", "nur", "zur", "Info?"])],
-          12: [(-0.05, 1.08, ["Die", "wichtigen", "Punkte"]), (1.08, 1.9, ["formuliere", "ich"]), (1.9, 3.6, ["kurz", "und", "knapp."])],
-          13: [(-0.05, 1.2, ["Alles", "Weitere", "bekommen"]), (1.2, 2.12, ["die", "Eltern", "danach"]), (2.12, 3.12, ["per", "Elternbrief"]), (3.12, 4.6, ["oder", "als", "Folien,"]), (4.6, 5.32, ["mitschreiben", "muss"]), (5.32, 6.8, ["also", "niemand."])]},
+    subs={1: gruppen(1, [3, 3, 1]), 8: gruppen(8, [4, 4, 3, 3, 3, 2]), 10: gruppen(10, [4, 1]), 11: gruppen(11, [6, 1, 4, 6]), 12: gruppen(12, [3, 2, 3]), 13: gruppen(13, [3, 3, 2, 3, 2, 2])}, audio=AUDIO,
     sfx=[(1, T(1, "keine"), "whip", 0.4), (12, T(12, "kurz"), "whoosh", 0.3), (13, T(13, "Elternbrief"), "page-turn", 0.3), (8, T(8, "vereinbaren"), "mouse-click", 0.3)])
 if __name__ == "__main__": umbau.main(F)
