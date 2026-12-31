@@ -106,8 +106,8 @@ class Film:
             r = subprocess.run(["ffmpeg", "-nostats", "-i", "/tmp/_mix.wav", "-af", af + ",ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
             return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
         db = 0.0
-        for _ in range(6): db += ziel - lufs(f"volume={db}dB,alimiter=limit=0.8:level=false")
-        af = f"volume={db}dB,alimiter=limit=0.8:level=false"
+        for _ in range(6): db += ziel - lufs(f"volume={db}dB,alimiter=limit=0.72:level=false")
+        af = f"volume={db}dB,alimiter=limit=0.72:level=false"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", "/tmp/_mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", f"{self.total:.3f}", "-movflags", "+faststart", out], check=True)
         print(out, round(self.total, 1), "s, Lautheit", lufs(af), "LUFS, Verstaerkung", round(db, 1), "dB")
 def kopf(A, alt, neu, size, y, col, bg=(255, 255, 255)):
