@@ -569,6 +569,6 @@ Ordner pinterest/2027-01-raetsel-vorlagen/out/. Nicht vor dem genannten Datum ei
 | 10.01.2027 | J_lupe.jpg | Schaltzeichen | 2105053 | J violett | Ordner _2105053, PDF 5 Seiten, 17 Bauteile gezählt |
 | 13.01.2027 | G_geteilt.jpg | Sonnenfinsternis und Mondfinsternis | 1764819 | G nacht | Ordner _1764819, PDF 2 Seiten, 3 Fragen + Bildzuordnung, Lösung S. 2 |
 | 13.01.2027 | I_stimmts.jpg | Stromkreis und Kurzschluss | 2105056 | I petrol | Ordner _2105056, PDF 3 Seiten, Lösung S. 3 |
-| 13.01.2027 | H_grossmotiv.jpg | Eiercode | 1761341 | H koralle | Ordner _1761341, PDF 4 Seiten, 0-DE-09 = Bayern |
+| 13.01.2027 | H_grossmotiv.jpg | Codes im Alltag | 1761341 | H koralle | Ordner _1761341, PDF 4 Seiten, 0-DE-09 = Bayern |
 
 GESPERRT bis Davide die Korrektur meldet (Fehler im Material): 1786395 Trapez (Schenkel 4 cm bei Höhe 4 cm unmöglich), 1766351 Rechteck und Quadrat (4 mal 6 = 26, U = 45 ergibt nicht 9), 1773644 Dreieck (Maße der Skizze, Umfang 7 + 5 + 9), Paket 1824008 (enthält diese Blätter).

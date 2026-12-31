@@ -52,6 +52,6 @@ def ei(im,d):
 if __name__=='__main__':
     VOLL=(17,20,578,822)
     R.geteilt("PHYSIK · ARBEITSBLATT",["Sonnen- oder","Mondfinsternis?"],["Sonnenfinsternis","Mondfinsternis"],(F+'fin.pdf',1,VOLL,[]),finsternis,"Zum Arbeitsblatt mit Lösung","3 Fragen und Bildzuordnung, 2 Seiten",O+'G_geteilt.jpg',"nacht")
-    R.grossmotiv("INFORMATIK · ARBEITSBLATT",["Eiercode: Woher","kommt das Ei?"],["Bayern","Hessen","Sachsen"],(F+'code.pdf',2,VOLL,[]),ei,"Zum Arbeitsblatt mit Lösung","Codes im Alltag mit Eiercode und Morsecode",O+'H_grossmotiv.jpg',"koralle")
-    R.stimmts("TECHNIK · ARBEITSBLATT",["Kurzschluss:","Stimmt das?"],["„Batterie und Kabel ohne Lampe:","Da kann nichts passieren.“"],(F+'kurz.pdf',1,(22,12,574,828),[]),"Zum Arbeitsblatt mit Lösung","Stromkreis und Kurzschluss, 3 Seiten",O+'I_stimmts.jpg',"petrol")
+    R.grossmotiv("INFORMATIK · ARBEITSBLATT",["Codes im Alltag:","Woher ist das Ei?"],["Bayern","Hessen","Sachsen"],(F+'code.pdf',2,VOLL,[]),ei,"Zum Arbeitsblatt mit Lösung","Eiercode, Morsecode und Alltagscodes",O+'H_grossmotiv.jpg',"koralle")
+    R.stimmts("TECHNIK · ARBEITSBLATT",["Stromkreis und","Kurzschluss"],["„Batterie und Kabel ohne Lampe:","Da kann nichts passieren.“"],(F+'kurz.pdf',1,(22,12,574,828),[]),"Zum Arbeitsblatt mit Lösung","Fragen, Schaltpläne und Zeichenaufgabe",O+'I_stimmts.jpg',"petrol")
     R.lupe("TECHNIK · ARBEITSBLATT",["Schaltzeichen:","Was ist das?"],["LDR","NTC","Poti"],(F+'bauteile.pdf',2,(26,30,570,556),[((37,71,171,540),["?"])]),(176,119,281,172),"Zum Arbeitsblatt mit Lösung","17 Bauteile mit Schaltzeichen, 5 Seiten",O+'J_lupe.jpg',"violett",sauber=True)
