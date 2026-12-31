@@ -1,43 +1,48 @@
 # STATUS: Lehrprobe ist realitätsfern, aber trotzdem sinnvoll
 
-Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
+Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
 
-Dauer: 27.1 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 28.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
-- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat statt ruhiger Musik, Schlussfrage ohne Musik.
-- Eine Geschichte mit derselben Figur: Nacht vor der Lehrprobe, Kästchen am Lineal, voller Stundenplan, Prüfung, Alltagstasche, Waage.
-- Davides Detail mit den millimetergenau ausgerichteten Kästchen steht jetzt früh im Video.
+- Davides Kritik vom 31.12.2026: Das Video drehte sich nur um Arbeitsblätter und Perfektionismus, dabei ist das das Unwichtigste.
+- Jetzt zeigt es zuerst, was in den Stunden steckt: ein beobachtbares Ziel, ein klarer Aufbau, eingeübte Methoden. Das Arbeitsblatt steht am Ende der Liste.
+- Kästchen und Lineal sieht man nur noch kurz auf Folie 3, als Beispiel für Perfektionismus am falschen Ende.
 
 ## Offene Punkte
-- Die Karten auf Folie 5 (Einstieg, Plakat, Versuch, Rollenspiel, Tippkarten) sind Beispiele und keine Aussage von Davide.
+- Das Beispielziel (Jeder berechnet am Ende eine Dreiecksfläche) ist ein Beispiel, keine Aussage von Davide.
+- Reflexion, Unterrichtsentwurf und Generalprobe kommen im Video nicht vor. Mehr passt nicht in unter 30 Sekunden.
 
 ## Skript (ein Absatz = eine Folie)
-1. Bis zu zwanzig Stunden Vorbereitung, für eine einzige Unterrichtsstunde.
-2. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
-3. Im Alltag geht das nicht, und da erwartet es auch niemand.
-4. Aber die Prüfer wollen sehen, was du kannst, wenn du die Zeit hättest.
-5. Und davon profitierst du später: Du speckst ab und pickst dir einzelne Elemente raus.
-6. Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
+1. Zehn bis zwanzig Stunden Vorbereitung, für eine einzige Unterrichtsstunde.
+2. Da steckt viel drin: ein Ziel, das man am Ende wirklich sehen kann, ein klarer Aufbau, und Methoden, die deine Klasse schon kennt.
+3. Das perfekte Arbeitsblatt ist davon das Unwichtigste.
+4. Im Alltag erwartet das niemand. Aber die Prüfer wollen sehen, was du kannst, wenn du die Zeit hättest.
+5. Und wer es einmal kann, plant später mit weniger Aufwand gute Stunden.
+6. War es dir den Aufwand wert?
 
 ## Ich-Aussagen und Erfahrungen
-- Folie 1: bis zu 20 Stunden Vorbereitung. Davides Erfahrung (seine Antwort vom 16.12.2026), keine Studie.
-- Folie 2: Kästchen millimetergenau ausgerichtet. Davides Erfahrung (seine Antwort im Dezember 2026).
-- Folie 3 bis 5: Davides Einschätzung (16.12.2026).
+- Alle Aussagen stammen aus Davides Antworten vom Dezember 2026: 10 bis 20 Stunden oder mehr, Zielformulierung, Aufbau und Inhalte, Methoden passend zur Klasse, Sinn der Lehrprobe.
+- "Das perfekte Arbeitsblatt ist davon das Unwichtigste": Davide am 31.12.2026.
 
 ## Captions
-TikTok-Titel: Bis zu 20 Stunden Vorbereitung für EINE Stunde?
+TikTok-Titel: 10 bis 20 Stunden Vorbereitung für EINE Lehrprobe. Wofür?
 
 TikTok lang:
-Bis zu 20 Stunden Vorbereitung für eine einzige Stunde. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
-Im Alltag ist das nicht machbar, und dort erwartet es auch niemand. Trotzdem finde ich die Lehrprobe relativ sinnvoll: Die Prüfer sehen, was du kannst, wenn du die Zeit hättest. Und wer es einmal so gemacht hat, speckt später ab und pickt sich einzelne Elemente heraus.
-Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
+10 bis 20 Stunden Vorbereitung für eine einzige Lehrprobe, manchmal auch mehr. Was steckt da alles drin?
+Ein Ziel, das man am Ende wirklich sehen kann. Nicht "die Schüler können das", sondern was sie in dieser Stunde konkret tun. Das gehört für mich zum Wichtigsten.
+Ein klarer Aufbau, vom Einstieg bis zur Sicherung.
+Methoden, die deine Klasse schon kennt und die zu ihr passen.
+Und das perfekte Arbeitsblatt? Ist davon das Unwichtigste.
+Dazu kommen der Entwurf und ein Plan für die Reflexion.
+Diesen Aufwand erwartet im Alltag niemand. Die Prüfer wollen sehen, was du kannst, wenn du die Zeit hättest. Wer es einmal kann, plant später mit weniger Aufwand gute Stunden. Ob es in diesem Ausmaß sein muss, weiß ich selbst nicht.
+War es dir den Aufwand wert?
 Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #lehrprobe #lehrertok #realschule #lehramt
 
 Instagram kurz:
-Bis zu 20 Stunden für EINE Unterrichtsstunde. Bei mir waren sogar die Kästchen auf dem Arbeitsblatt millimetergenau ausgerichtet.
-Hat dir die Lehrprobe etwas gebracht, oder war der Aufwand zu groß?
+10 bis 20 Stunden Vorbereitung für EINE Lehrprobe. Da steckt viel drin: ein klares Ziel, ein guter Aufbau, eingeübte Methoden. Das perfekte Arbeitsblatt ist davon das Unwichtigste.
+War es dir den Aufwand wert?
 Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #lehrprobe #lehrerleben #realschule #lehramt #lehrerin #lehrer #bildung
 

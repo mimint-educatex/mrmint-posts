@@ -1,23 +1,24 @@
 # STATUS: Textaufgaben sind oft Leseaufgaben
 
-Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
+Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
 
-Dauer: 25.4 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 27.2 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
-- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat, Schlussfrage ohne Musik.
-- Eine einzige Aufgabe zieht sich durch: Lena, 24 Äpfel, 9 verschenkt. Die Rechnung gelingt, der Text nicht, dann drei Tipps an genau dieser Aufgabe.
+- Zu jedem Tipp steht jetzt im Video, warum er hilft: So ist klar, was gesucht ist. Da merkst du, ob die Aufgabe verstanden ist. Mit den richtigen Zahlen in der Skizze siehst du, was fehlt (im Bild).
+- Schlussfrage zum Diskutieren: Lesen oder Rechnen?
 
 ## Offene Punkte
-- Die Lena-Aufgabe ist ein erfundenes Rechenbeispiel, keine Szene aus Davides Unterricht.
+- Zu diesem Thema gibt es keine Aussage von Davide. Die Tipps kommen aus den Quellen unten. Er sollte ihnen zustimmen, weil das Video mit seiner Stimme spricht.
+- Die Lena-Aufgabe ist ein erfundenes Rechenbeispiel.
 
 ## Skript (ein Absatz = eine Folie)
 1. Vierundzwanzig minus neun? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr.
 2. Oft hakt es am Lesen, nicht am Rechnen.
-3. Erstens: Lass zuerst die Frage unterstreichen, dann die wichtigen Zahlen markieren.
-4. Zweitens: Die Aufgabe in eigenen Worten erzählen, bevor gerechnet wird.
-5. Drittens: Eine Skizze mit Maßen, nicht einfach drauflos malen.
-6. Was hilft in deiner Klasse?
+3. Lass zuerst die Frage unterstreichen, dann die wichtigen Zahlen. So ist klar, was gesucht ist.
+4. Dann die Aufgabe in eigenen Worten erzählen. Da merkst du schnell, ob sie verstanden ist.
+5. Und die Skizze muss nicht schön sein, aber die Zahlen müssen stimmen.
+6. Woran hakt es bei deiner Klasse: Lesen oder Rechnen?
 
 ## Ich-Aussagen und Erfahrungen
 - Keine Ich-Aussagen.
@@ -28,16 +29,18 @@ TikTok-Titel: 24 minus 9? Kein Problem. Aber mit Lena und Äpfeln geht nichts me
 TikTok lang:
 24 minus 9? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr. Oft hakt es am Lesen, nicht am Rechnen.
 Drei Dinge, die helfen können:
-1. Zuerst die Frage unterstreichen, dann erst die wichtigen Zahlen markieren. So ist klar, wonach gesucht wird.
-2. Die Aufgabe in eigenen Worten erzählen, bevor gerechnet wird. Wer sie erzählen kann, hat sie verstanden.
-3. Eine Skizze mit Maßen: ein Balken für 24, ein Stück davon für 9, der Rest ist gesucht. Schön malen hilft beim Rechnen nicht.
-Was hilft in deiner Klasse?
+1. Zuerst die Frage unterstreichen, dann erst die wichtigen Zahlen. So ist klar, was gesucht ist.
+2. Die Aufgabe in eigenen Worten erzählen. Da merkst du schnell, ob sie verstanden ist, noch bevor gerechnet wird.
+3. Eine Skizze, die nicht schön sein muss, bei der aber die Zahlen stimmen: ein Balken für 24, ein Stück davon für 9, der Rest ist gesucht. So sieht man, was fehlt.
+Wie stark jeder Tipp einzeln wirkt, ist in der Forschung teils noch offen. Zum Ausprobieren taugen sie trotzdem.
+Woran hakt es bei deiner Klasse: Lesen oder Rechnen?
 Stimme und Musik im Video sind mit KI erzeugt.
 #lehrertok #mathe #textaufgaben #matheunterricht #realschule
 
 Instagram kurz:
 24 minus 9? Kein Problem. Aber sobald Lena Äpfel verschenkt, geht nichts mehr. Oft hakt es am Lesen, nicht am Rechnen.
-Was hilft in deiner Klasse?
+Was helfen kann: zuerst die Frage unterstreichen, die Aufgabe selbst erzählen, eine Skizze mit den richtigen Zahlen.
+Woran hakt es bei deiner Klasse: Lesen oder Rechnen?
 Stimme und Musik im Video sind mit KI erzeugt.
 #matheunterricht #textaufgaben #mathe #realschule #lehrerleben #referendariat #lehrer #unterricht
 

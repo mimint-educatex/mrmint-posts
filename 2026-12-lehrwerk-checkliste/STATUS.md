@@ -1,37 +1,42 @@
 # STATUS: Lehrwerk statt alles selbst erstellen
 
-Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
+Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
 
-Dauer: 21.1 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 29.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
-- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat, Schlussfrage ohne Musik.
-- Auf vier Folien gekürzt: Blätterberg, Buch im Unterrichtsbesuch, eigenes Blatt nur an den Lücken, Frage.
+- Bisher stand nur da, dass das Buch nicht verpönt ist, aber nicht warum es eine gute Wahl ist. Jetzt kommt der Grund: im Idealfall für Klassenstufe, Bundesland und Bildungsplan gemacht.
+- Davides eigene Praxis ist richtig dargestellt: Er erstellt noch viel selbst, aber nicht für jede Stunde.
 
 ## Offene Punkte
-- Keine offenen Punkte.
+- Gekauftes Material und die Checkliste dazu kommen im Video nicht vor, nur in der TikTok-Caption. Dafür lohnt ein eigener Beitrag.
+- Die Wochenansicht auf Folie 5 (drei eigene Blätter, zwei Buchstunden) ist ein Beispiel, keine Zählung.
 
 ## Skript (ein Absatz = eine Folie)
 1. Im Referendariat haben viele das Gefühl: jedes Blatt muss selbst gemacht sein. Muss es nicht!
-2. Das Schulbuch ist auch im Unterrichtsbesuch nicht verpönt, wenn es zur Stunde und zur Klasse passt.
-3. Eigene Blätter mache ich da, wo das Buch an Grenzen kommt: zu wenig Übungen, oder zu große Schritte.
-4. Und du: Buch, oder alles selbst gemacht?
+2. Das Schulbuch ist im Idealfall genau für deine Klassenstufe, dein Bundesland und den Bildungsplan gemacht.
+3. Auch im Unterrichtsbesuch ist es nicht verpönt, wenn es zur Stunde passt.
+4. Eigene Blätter lohnen sich, wo das Buch an Grenzen kommt: zu wenig Übungen, oder zu große Schritte.
+5. Ich erstelle noch viel selbst, aber nicht für jede Stunde.
+6. Und du: Buch, oder alles selbst gemacht?
 
 ## Ich-Aussagen und Erfahrungen
-- Alle Aussagen stammen aus Davides Antwort vom 16.12.2026 (Lehrwerk nutzen ist nicht verpönt, eigene Blätter an den Grenzen des Buchs).
+- Alle Aussagen stammen aus Davides Antworten vom Dezember 2026.
 
 ## Captions
 TikTok-Titel: Jedes Blatt im Referendariat selbst machen? Muss es nicht!
 
 TikTok lang:
-Im Referendariat haben viele das Gefühl: Jedes Blatt muss selbst gemacht sein. Muss es nicht. Das Schulbuch ist auch im Unterrichtsbesuch nicht verpönt, wenn es zur Stunde und zur Klasse passt.
-Eigene Blätter mache ich da, wo das Buch an Grenzen kommt: wenn es zu wenig Übungsaufgaben gibt oder ein Kapitel für die Klasse nicht kleinschrittig genug ist. Im Idealfall ist das Lehrwerk ja genau für diese Klassenstufe, dieses Bundesland und den Bildungsplan gemacht.
+Im Referendariat haben viele das Gefühl: Jedes Blatt muss selbst gemacht sein. Muss es nicht. Das Schulbuch ist im Idealfall genau für deine Klassenstufe, dein Bundesland und den Bildungsplan gemacht. Auch im Unterrichtsbesuch ist es nicht verpönt, wenn es zur Stunde und zur Klasse passt.
+Eigene Blätter lohnen sich, wo das Buch an Grenzen kommt: zu wenig Übungsaufgaben, zu große Schritte, oder wenn du ein Thema intensiver behandeln willst.
+Auch Gekauftes kann sich lohnen, wenn es erprobt ist, zu Stufe und Thema passt, Lösungen dabei sind und du es sofort einsetzen kannst.
+Ich erstelle noch viel selbst, aber nicht für jede Stunde.
 Und du: Buch, oder alles selbst gemacht?
 Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #unterrichtsbesuch #lehrertok #schulbuch #lehramt
 
 Instagram kurz:
-Jedes Blatt im Referendariat selbst machen? Muss es nicht. Das Buch ist auch im Unterrichtsbesuch nicht verpönt, wenn es zur Stunde und zur Klasse passt.
+Jedes Blatt im Referendariat selbst machen? Muss es nicht. Das Buch ist im Idealfall genau für deine Klassenstufe und den Bildungsplan gemacht. Eigene Blätter lohnen sich da, wo es an Grenzen kommt.
 Und du: Buch, oder alles selbst gemacht?
 Stimme und Musik im Video sind mit KI erzeugt.
 #referendariat #unterrichtsbesuch #schulbuch #lehrerleben #lehramt #realschule #lehrer #unterricht

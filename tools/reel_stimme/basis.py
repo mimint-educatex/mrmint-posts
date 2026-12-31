@@ -224,3 +224,14 @@ def bilder(f, liste, out="bilder.png", spalten=5):
     b = Image.new("RGB", (540 * spalten, 960 * math.ceil(len(liste) / spalten)))
     for k, (n, t) in enumerate(liste): b.paste(Image.fromarray(f.frame(n, t)).resize((540, 960)), (k % spalten * 540, k // spalten * 960))
     b.save(out)
+KINDER = ((230, 160, 70), (150, 120, 190), (90, 150, 200), (120, 175, 165))
+def wahl(L, k, links, rechts, y=640, h=212, size=72):
+    """zwei Antwortkarten; links/rechts = (Text, Zeichenfunktion(L, x, y)); k = 0 oder 1 leuchtet"""
+    for j, (x, (s, mal)) in enumerate(((290, links), (790, rechts))):
+        on = j == k; z = 1.0 + (0.05 * abs(math.sin(_z.TA * 5)) if on else 0); w, hh = int(215 * z), int(h * z); c = GOLD if on else BODEND
+        rrect(L, x - w, y - hh, x + w, y + hh, 34, fill=c, line=GOLD, th=8); mal(L, x, y - 45)
+        while HEAD(size).getlength(s) > 390: size -= 2
+        lab(x, y + h - 62, s, size, DG if on else WHITE, 1, c)
+def karte(L, x0, y0, x1, y1, p, aktiv):
+    """Karte, die erst blass ist und beim Wort lebendig wird"""
+    rrect(L, x0, y0, x1, y1, 22, fill=fade(WHITE, (232, 244, 240), p), line=fade(MINT if aktiv else INK, (190, 212, 205), p), th=8 if aktiv else 6)

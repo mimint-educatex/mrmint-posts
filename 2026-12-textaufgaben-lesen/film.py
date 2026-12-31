@@ -1,4 +1,4 @@
-# Textaufgaben, Fassung 3: Lena und die Aepfel ziehen sich durch das ganze Video. Bauen: python3 film.py
+# Textaufgaben, Fassung 4: Lena und die Aepfel ziehen sich durch das ganze Video. Bauen: python3 film.py
 import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools", "reel_stimme"))
 from basis import *
 lade()
@@ -65,23 +65,25 @@ def f2(L):
 def zettel(L):
     rrect(L, 62, 352, 1032, 832, 20, fill=(190, 215, 207)); rrect(L, 48, 340, 1018, 820, 20, fill=PAPER, line=INK, th=7)
 def f3(L):
-    ta = zeit(); tafel(L, "1. Zuerst die Frage", 92); tf, tu, tw, tz, tm = (T(3, s) for s in ("Frage", "unterstreichen", "wichtigen", "Zahlen", "markieren"))
+    ta = zeit(); tafel(L, "1. Was ist gesucht?", 92); tf, tu, tw, tz, tm = (T(3, s) for s in ("Frage", "unterstreichen", "wichtigen", "Zahlen", "So"))
     zettel(L); fr = min(max((ta - tf) / (tu + 0.6 - tf), 0), 1); z1 = min(max((ta - tw) / 0.35, 0), 1); z2 = min(max((ta - tz - 0.15) / 0.35, 0), 1)
-    f = HEAD(78); x, y, lh = 96, 440, 140; aufgabe(L, x, y, 78, lh, PAPER, (z1, z2), fr)
+    f = HEAD(78); x, y, lh = 96, 440, 140; hg = an(T(3, "gesucht") - 0.1, 0.25)
+    if hg > 0.02: rrect(L, x - 14, y + 2 * lh - 52, int(x - 14 + (f.getlength(AUFG[2]) + 28) * hg), y + 2 * lh + 40, 12, fill=TINT)
+    aufgabe(L, x, y, 78, lh, PAPER, (z1, z2), fr)
     # Stift zeigt, was gerade passiert
     fx = x + f.getlength(AUFG[2]) * fr; a = x + f.getlength("Lena hat ")
-    P = [(-0.5, 700, 1180), (0.5, 600, 900), (tf - 0.3, 330, 850), (tf, x, y + 2 * lh + 55), (tu + 0.6, x + f.getlength(AUFG[2]), y + 2 * lh + 55), (tw - 0.02, a, y + 20), (tw + 0.35, a + 110, y + 20), (tz + 0.12, x, y + lh + 20), (tz + 0.5, x + 56, y + lh + 20), (tm + 0.6, 1250, 700)]
+    P = [(-0.5, 640, 880), (tf - 0.35, 560, 850), (tf, x, y + 2 * lh + 55), (tu + 0.6, x + f.getlength(AUFG[2]), y + 2 * lh + 55), (tw - 0.02, a, y + 20), (tw + 0.35, a + 110, y + 20), (tz + 0.12, x, y + lh + 20), (tz + 0.5, x + 56, y + lh + 20), (tm + 0.6, 1250, 700)]
     px, py = P[-1][1:]
     for p, q in zip(P, P[1:]):
         if p[0] <= ta < q[0]: u = ease((ta - p[0]) / (q[0] - p[0])) if q[0] != tu + 0.6 else (ta - p[0]) / (q[0] - p[0]); px, py = lerp(p[1], q[1], u), lerp(p[2], q[2], u); break
     fest(L); m = an(tw - 0.2, 0.2); stift(L, int(px), int(py), 48, 135, GOLD if m > 0.5 else MINT)
     gesicht(L, 300, 1030, 150, KIND, "neutral" if ta < tu else "froh", 1)
-    p1, p2 = an(tu + 0.55, 0.25), an(tm - 0.1, 0.25)
-    if p1 > 0.02: pille(L, 470, 868, 1010, 962, "Was ist gesucht?", 56, p1, MINT)
+    p1, p2 = an(tu + 0.55, 0.25), an(tz - 0.05, 0.25); jg = ta > T(3, "gesucht") - 0.1
+    if p1 > 0.02: pille(L, 470, 868, 1010, 962, "Was ist gesucht?", 56 + (int(5 * abs(math.sin(ta * 7))) if jg else 0), p1, DG if jg else MINT)
     if p2 > 0.02: pille(L, 470, 992, 1010, 1086, "Was ist gegeben?", 56, p2, GOLD, DG)
     return L
 def f4(L):
-    ta = zeit(); tafel(L, "2. Selbst erzählen", 92); te, tb, tg = T(4, "eigenen"), T(4, "bevor"), T(4, "gerechnet")
+    ta = zeit(); tafel(L, "2. Selbst erzählen", 92); te, tb, tg = T(4, "eigenen"), T(4, "merkst"), T(4, "verstanden")
     sprech(L, 60, 350, 1020, 748, 300, [], 60)
     if 1:
         lab(540, 415, "„Lena hat 24 Äpfel und", 70, DG, an(0.2, 0.25)); lab(540, 500, "gibt 9 weg. Also hat sie", 70, DG, an(te - 0.5, 0.25)); lab(540, 585, "am Ende weniger.“", 70, MINT, an(te + 0.7, 0.25))
@@ -90,42 +92,37 @@ def f4(L):
     gesicht(L, 290, 1030 - int(7 * abs(math.sin(ta * 5))), 150, KIND, "froh", 1)
     gesicht(L, 590, 1038, 135, LENA, "neutral" if ta < tb else "froh", -1)
     # Rechner wartet
-    x = 880; w = an(tb, 0.3); g = an(tg + 0.35, 0.25); rrect(L, x - 95, 850, x + 95, 1112, 16, fill=DG, line=INK, th=6); rrect(L, x - 75, 872, x + 75, 930, 8, fill=(200, 226, 215)); lab(x, 902, "zZz" if g < 0.5 else "24 − 9", 44, DG, 1, (200, 226, 215))
+    x = 880; w = an(tb, 0.3); g = an(tg + 0.2, 0.25); rrect(L, x - 95, 850, x + 95, 1112, 16, fill=DG, line=INK, th=6); rrect(L, x - 75, 872, x + 75, 930, 8, fill=(200, 226, 215)); lab(x, 902, "zZz" if g < 0.5 else "24 − 9", 44, DG, 1, (200, 226, 215))
     for k in range(9): xx, yy = x - 72 + (k % 3) * 52, 948 + (k // 3) * 50; rrect(L, xx, yy, xx + 40, yy + 38, 8, fill=WHITE if g < 0.5 else GOLD)
-    if w > 0.02: pille(L, 725, 760, 1035, 838, "Erst danach!", 44, w, GOLD, DG)
+    if w > 0.02: pille(L, 715, 762, 1040, 838, "Verstanden!", 46, an(tg, 0.25), GOLD, DG)
     return L
+def wackel(L, x0, y0, x1, y1, fill):
+    """von Hand gezeichnetes Rechteck"""
+    P = []
+    for (ax, ay), (bx, by) in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0))):
+        n = max(int(math.dist((ax, ay), (bx, by)) / 45), 1)
+        for k in range(n): u = k / n; P.append((lerp(ax, bx, u) + 5 * math.sin(ax + 2.1 * k), lerp(ay, by, u) + 5 * math.sin(ay + 1.7 * k)))
+    cv2.fillPoly(L, [np.array(P, np.int32)], fill, AA); cv2.polylines(L, [np.array(P, np.int32)], True, INK, 7, AA)
 def f5(L):
-    ta = zeit(); tafel(L, "3. Skizze mit Maßen", 92); ts, tm, tn, td = T(5, "Skizze"), T(5, "Maßen"), T(5, "nicht"), T(5, "drauflos")
-    zettel(L); u = ease((ta + 0.35) / 0.9)
+    ta = zeit(); tafel(L, "3. Skizze mit Zahlen", 92); ts, tz, tm = T(5, "schön"), T(5, "Zahlen"), T(5, "stimmen"); zettel(L); u = ease((ta + 0.3) / 0.8); v = an(0.45, 0.35)
     x0, x1 = 110, 956; xm = x0 + (x1 - x0) * 15 / 24
-    if u > 0:
-        xe = int(lerp(x0, x1, u)); rrect(L, x0, 520, max(xe, x0 + 20), 650, 6, fill=(170, 220, 208), line=INK, th=6)
-        v = an(ts, 0.3)
-        if v > 0.02: rrect(L, int(lerp(x1, xm, v)), 520, x1, 650, 6, fill=(246, 190, 180), line=INK, th=6)
-    m = an(tm - 0.15, 0.25)
-    def mass(a, b, y, s, col, p):
+    if u > 0.03: wackel(L, x0, 520, max(int(lerp(x0, x1, u)), x0 + 40), 650, (170, 220, 208))
+    if v > 0.03: wackel(L, int(lerp(x1 - 5, xm, v)), 520, x1, 650, (246, 190, 180)); lab(int((x0 + xm) / 2), 586, "bleibt", 60, DG, v, (170, 220, 208)); lab(int((xm + x1) / 2), 586, "weg", 60, RED, v, (246, 190, 180))
+    def mass(a, b, y, z, col, p):
         if p <= 0.02: return
-        c = (a + b) / 2; h = (b - a) / 2 * p; arrow(L, (c, y), (c - h, y), col, 8, 26); arrow(L, (c, y), (c + h, y), col, 8, 26); rrect(L, int(c - 58), y - 44, int(c + 58), y + 44, 10, fill=PAPER); lab(int(c), y, s, 84, col, p, PAPER)
-    mass(x0, x1, 446, "24", INK, an(0.35, 0.3)); mass(x0, xm - 8, 734, "?", MINT, m); mass(xm + 8, x1, 734, "9", RED, m)
-    if u > 0.9: lab(int((x0 + xm) / 2), 586, "bleibt", 60, DG, m, (170, 220, 208)); lab(int((xm + x1) / 2), 586, "weg", 60, RED, m, (246, 190, 180))
-    gesicht(L, 200, 1035, 140, KIND, "froh", 1)
-    # drauflos gemalt: huebsch, aber ohne Zahl
-    k = an(tn, 0.3)
-    if k > 0.02:
-        yy = int(970 + 40 * (1 - k)); rpoly(L, 690, yy, 560, 250, -2, WHITE, INK, 6)
-        for j in range(4):
-            if ta > tn + 0.1 + 0.15 * j: apfel(L, 480 + j * 82, yy + 38 - 12 * (j % 2), 32, (ROT, (120, 180, 80), GOLD, ROT, (120, 180, 80))[j])
-        star(L, 505, yy - 62, 30, GOLD); star(L, 600, yy - 74, 22, GOLD)
-        gesicht(L, 850, yy + 50, 74, LENA, "froh"); plakette(L, 940, yy - 100, 70, an(td, 0.25), False)
+        c = (a + b) / 2; h = (b - a) / 2 * p; arrow(L, (c, y), (c - h, y), col, 8, 26); arrow(L, (c, y), (c + h, y), col, 8, 26); rrect(L, int(c - 62), y - 46, int(c + 62), y + 46, 14, fill=(GOLD if ta > tm - 0.1 else PAPER) if z == "?" else HELLGOLD if p > 0.9 else PAPER); lab(int(c), y, z, 84, col, p, PAPER)
+    mass(x0, x1, 446, "24", INK, an(tz - 0.1, 0.25)); mass(x0, xm - 8, 734, "?", MINT, an(tz + 0.35, 0.25)); mass(xm + 8, x1, 734, "9", RED, an(tz + 0.15, 0.25))
+    gesicht(L, 170, 1035, 140, KIND, "froh", 1); px = lerp(x0, x1, u); stift(L, int(px if ta < 0.5 else 305 + 8 * math.sin(ta * 6)), int(655 if ta < 0.5 else 985), 48, 105)
+    pille(L, 430, 870, 1010, 970, "Schön? Egal.", 62, an(ts - 0.1, 0.25), GREYL, INK); pille(L, 430, 990, 1010, 1096, "So siehst du, was fehlt", 47, an(tm - 0.15, 0.25), MINT)
     return L
 def f6(L):
-    ta = zeit(); lab(540, 215, "Textaufgaben: Was hilft", 84, WHITE, 1, DG); lab(540, 325, "in deiner Klasse?", 104, GOLD, 1, DG)
-    for k, s in enumerate(("Erst die Frage", "Selbst erzählen", "Skizze mit Maßen")):
-        on = int(max(ta, 0) / 0.42) % 3 == k; c = GOLD if on else BODEND; y = 460 + k * 135; rrect(L, 190, y - 54, 890, y + 54, 34, fill=c, line=GOLD, th=7); lab(540, y + 2, s, 68, DG if on else WHITE, 1, c)
-    gesicht(L, 420, 1030 - int(14 * abs(math.sin(ta * 6))), 150, KIND, "froh"); gesicht(L, 660, 1030 - int(14 * abs(math.sin(ta * 6 + 1))), 150, LENA, "froh")
-    for j, x in enumerate((130, 230, 850, 950)): apfel(L, x, 1070 - 5 * abs(math.sin(ta * 4 + j)), 42)
+    ta = zeit(); lab(540, 215, "Woran hakt es", 104, WHITE, 1, DG); lab(540, 325, "bei deiner Klasse?", 100, GOLD, 1, DG); k = 0 if ta < T(6, "oder") else 1
+    def lesen(L, x, y):
+        for sg in (-1, 1): q = np.array([(x, y - 80), (x + sg * 140, y - 100), (x + sg * 140, y + 70), (x, y + 92)], np.int32); cv2.fillPoly(L, [q], WHITE, AA); cv2.polylines(L, [q], True, INK, 6, AA); [cv2.line(L, (x + sg * 25, y - 45 + 36 * j), (x + sg * 115, y - 55 + 36 * j), GREY, 8, AA) for j in range(3)]
+    def rechnen(L, x, y): rrect(L, x - 85, y - 115, x + 85, y + 95, 16, fill=DG, line=INK, th=6); rrect(L, x - 66, y - 96, x + 66, y - 44, 8, fill=(200, 226, 215)); lab(x + 58, y - 69, "15", 44, DG, 1, (200, 226, 215), an="rm"); [rrect(L, x - 64 + 45 * (j % 3), y - 28 + 40 * (j // 3), x - 30 + 45 * (j % 3), y + 2 + 40 * (j // 3), 6, fill=WHITE) for j in range(9)]
+    wahl(L, k, ("Lesen", lesen), ("Rechnen", rechnen)); gesicht(L, 455, 1052 - int(9 * abs(math.sin(ta * 5))), 108, KIND, "froh", -1 if k == 0 else 1); gesicht(L, 625, 1052 - int(9 * abs(math.sin(ta * 5 + 1))), 108, LENA, "froh", -1 if k == 0 else 1)
     return L
 F = film({1: f1, 2: f2, 3: f3, 4: f4, 5: f5, 6: f6}, ["TEXTAUFGABEN", "DAS PROBLEM", "TIPP 1", "TIPP 2", "TIPP 3", "UND BEI DIR?"],
-    {1: [3, 2, 3, 2, 3], 2: [5, 3], 3: [1, 2, 3, 3, 2], 4: [1, 2, 3, 1, 3], 5: [1, 2, 2, 2, 2], 6: [3, 2]}, cover=0.0,
-    sfx=[(1, T(1, "geht"), "switch", 0.25), (3, T(3, "wichtigen"), "whip", 0.2), (5, T(5, "drauflos") + 0.25, "whoosh", 0.18)])
+    {1: [3, 2, 3, 2, 3], 2: [5, 3], 3: [2, 3, 3, 1, 3, 3], 4: [3, 3, 1, 4, 4], 5: [3, 4, 3, 2], 6: [2, 2, 2, 1, 2]}, cover=5.5,
+    sfx=[(1, T(1, "geht"), "switch", 0.25), (3, T(3, "wichtigen"), "whip", 0.2), (5, T(5, "stimmen"), "mouse-click", 0.25)])
 if __name__ == "__main__": los(F)

@@ -1,23 +1,24 @@
 # STATUS: KI-Detektoren erkennen KI-Hausaufgaben nicht zuverlässig
 
-Stand 31.12.2026, Fassung 3 (neue lebendige Aufnahme, durchgehende Geschichte, Beat). Noch nicht veröffentlicht.
+Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
 
-Dauer: 25.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 31.8 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
-- Neue Aufnahme in einem Stück, lebendiger, nicht beschleunigt. Lo-Fi-Beat, Schlussfrage ohne Musik.
-- Eine Geschichte mit Lehrkraft und Schüler: Alarm, OpenAI schaltet ab, ZSL rät ab, gemeinsames Gespräch über den Lösungsweg.
-- Zitat auf Folie 3 stammt wörtlich aus der KI-FAQ des ZSL: "die Nutzung solcher Tools nicht zu empfehlen".
+- Der eigentliche Grund fehlte: Ein Fehlalarm trifft Menschen, die selbst geschrieben haben. Jetzt zeigt Folie 2 das an 100 Texten, 9 davon fälschlich markiert.
+- Schlussfrage zum Diskutieren: Würdest du dich auf einen Detektor verlassen?
 
 ## Offene Punkte
-- Hashtag und Fakten geprüft am 25.12.2026. Neuere Detektoren schneiden in manchen Tests besser ab, das steht in der TikTok-Caption.
+- Die 9 Prozent sind die Angabe von OpenAI zum eigenen Klassifikator, gemessen an englischen Texten (steht im Bild und in der Caption).
+- Zu KI-Detektoren selbst gibt es keine Aussage von Davide, das Thema stammt aus den Quellen. Seine eigene Antwort auf KI bei Hausaufgaben (freiwillige Aufgaben ohne Strafe) wäre ein eigenes Video wert.
 
 ## Skript (ein Absatz = eine Folie)
 1. Der KI-Detektor schlägt an. Und jetzt? Bewiesen ist damit noch nichts.
-2. OpenAI hat seinen eigenen Detektor 2023 wieder abgeschaltet, weil er zu ungenau war.
-3. Und das Zentrum für Schulqualität in Baden-Württemberg schreibt: Solche Tools sind nicht zu empfehlen.
-4. Besser: Lass dir den Lösungsweg zeigen und frag kurz nach. Wie bist du darauf gekommen?
-5. Wie gehst du mit KI bei Hausaufgaben um?
+2. Denn es kann auch Ehrliche treffen: Der Detektor von OpenAI hielt im eigenen Test neun von hundert menschlichen Texten für KI.
+3. 2023 wurde er wieder abgeschaltet, weil er zu ungenau war.
+4. Auch das Zentrum für Schulqualität in Baden-Württemberg schreibt: Solche Tools sind nicht zu empfehlen.
+5. Besser: Lass dir den Lösungsweg zeigen und frag kurz nach. Wie bist du darauf gekommen?
+6. Würdest du dich auf einen Detektor verlassen?
 
 ## Ich-Aussagen und Erfahrungen
 - Keine Ich-Aussagen.
@@ -26,15 +27,16 @@ Dauer: 25.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `pytho
 TikTok-Titel: Der KI-Detektor schlägt an. Und was beweist das?
 
 TikTok lang:
-Der KI-Detektor schlägt an? Bewiesen ist damit noch nichts. OpenAI hat seinen eigenen Detektor 2023 wegen niedriger Genauigkeit wieder abgeschaltet. Neuere Programme schneiden in manchen Tests besser ab, aber auch das Zentrum für Schulqualität und Lehrerbildung Baden-Württemberg schreibt: Eine hundertprozentige Erkennung ist nicht möglich, die Nutzung solcher Tools ist nicht zu empfehlen.
+Der KI-Detektor schlägt an? Bewiesen ist damit noch nichts, denn es kann auch Ehrliche treffen. Der Detektor von OpenAI hielt im eigenen Test mit englischen Texten 9 von 100 menschlichen Texten für KI. 2023 wurde er wegen niedriger Genauigkeit wieder abgeschaltet.
+Neuere Programme schneiden in manchen Tests besser ab. Trotzdem schreibt das Zentrum für Schulqualität und Lehrerbildung Baden-Württemberg: Eine hundertprozentige Erkennung ist nicht möglich, die Nutzung solcher Tools ist nicht zu empfehlen.
 Besser: Lass dir den Lösungsweg zeigen und frag kurz nach, wie jemand darauf gekommen ist. Nicht als Verhör, sondern als Gespräch.
-Wie gehst du mit KI bei Hausaufgaben um?
+Würdest du dich auf einen Detektor verlassen?
 Stimme und Musik im Video sind mit KI erzeugt.
 #lehrertok #kiinderschule #hausaufgaben #referendariat #lehrkräfte
 
 Instagram kurz:
-Der KI-Detektor schlägt an? Bewiesen ist damit noch nichts. Besser: Lösungsweg zeigen lassen und kurz nachfragen.
-Wie gehst du mit KI bei Hausaufgaben um?
+Der KI-Detektor schlägt an? Bewiesen ist damit noch nichts, denn es kann auch Ehrliche treffen. Besser: Lösungsweg zeigen lassen und kurz nachfragen.
+Würdest du dich auf einen Detektor verlassen?
 Stimme und Musik im Video sind mit KI erzeugt.
 #kiinderschule #hausaufgaben #chatgpt #lehrerleben #referendariat #realschule #lehrer #unterricht
 
