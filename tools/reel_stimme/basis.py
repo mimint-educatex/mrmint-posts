@@ -219,3 +219,8 @@ def film(szenen, kick, unter, sfx=(), dunkel=None, boden=None, farbe=None, musik
     f = umbau.Film(_z, ids, kick, dk, scenes=szenen, farbe=fa, boden=bo, subs={i: gruppen(i, n) for i, n in unter.items()}, audio="audio_neu", sanft=True, endtail=0.55, musik=musik, musikdatei="musik_beat.mp3", musikende=ids[-1], sfx=sfx, **kw); f.coverzeit = cover; return f
 def los(f):
     umbau.main(f)
+def bilder(f, liste, out="bilder.png", spalten=5):
+    """Einzelbilder pruefen: liste = [(Position ab 0, Zeit in der Aufnahme), ...]"""
+    b = Image.new("RGB", (540 * spalten, 960 * math.ceil(len(liste) / spalten)))
+    for k, (n, t) in enumerate(liste): b.paste(Image.fromarray(f.frame(n, t)).resize((540, 960)), (k % spalten * 540, k // spalten * 960))
+    b.save(out)
