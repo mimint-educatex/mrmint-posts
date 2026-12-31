@@ -1,23 +1,25 @@
-# Offene Punkte: Reel-Entwürfe vom 25.12.2026
+# Offene Punkte: sechs Stimm-Reels
 
-Stand 31.12.2026. Alle sechs Reels sind fertig im Repo, NICHT gepostet. Details je Video in `2026-12-<thema>/STATUS.md`.
+Stand 31.12.2026. Alle sechs haben eine neue, lebendige Aufnahme, den Lo-Fi-Beat und eine durchgehende Geschichte. Jedes Video hat das GO eines eigenen Prüfagenten, alle Noten mindestens 6 von 10. Auf Davides Wunsch vom 31.12.2026 in Buffer eingeplant (Instagram und TikTok).
 
-## Vor dem Posten bei jedem Video
-- Ich-Aussagen bestätigen (stammen nur aus Memory, Chat-Suche war nicht verfügbar).
-- Video ansehen, Captions anpassen, dann Go geben.
+| Video | Dauer | Termin (Berliner Zeit) |
+|---|---|---|
+| lehrprobe-sinnvoll | 27 s | So 3.1.2027, 18:00 |
+| selbstkontrolle-ki | 17 s | Do 7.1.2027, 18:00 |
+| textaufgaben-lesen | 25 s | Mo 11.1.2027, 18:00 |
+| ki-detektoren | 26 s | Mi 13.1.2027, 18:00 |
+| lehrwerk-checkliste | 21 s | Sa 16.1.2027, 10:00 |
+| elternabend-kurz | 27 s | Di 2.2.2027, 18:00 |
 
-## Einzelne Punkte
-- lehrprobe-sinnvoll: am 31.12. umgebaut (Fassung 2) und abgenommen. Offen nur: Erfahrungen bestätigen, siehe STATUS.md.
-- selbstkontrolle-ki: am 31.12. umgebaut (Fassung 2, nur noch Selbstkontrolle). KI-Teil als eigenes Video noch offen, siehe STATUS.md.
-- lehrwerk-checkliste: am 31.12. umgebaut (Fassung 2, 22 s). Checkliste fürs Kaufen als Foto-Post noch offen, siehe STATUS.md.
-- elternabend-kurz: am 31.12. als durchgehende Geschichte neu gezeichnet (Fassung 5, abgenommen). Punkte auf der Tagesordnung bestätigen, siehe STATUS.md. Vorlage für den Bildstil künftiger Videos: umbau_film.py, Funktionen f1 bis f5.
-- ki-detektoren: am 31.12. umgebaut (Fassung 2, 35 s) und abgenommen. Offene Punkte in STATUS.md.
-- textaufgaben-lesen: am 31.12. umgebaut (Fassung 2, 32 s) und abgenommen. Offene Punkte in STATUS.md.
+## Noch offen
+- elternabend-kurz: Die Beispiele auf der Tagesordnung (Material, Ferienplan, Regeln, Kontakte) sind Vorschläge, nur "Hausaufgaben" stammt von Davide. Tauschen in `umbau_film.py`, Liste PUNKTE, dann neu rendern und in Buffer ersetzen.
+- Instagram-Storys zu den sechs Reels: passen nicht in das Limit von 10 geplanten Posts je Kanal.
 
 ## Nicht gebaute Ideen
+- Checkliste fürs Kaufen von Material als Foto-Post
+- KI beim Vorbereiten als eigenes Video
 - Stimme schonen
 - Klassenregeln ritualisieren
 
-## Hinweise
-- Skripte hatten nur eine Prüfrunde, die korrigierte Fassung keine zweite unabhängige.
-- ElevenLabs: ca. 9.200 Credits übrig, Reset um den 13.1.2027. Der 50-Prozent-Rabatt endet am 31.12.2026.
+## Vorlage für neue Videos
+`tools/reel_stimme/basis.py` und `stimme.py`, Beispiel `2026-12-lehrprobe-sinnvoll/film.py`.

@@ -1,6 +1,6 @@
 # STATUS: Elternabend kurz halten
 
-Stand 31.12.2026, Fassung 5. NICHT gepostet, NICHT in Buffer eingeplant. Warten auf Davides Durchsicht und Go.
+Stand 31.12.2026, Fassung 5, Feinschliff. Noch nicht veröffentlicht.
 
 Dauer: 26.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Geklonte Stimme (ElevenLabs), am 31.12.2026 neu eingesprochen (Sätze 1 und 3 einzeln, der Rest am Stück, Ordner audio_natur/). Musik: tools/reel_stimme/musik_beat.mp3 (ElevenLabs Music). Bauen mit `python3 umbau_film.py`. Die früheren Fassungen stehen in der Git-Historie.
 
@@ -8,7 +8,8 @@ Dauer: 26.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Geklonte Stimme 
 - Neuer Einstieg aus Davides Erfahrung: die Gespräche nach dem Elternabend, mit Warteschlange und müder Lehrkraft.
 - Reihenfolge: erst die Lösung für dieses Problem (Extra-Termin), dann der Abend selbst (aussortieren), dann Elternbrief und Folien. "Kurz und knapp" gestrichen, weil es fast dasselbe sagte.
 - Bild: eine durchgehende Geschichte mit denselben Figuren. Schlange nach dem Elternabend, Eltern gehen mit Terminzettel, Tagesordnung wird gekürzt, Briefe fliegen zu den Eltern, Stifte fallen weg. Tafel, Boden und heller Mint-Hintergrund statt weißer Folien.
-- Schlussbild mit 30, 60 oder 90 Minuten statt großem Fragezeichen.
+- Titel jetzt "Der Elternabend ist keine Sprechstunde." (sinngemäß Davides Aussage vom 16.12.2026: nicht für Einzelgespräche gedacht). Schlussbild mit 1 Std, 2 Std oder Open End.
+- Tagesordnung wird beim Sprechen Punkt für Punkt geschrieben.
 - Stimme komplett neu und lebendiger eingesprochen, ohne künstliches Tempo und ohne Klangfilter, sanfter gemischt (-16,5 LUFS).
 - Neuer Lo-Fi-Beat statt Flächenklang, deutlich leiser als die alte Musik, die Schlussfrage steht ohne Musik.
 
@@ -25,13 +26,13 @@ Dauer: 26.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Geklonte Stimme 
 4. Alles Weitere bekommen die Eltern danach per Elternbrief oder als Folien, mitschreiben muss also niemand.
 5. Wie lange dauert dein Elternabend?
 
-## Ich-Aussagen und Erfahrungen (von Davide zu bestätigen)
-- Folie 1 und Caption: "bis zu eine Stunde" Gespräche danach. Davides Erfahrung (halbe bis eine Stunde).
+## Ich-Aussagen und Erfahrungen
+- Folie 1 und Caption: "bis zu eine Stunde" Gespräche danach. Davides Erfahrung (halbe bis eine Stunde, seine Antwort vom 16.12.2026).
 - Folie 3 und 4: von Davide am 31.12.2026 so beschrieben.
 - Folie 2: Der Satz im Bild ist eine Zusammenfassung des Gesprochenen, sinngemäß von Davide.
 
 ## Captions (Entwurf)
-TikTok-Titel: Elternabend vorbei. Und dann noch 1 Stunde Gespräche?
+TikTok-Titel: Der Elternabend ist keine Sprechstunde
 
 TikTok lang:
 Elternabend vorbei, und dann stehen noch alle Schlange: "Haben Sie kurz?" Bei mir kam so eine halbe bis eine Stunde dazu. Was hilft:
@@ -51,4 +52,4 @@ Stimme und Musik im Video sind mit KI erzeugt.
 ## Quellen (Foliennummern der ersten Fassung)
 - https://km.baden-wuerttemberg.de/fileadmin/redaktion/m-km/intern/PDF/Publikationen/Schulartuebergreifend/KM_Elterninfo_Elternvertreter_2025-2026_BF.pdf (BW, Kultusministerium): Klassenpflegschaft behandelt klassenbezogene Themen; "Einzelfaelle duerfen im Rahmen der Klassenpflegschaft nicht erörtert werden" (S. 8). Dazu: "Aufgabe der Klassenpflegschaft ist es grundsaetzlich nicht, problematische Einzelfaelle zu behandeln ... Hierzu sind vielmehr Elternsprechstunden und Elternsprechtage da" (S. 13). Einzelfaelle ohne Namensnennung duerfen laut Text mittelbar vorkommen, daher in Folie 4 "grundsaetzlich". Basis fuer Folien 4 und 5.
 - https://lxgesetze.de/schg/55 (BW, Schulgesetz, nur Nachschlagewerk): Klassenpflegschaft als Mitwirkungsform nach § 55 SchG. Nur Hintergrund, nicht im Text zitiert; Primaerbeleg ist die KM-Broschuere.
-- Nicht belegt / bewusst nicht verwendet: Zeitempfehlungen fuer Elternabende. Es wurde nichts Belastbares gefunden, daher keine Zahlen ausser Davides eigener Angabe "zwei Stunden". Auch zu Elternerwartungen fand sich keine verlaessliche Studie; daher keine Aussagen dazu.
+- Nicht belegt / bewusst nicht verwendet: Zeitempfehlungen fuer Elternabende. Es wurde nichts Belastbares gefunden, daher keine Zahlen ausser Davides eigenen Angaben. Auch zu Elternerwartungen fand sich keine verlaessliche Studie; daher keine Aussagen dazu.
