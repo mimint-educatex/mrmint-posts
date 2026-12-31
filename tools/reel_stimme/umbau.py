@@ -3,7 +3,7 @@
 import sys, os, math, re, subprocess, cv2, numpy as np
 from PIL import Image, ImageDraw
 TOOL = os.path.dirname(os.path.abspath(__file__))
-FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1140
+FPS = 30; K = 1.08; LEAD0 = 0.1; LEAD = 0.13; TAIL = 0.08; CAPY = 1345; OFF = 100; TOP, BOT = 150, 1165
 
 class Film:
     def __init__(self, anim, order, kick, dark, scenes=None, path=None, sfx=(), cuts=None, endtail=0.8, subs=None, musik=0.09, zone=None):
