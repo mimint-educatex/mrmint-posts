@@ -7,7 +7,7 @@ Stand 31.12.2026. Alle sechs Reels sind fertig im Repo, NICHT gepostet. Details 
 - Video ansehen, Captions anpassen, dann Go geben.
 
 ## Einzelne Punkte
-- lehrprobe-sinnvoll: Fakt "Beurteilung der Unterrichtspraxis ist eigener Prüfungsteil" nur aus Seminarfolie (BW, 2021). Gegen § 24 Sek I PO prüfen. Feine Randlinie im Zoom auf Folie 3 und 8, Beschriftungen im Zoom knapp am Rand.
+- lehrprobe-sinnvoll: am 31.12. umgebaut (Fassung 2) und abgenommen. Offen nur: Erfahrungen bestätigen, siehe STATUS.md.
 - selbstkontrolle-ki: starke Bewegungsunschärfe im Zoom auf Folie 4, Folie 5 schlicht. Keine Handreichung des Kultusministeriums BW zu KI gefunden (nur ZSL BW und Schulamt Karlsruhe).
 - lehrwerk-checkliste: Kopfzeile, Logo und Handle blenden im Zoom aus, Zooms enden beim Schnitt noch vergrößert.
 - elternabend-kurz: Zusatzüberschrift auf Folie 1, BW-Umriss grob, Audio endet ca. 0,6 s vor Videoende.
