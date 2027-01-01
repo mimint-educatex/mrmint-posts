@@ -1,3 +1,5 @@
+**ERSETZT am 2.1.2027 durch `2027-01-beamter-angestellt/`. Diese alte Fassung nicht mehr posten.**
+
 # Video 10: Beamter oder angestellt (Lehrkraft in Baden-Württemberg)
 Stand 16.12.2026: fertig produziert, NICHT gepostet (wartet auf Davides Urteil und Go). Länge 54,8 s.
 

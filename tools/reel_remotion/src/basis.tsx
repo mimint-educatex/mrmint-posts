@@ -82,6 +82,16 @@ const Blatt=({x,y,w,h,fuell=1,n=6,bg=WHITE,c='#b9c6c2',rand=INK}:any)=><g><rect 
  {[...Array(n)].map((_,i)=>{const q=Math.max(0,Math.min(1,fuell*n-i)); return q>0&&<path key={i} d={`M ${x+w*0.13} ${y+h*(0.16+0.72*i/(n-0.4))} h ${w*(i%3===2?0.48:0.74)*q}`} stroke={c} strokeWidth={h*0.028} strokeLinecap="round"/>;})}</g>;
 const Buch=({x,y,w,h,s='Schulbuch',size}:any)=><g><rect x={x+8} y={y+10} width={w} height={h} rx={12} fill="#f3efe2" stroke={INK} strokeWidth={5}/><rect x={x} y={y} width={w} height={h} rx={12} fill={MINT} stroke={INK} strokeWidth={6}/><path d={`M ${x+w*0.13} ${y+3} v ${h-6}`} stroke="#1c7b74" strokeWidth={8}/><Tx x={x+w*0.57} y={y+h*0.36} s={size||w*0.13} c={WHITE}>{s}</Tx></g>;
 
+// Buehnen: heller oder dunkler Grund mit Boden und Titel
+const Hell=({s,size=94,y=205,children}:any)=><AbsoluteFill style={{background:'#dcf0ea'}}><Svg><rect x={0} y={1212} width={1080} height={708} fill={BODENH}/>{children}</Svg>{s&&<Titel s={s} c={DG} size={size} y={y}/>}</AbsoluteFill>;
+const Dunkel=({a,b,sa=92,sb=104,y=305,dy=112,children}:any)=><AbsoluteFill style={{background:'linear-gradient(#0a2f26 0%,#104839 45%,#175241 100%)'}}><Svg><rect x={0} y={1212} width={1080} height={708} fill={BODEND}/>{children}</Svg><Titel s={a} y={y} size={sa}/><Titel s={b} y={y+dy} size={sb} c={GOLD}/></AbsoluteFill>;
+// Beschriftetes Feld
+const Schild=({x,y,w,h=90,s,size=52,bg=WHITE,c=DG,rand=INK,rx=18,p=1,r=0}:any)=><Pop p={p} x={x} y={y} r={r}><rect x={x-w/2} y={y-h/2} width={w} height={h} rx={rx} fill={bg} stroke={rand} strokeWidth={6}/><Tx x={x} y={y+3} s={size} c={c}>{s}</Tx></Pop>;
+// Gleich helle Auswahlkarten fuer die Schlussfrage. Inhalt je Karte um (0,0) zeichnen
+const Karten=({t,namen,at=0.05,y=590,h=560,size=54,children}:any)=>{const n=namen.length,w=n===2?470:318,g=n===2?510:340; const C=React.Children.toArray(children);
+ return <>{namen.map((s:string,i:number)=>{const p=sp(t,at+i*0.18,13,110),x=50+i*g-(n===3?20:0); return <g key={s} transform={`translate(${x} ${y+(1-p)*800})`}><rect x={0} y={0} width={w} height={h} rx={42} fill="#1e5e4d" stroke={GOLD} strokeWidth={9}/><g transform={`translate(${w/2} ${h*0.42})`}>{C[i]}</g><Tx x={w/2} y={h-72} s={size} c={WHITE}>{s}</Tx></g>;})}<rect x={0} y={1212} width={1080} height={708} fill={BODEND}/></>;};
+const KL=['#e6a04a','#9a7fc4','#5f97cf','#cd825f','#78afa5','#e6be5a'];
+
 // Klappuhr-Ziffer
 const Klapp=({v,prev,p,x}:any)=>{const face=(s:string):React.CSSProperties=>({...txt(150,WHITE),height:230,lineHeight:'230px'});
  const Half=({s,top,style}:any)=><div style={{position:'absolute',left:0,top:top?0:115,width:210,height:115,overflow:'hidden',background:top?'#1d2b28':'#24342f',borderRadius:top?'22px 22px 0 0':'0 0 22px 22px',backfaceVisibility:'hidden',...style}}><div style={{...face(s),marginTop:top?0:-115}}>{s}</div></div>;
@@ -120,4 +130,4 @@ const Video=({o}:{o:Opt})=>{const frame=useCurrentFrame(); let n=0; SEG.forEach(
 const reel=(o:Opt)=>{SEG.forEach(s=>{const a=(o.gruppen[s.i]||[]).reduce((x,y)=>x+y,0); if(a!==words(s.i).length)throw new Error(`Untertitel Folie ${s.i}: ${a} statt ${words(s.i).length} Woerter`);});
  const C=()=><Video o={o}/>; return ()=><Composition id="reel" component={C} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920}/>;};
 
-export {FPS,DG,WHITE,MINT,INK,GREY,GREYL,RED,PAPER,GOLD,HELL,HOLZ,BODENH,BODEND,L,lade,T,sp,lin,Zug,Tx,Pop,Figur,Blase,Uhr,Svg,Box,txt,Worte,Klapp,Kam,Titel,Haken,Blatt,Buch,reel};
+export {FPS,DG,WHITE,MINT,INK,GREY,GREYL,RED,PAPER,GOLD,HELL,HOLZ,BODENH,BODEND,L,lade,T,sp,lin,Zug,Tx,Pop,Figur,Blase,Uhr,Svg,Box,txt,Worte,Klapp,Kam,Titel,Haken,Blatt,Buch,Hell,Dunkel,Schild,Karten,KL,reel};

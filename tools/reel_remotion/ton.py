@@ -5,7 +5,14 @@ import os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reel_stimme"))
 from basis import T, film, lade
 
-def ton(gruppen, **kw):
+def gruppen_aus_film():
+    """Untertitelgruppen aus film.tsx lesen, damit sie nur an einer Stelle stehen"""
+    import re
+    t = open("film.tsx", encoding="utf-8").read(); t = t[t.rindex("gruppen:{"):]
+    return {int(a): [int(x) for x in b.split(",")] for a, b in re.findall(r"(\d+):\[([\d,]+)\]", t)}
+
+def ton(gruppen=None, **kw):
+    gruppen = gruppen or gruppen_aus_film()
     lade(); leer = lambda L: L
     F = film({i: leer for i in gruppen}, ["a"] * len(gruppen), gruppen, **kw)
     with tempfile.TemporaryDirectory() as d:
