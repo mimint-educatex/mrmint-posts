@@ -1,10 +1,11 @@
 # STATUS: KI-Detektoren erkennen KI-Hausaufgaben nicht zuverlässig
 
-Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
+Stand 1.1.2027, Fassung 5 (Bild neu mit Remotion, Stimme und Skript wie Fassung 4). GO des Prüfagenten. In Buffer eingeplant.
 
-Dauer: 31.8 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 31.8 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `bash tools/reel_remotion/bauen.sh 2026-12-ki-detektoren` (film.tsx, ton.m4a). `film.py` ist der alte Weg. Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
+- Fassung 5: Erst der Alarm, dann das Kind dahinter, dann ist sein Blatt eines von hundert. Schlusskarten ohne Vorauswahl.
 - Der eigentliche Grund fehlte: Ein Fehlalarm trifft Menschen, die selbst geschrieben haben. Jetzt zeigt Folie 2 das an 100 Texten, 9 davon fälschlich markiert.
 - Schlussfrage zum Diskutieren: Würdest du dich auf einen Detektor verlassen?
 

@@ -2,7 +2,7 @@
 
 Stand 1.1.2027, Fassung 5 (Remotion, neue Aufnahme). GO des Prüfagenten. Noch nicht veröffentlicht.
 
-**Achtung: In Buffer ist für den 2.2.2027, 18:00 noch Fassung 4 eingeplant (Instagram und TikTok), TikTok mit der alten Caption.** Vor dem Termin Video und Caption tauschen, aber nur nach Davides Wort.
+In Buffer für den 2.2.2027, 18:00 eingeplant (Fassung 5, Instagram und TikTok).
 
 Dauer: 27.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `bash tools/reel_remotion/bauen.sh 2026-12-elternabend-kurz` (film.tsx, ton.m4a). `film.py` ist der alte Weg von Fassung 4. Frühere Fassungen stehen in der Git-Historie.
 

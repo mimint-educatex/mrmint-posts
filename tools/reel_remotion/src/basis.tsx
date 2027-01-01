@@ -24,7 +24,7 @@ const words=(i:number)=>WORTE[String(i)] as Wd[];
 const lade=(j:any)=>{WORTE=j.worte; let acc=0; const ks=Object.keys(WORTE).map(Number).sort((a,b)=>a-b);
  SEG=ks.map((i,n)=>{const w=words(i);const lead=n===0?0.1:0.13, tail=n===ks.length-1?0.55:0.08;
   const d=Math.round((lead+w[w.length-1][2]+tail)*FPS); const s={i,lead,from:acc,d}; acc+=d; return s;}); TOTAL=acc;};
-// Zeitpunkt, zu dem ein Wort auf einer Folie gesprochen wird
+// Zeitpunkt, zu dem ein Wort auf einer Folie gesprochen wird (erster Treffer, Gross/Klein egal: bei doppelten Woertern das Nachbarwort nehmen)
 const T=(i:number,s:string)=>{const w=words(i).find(w=>w[0].toLowerCase().startsWith(s.toLowerCase())); if(!w)throw new Error(`Wort "${s}" fehlt auf Folie ${i}`); return w[1];};
 
 // Helfer: t = Sekunden in der Tonspur der Folie, f = Frames seit Folienbeginn
@@ -37,11 +37,11 @@ const Pop=({p,x,y,r=0,children}:any)=> p<=0.01?null:
  <g transform={`translate(${x} ${y}) rotate(${r}) scale(${p}) translate(${-x} ${-y})`}>{children}</g>;
 
 type Art='froh'|'neutral'|'muede'|'oh';
-const Figur=({x,y,s,c,art='froh',t,look=0,phase=0}:{x:number,y:number,s:number,c:string,art?:Art,t:number,look?:number,phase?:number})=>{
+const Figur=({x,y,s,c,art='froh',t,look=0,phase=0,schatten=true}:{x:number,y:number,s:number,c:string,art?:Art,t:number,look?:number,phase?:number,schatten?:boolean})=>{
  const r=s*0.45, br=Math.sin((t+phase)*3.1), hy=y-s*0.9+br*3, blink=((t+phase*1.7+x*0.013)%2.3)<0.13;
  const lw=Math.max(r*0.09,3);
  return <g>
-  <ellipse cx={x} cy={y+s*0.75} rx={s*0.85} ry={9} fill="#000" opacity={0.12}/>
+  {schatten&&<ellipse cx={x} cy={y+s*0.75} rx={s*0.85} ry={9} fill="#000" opacity={0.12}/>}
   <path d={`M ${x-s*0.8} ${y+s*0.55} a ${s*0.8} ${s*0.75+br*3} 0 0 1 ${s*1.6} 0 Z`} fill={c}/>
   <g transform={`rotate(${look*5} ${x} ${hy+r})`}>
    <circle cx={x} cy={hy} r={r} fill={c}/>
@@ -72,6 +72,15 @@ const Box=({x,y,w,h,style,children}:any)=><div style={{position:'absolute',left:
 const txt=(size:number,color:string,extra:any={}):React.CSSProperties=>({fontFamily:'H',fontSize:size,color,textAlign:'center',lineHeight:1.12,...extra});
 const Worte=({s,t,at,size,color,y,step=0.09}:any)=><div style={{position:'absolute',top:y,width:1080,display:'flex',justifyContent:'center',gap:size*0.24,perspective:700}}>
  {s.split(' ').map((w:string,k:number)=>{const p=sp(t,at+k*step,11,190);return <span key={k} style={{...txt(size,color),display:'inline-block',whiteSpace:'nowrap',opacity:Math.min(1,p*1.5),transform:`translateY(${(1-p)*50}px) rotateX(${(1-p)*-85}deg)`,textShadow:'0 6px 0 rgba(0,0,0,.18)'}}>{w}</span>;})}</div>;
+
+// Kamera: Punkt (cx,cy) der Welt steht in der Bildmitte bei (540,my), z = Vergroesserung
+const Kam=({z=1,cx=540,cy=886,my=886,children}:any)=><div style={{position:'absolute',left:0,top:0,width:1080,height:1920,transformOrigin:'0 0',transform:`translate(540px,${my}px) scale(${z}) translate(${-cx}px,${-cy}px)`}}>{children}</div>;
+const Titel=({s,y=205,size=90,c=WHITE,op=1}:any)=><div style={{position:'absolute',top:y,width:1080,whiteSpace:'pre-line',...txt(size,c),opacity:op}}>{s}</div>;
+const Haken=({x,y,s=40,p=1,c=MINT}:any)=><Pop p={p} x={x} y={y}><circle cx={x} cy={y} r={s} fill={c} stroke={WHITE} strokeWidth={s*0.12}/><path d={`M ${x-s*0.42} ${y+s*0.02} l ${s*0.3} ${s*0.34} l ${s*0.56} ${-s*0.66}`} stroke={WHITE} strokeWidth={s*0.2} fill="none" strokeLinecap="round" strokeLinejoin="round"/></Pop>;
+// Blatt mit Schreibzeilen; fuell 0..1 schreibt die Zeilen nacheinander
+const Blatt=({x,y,w,h,fuell=1,n=6,bg=WHITE,c='#b9c6c2',rand=INK}:any)=><g><rect x={x} y={y} width={w} height={h} rx={w*0.04} fill={bg} stroke={rand} strokeWidth={Math.max(2,w*0.014)}/>
+ {[...Array(n)].map((_,i)=>{const q=Math.max(0,Math.min(1,fuell*n-i)); return q>0&&<path key={i} d={`M ${x+w*0.13} ${y+h*(0.16+0.72*i/(n-0.4))} h ${w*(i%3===2?0.48:0.74)*q}`} stroke={c} strokeWidth={h*0.028} strokeLinecap="round"/>;})}</g>;
+const Buch=({x,y,w,h,s='Schulbuch',size}:any)=><g><rect x={x+8} y={y+10} width={w} height={h} rx={12} fill="#f3efe2" stroke={INK} strokeWidth={5}/><rect x={x} y={y} width={w} height={h} rx={12} fill={MINT} stroke={INK} strokeWidth={6}/><path d={`M ${x+w*0.13} ${y+3} v ${h-6}`} stroke="#1c7b74" strokeWidth={8}/><Tx x={x+w*0.57} y={y+h*0.36} s={size||w*0.13} c={WHITE}>{s}</Tx></g>;
 
 // Klappuhr-Ziffer
 const Klapp=({v,prev,p,x}:any)=>{const face=(s:string):React.CSSProperties=>({...txt(150,WHITE),height:230,lineHeight:'230px'});
@@ -111,4 +120,4 @@ const Video=({o}:{o:Opt})=>{const frame=useCurrentFrame(); let n=0; SEG.forEach(
 const reel=(o:Opt)=>{SEG.forEach(s=>{const a=(o.gruppen[s.i]||[]).reduce((x,y)=>x+y,0); if(a!==words(s.i).length)throw new Error(`Untertitel Folie ${s.i}: ${a} statt ${words(s.i).length} Woerter`);});
  const C=()=><Video o={o}/>; return ()=><Composition id="reel" component={C} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920}/>;};
 
-export {FPS,DG,WHITE,MINT,INK,GREY,GREYL,RED,PAPER,GOLD,HELL,HOLZ,BODENH,BODEND,L,lade,T,sp,lin,Zug,Tx,Pop,Figur,Blase,Uhr,Svg,Box,txt,Worte,Klapp,reel};
+export {FPS,DG,WHITE,MINT,INK,GREY,GREYL,RED,PAPER,GOLD,HELL,HOLZ,BODENH,BODEND,L,lade,T,sp,lin,Zug,Tx,Pop,Figur,Blase,Uhr,Svg,Box,txt,Worte,Klapp,Kam,Titel,Haken,Blatt,Buch,reel};

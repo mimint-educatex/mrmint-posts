@@ -1,10 +1,11 @@
 # STATUS: Lehrprobe ist realitätsfern, aber trotzdem sinnvoll
 
-Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
+Stand 1.1.2027, Fassung 5 (Bild neu mit Remotion, Stimme und Skript wie Fassung 4). GO des Prüfagenten. In Buffer eingeplant.
 
-Dauer: 28.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 28.5 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `bash tools/reel_remotion/bauen.sh 2026-12-lehrprobe-sinnvoll` (film.tsx, ton.m4a). `film.py` ist der alte Weg. Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
+- Fassung 5: Ein Motiv trägt das Video: der Turm aus 20 Vorbereitungsstunden neben einer einzigen Stunde Unterricht. Schlussfrage im Bild jetzt wie gesprochen.
 - Davides Kritik vom 31.12.2026: Das Video drehte sich nur um Arbeitsblätter und Perfektionismus, dabei ist das das Unwichtigste.
 - Jetzt zeigt es zuerst, was in den Stunden steckt: ein beobachtbares Ziel, ein klarer Aufbau, eingeübte Methoden. Das Arbeitsblatt steht am Ende der Liste.
 - Kästchen und Lineal sieht man nur noch kurz auf Folie 3, als Beispiel für Perfektionismus am falschen Ende.

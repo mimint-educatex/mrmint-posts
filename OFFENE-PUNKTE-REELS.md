@@ -12,7 +12,7 @@ Stand 31.12.2026. Alle sechs sind nach Davides Inhaltskritik neu geschrieben, ne
 | elternabend-kurz | 28 s | Di 2.2.2027, 18:00 |
 
 ## Noch offen
-- elternabend-kurz: Seit 1.1.2027 gibt es Fassung 5 (Remotion, "halte ich kurz"). In Buffer liegt noch Fassung 4. Vor dem 2.2. tauschen, nur nach Davides Wort.
+- Seit 1.1.2027 laufen lehrprobe-sinnvoll, ki-detektoren, lehrwerk-checkliste und elternabend-kurz in der Remotion-Fassung. selbstkontrolle-ki und textaufgaben-lesen bleiben laut Prüfagent, wie sie sind.
 - elternabend-kurz: Die Beispiele auf der Tagesordnung (Material, Ferienplan, Regeln, Kontakte) sind Vorschläge, nur "Hausaufgaben" stammt von Davide. Tauschen in `film.tsx`, Liste PUNKTE, dann neu rendern und in Buffer ersetzen.
 - Instagram-Storys zu den sechs Reels: passen nicht in das Limit von 10 geplanten Posts je Kanal.
 

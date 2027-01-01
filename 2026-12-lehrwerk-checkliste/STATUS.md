@@ -1,10 +1,11 @@
 # STATUS: Lehrwerk statt alles selbst erstellen
 
-Stand 31.12.2026, Fassung 4 (Inhalt nach Davides Kritik überarbeitet, neue Aufnahme). Noch nicht veröffentlicht.
+Stand 1.1.2027, Fassung 5 (Bild neu mit Remotion, Stimme und Skript wie Fassung 4). GO des Prüfagenten. In Buffer eingeplant.
 
-Dauer: 29.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `python3 film.py` (Musik vorher laut tools/reel_stimme/MUSIK.md holen). Frühere Fassungen stehen in der Git-Historie.
+Dauer: 29.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `bash tools/reel_remotion/bauen.sh 2026-12-lehrwerk-checkliste` (film.tsx, ton.m4a). `film.py` ist der alte Weg. Frühere Fassungen stehen in der Git-Historie.
 
 ## Was neu ist
+- Fassung 5: Neuer Einstieg: Blätterwand fällt, das Buch bleibt. Treppe mit eigenen Blättern als Zwischenstufen.
 - Bisher stand nur da, dass das Buch nicht verpönt ist, aber nicht warum es eine gute Wahl ist. Jetzt kommt der Grund: im Idealfall für Klassenstufe, Bundesland und Bildungsplan gemacht.
 - Davides eigene Praxis ist richtig dargestellt: Er erstellt noch viel selbst, aber nicht für jede Stunde.
 
@@ -24,7 +25,7 @@ Dauer: 29.7 s, 1080x1920, 30 fps. Dateien: reel.mp4, cover.png. Bauen mit `pytho
 - Alle Aussagen stammen aus Davides Antworten vom Dezember 2026.
 
 ## Captions
-TikTok-Titel: Jedes Blatt im Referendariat selbst machen? Muss es nicht!
+TikTok-Titel: Jedes Blatt im Referendariat selbst gemacht? Muss es nicht!
 
 TikTok lang:
 Im Referendariat haben viele das Gefühl: Jedes Blatt muss selbst gemacht sein. Muss es nicht. Das Schulbuch ist im Idealfall genau für deine Klassenstufe, dein Bundesland und den Bildungsplan gemacht. Auch im Unterrichtsbesuch ist es nicht verpönt, wenn es zur Stunde und zur Klasse passt.
