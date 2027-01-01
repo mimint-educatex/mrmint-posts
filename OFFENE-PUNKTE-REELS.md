@@ -12,7 +12,8 @@ Stand 31.12.2026. Alle sechs sind nach Davides Inhaltskritik neu geschrieben, ne
 | elternabend-kurz | 28 s | Di 2.2.2027, 18:00 |
 
 ## Noch offen
-- elternabend-kurz: Die Beispiele auf der Tagesordnung (Material, Ferienplan, Regeln, Kontakte) sind Vorschläge, nur "Hausaufgaben" stammt von Davide. Tauschen in `film.py`, Liste PUNKTE, dann neu rendern und in Buffer ersetzen.
+- elternabend-kurz: Seit 1.1.2027 gibt es Fassung 5 (Remotion, "halte ich kurz"). In Buffer liegt noch Fassung 4. Vor dem 2.2. tauschen, nur nach Davides Wort.
+- elternabend-kurz: Die Beispiele auf der Tagesordnung (Material, Ferienplan, Regeln, Kontakte) sind Vorschläge, nur "Hausaufgaben" stammt von Davide. Tauschen in `film.tsx`, Liste PUNKTE, dann neu rendern und in Buffer ersetzen.
 - Instagram-Storys zu den sechs Reels: passen nicht in das Limit von 10 geplanten Posts je Kanal.
 
 - selbstkontrolle-ki: Eigenes Tempo, sofortige Rückmeldung und Zeit zum Helfen hat Claude formuliert.
@@ -26,4 +27,4 @@ Stand 31.12.2026. Alle sechs sind nach Davides Inhaltskritik neu geschrieben, ne
 - Klassenregeln ritualisieren
 
 ## Vorlage für neue Videos
-`tools/reel_stimme/basis.py` und `stimme.py`, Beispiel `2026-12-lehrprobe-sinnvoll/film.py`.
+`tools/reel_remotion/README.md`, Beispiel `2026-12-elternabend-kurz/film.tsx`. Der Python-Weg (`tools/reel_stimme/basis.py`) ist Reserve.

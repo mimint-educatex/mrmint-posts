@@ -6,3 +6,9 @@ pinterest/*/src/
 # ElevenLabs-Musik nicht einzeln veroeffentlichen, siehe tools/reel_stimme/MUSIK.md
 tools/reel_stimme/musik_beat.mp3
 stumm.mp4
+
+# Remotion: wird von tools/reel_remotion/bauen.sh erzeugt
+node_modules/
+tools/reel_remotion/public/
+tools/reel_remotion/src/film.tsx
+tools/reel_remotion/src/worte.json
