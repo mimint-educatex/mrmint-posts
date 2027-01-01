@@ -28,3 +28,8 @@ Stand 31.12.2026. Alle sechs sind nach Davides Inhaltskritik neu geschrieben, ne
 
 ## Vorlage für neue Videos
 `tools/reel_remotion/README.md`, Beispiel `2026-12-elternabend-kurz/film.tsx`. Der Python-Weg (`tools/reel_stimme/basis.py`) ist Reserve.
+
+## Warteschlange (Stand 2.1.2027)
+Neun weitere Reels sind fertig, geprüft und freigegeben: `social/warteschlange.json` (Rangfolge, Wunschtermine, Captions, Video-Links). Die geplante Aufgabe am Sonntagvormittag trägt sie ein, sobald in Buffer Plätze frei sind.
+
+Noch von Davide zu bestätigen: verstanden-frage, lerntypen-mythos und arbeitszeit-erfassen enthalten keine Aussage von ihm. Lehrerzimmer-Typen bleibt verworfen.
