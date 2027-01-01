@@ -590,3 +590,17 @@ Thema oben jeweils mit Blattkopf oder Katalogtitel abgeglichen. 8 eduki-Boards, 
 | 02.01. 19:33 | binaersystem_i.jpg | Binärsystem: Arbeitsblatt Informatik Dezimalzahlen und Binärzahlen umwandeln mit Lösung | 1762384 | Informatik eigen | I petrol | Binärsystem - Umwandeln von Zahlen (Katalog) | PDF 2 Seiten, 16 Umrechnungen, Lösung S. 2, 1011 = 11 stimmt |
 
 Queue reicht bis Sa 02.01. 19:33. Letzter Pin: Layout I, petrol. Nächster Lauf füllt ab So 03.01. auf, weiter mit H oder J.
+
+## Lauf 2027-01-01 (Queue war halb voll, 5 Rätsel-Pins für So 03.01., pinterest/2027-01-03-lauf/)
+Reihenfolge H, J, G, I, H nach dem letzten Pin (I petrol). 4 eduki-Boards, 1 eigenes. Kein Paket (keine Paket-ZIPs mit belegbaren Lösungen und Katalog-ID passend gefunden). Stand nach dem Einplanen: 10 geplante Pins.
+
+| Zeit | Bild | Titel | URL-ID | Board | Layout, Farbe | Thema laut Blatt | Prüfung |
+|---|---|---|---|---|---|---|---|
+| 03.01. 07:21 | schraegbild_h.jpg | Schrägbild zeichnen: Arbeitsblatt Technik Klasse 7 bis 9 Kavalierperspektive mit Lösung | 2229355 | Naturwissenschaften eduki | H koralle | Kavalierperspektive: Übungsblatt (Katalog: Schrägbild zeichnen Kavalierperspektive Übung) | Ordner _2229355, PDF 2 Seiten, 8 Aufgaben, Lösung separat, Winkelform Tiefe 40 mm = 20 mm Schrägkante laut Lösung, Klasse 7/8/9 laut Lehrermaterial |
+| 03.01. 09:47 | zahlenstrahl_j.jpg | Zahlenstrahl zeichnen: Arbeitsblatt Mathe Klasse 5 Schrittweite und Startzahl mit Lösung | 2229152 | Mathematik eduki | J violett | Zahlenstrahl zeichnen | Ordner _2229152, PDF 2 Seiten, Lösung separat, b) 25; 40; 50; 75 = Schrittweite 5, Klasse 5 laut Lehrermaterial |
+| 03.01. 12:24 | dreitafel_g.jpg | Dreitafelprojektion: Arbeitsblatt Technik Klasse 7 bis 9 Dreitafelbild zeichnen mit Lösung | 2261254 | Naturwissenschaften eduki | G nacht | Dreitafelprojektion | Ordner _2261254, PDF 5 Seiten (3 AB, 2 Lösung), Draufsicht liegt unter der Vorderansicht, Klasse 7/8/9 laut Lehrermaterial |
+| 03.01. 15:18 | terme_i.jpg | Terme vereinfachen: Arbeitsblatt Mathe Klasse 7 bis 9 gemischte Aufgaben mit Lösung | 2011102 | Mathematik eigen | I petrol | Gemischte Aufgaben – Terme (Katalog: Terme vereinfachen gemischte Aufgaben) | Ordner _2011102, PDF 2 Seiten, Lösung S. 2, 5 · (2t + 3) = 10t + 15, Behauptung falsch, 36 Aufgaben gezählt, Klasse 7/8/9 laut Lehrermaterial |
+| 03.01. 18:02 | endstellenregeln_h.jpg | Endstellenregeln 2, 5 und 10: Arbeitsblatt Mathe Klasse 5 und 6 Teilbarkeit mit Lösung | 2263809 | Mathematik eduki | H sonne | Teilbarkeit 2: Endstellenregeln 2, 5 und 10 (Katalog: Teilbarkeit Endstellenregeln (2, 5, 10)) | Ordner _2263809 im Teilbarkeits-ZIP, PDF 3 Seiten, Lösung S. 3, 345 nur durch 5, Klasse 5/6 laut Bildungsplan im Zusatzmaterial |
+
+Übersprungen (Lösung im Material nicht belegt, deshalb kein "mit Lösung" möglich): 1863727 Vom Kraftwerk zur Steckdose (nur Text und Aufgaben, 2 Seiten), 1719342 Tastaturübungen (keine Lösungsseite), 2409871 Elektrische Schaltungen planen und Bauen (Schaltungsheft, Klasse 10, keine Lösungsseiten gefunden). Davide bitte prüfen, ob dort Lösungen fehlen.
+Queue reicht bis So 03.01. 18:02. Letzter Pin: Layout H, sonne. Nächster Lauf füllt ab Mo 04.01. auf, weiter mit J oder G (nicht H, nicht sonne).
